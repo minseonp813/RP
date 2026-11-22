@@ -1,4 +1,4 @@
-# 1_1_calculate_indices.R
+# 01_calculate_indices.R
 # Latest update: 2026-10-06
 # Purpose: Clean choices and calculate individual/group rationality, cross-choice
 #          distances, risk aversion and non-own donor benchmarks M.
@@ -17,7 +17,7 @@
 #   5. Validate cross costs, member distances and exact MaxMPI completion.
 #   6. Calculate collective CEI and save the actual-index checkpoint (CEIV is imported by 11).
 #   7. Build M benchmarks from choices and map results by member ID (all four by default).
-#   8. Save the wide index and benchmark panel for 2_1_build_panel.R.
+#   8. Save the wide index and benchmark panel for 03_build_panel_final.R.
 # Benchmark section 7 uses every non-own pair in the same wave (651 donors in
 # the current sample), without a solver time cap. It can be costly; completed
 # results/chunks are reused only when inputs and calculation settings match.

@@ -1,5 +1,5 @@
 ################################################################################
-# 6_Figures_Appendix.R: Locked generated appendix panels in draft order.
+# 09_Figures_Appendix.R: Locked generated appendix panels in draft order.
 # Last updated: 2026-10-11. Run 3/5 first; run this script from Code.
 # A4/A5: CCEI/RA CDFs; A6: I-M histogram; A7: Table 3 R2 decomposition;
 # A8: Table 3 Columns (5)/(6) placebo tests; A10: joint-outcome R2 decomposition;
@@ -188,7 +188,7 @@ stopifnot(all(file.copy(a7_files, manuscript_dir, overwrite = TRUE)))
 
 ################################################################################
 # Figure A8: Placebo tests for Table 3 Columns (5)/(6), immediately after A7.
-# Run from Code after 3_Tables_Main.do; main Figure 4 is not a prerequisite.
+# Run from Code after 06_Tables_Main.do; main Figure 4 is not a prerequisite.
 if (!exists("code_dir")) code_dir <- getwd()
 .libPaths(c(file.path(code_dir, ".R-library"), .libPaths()))
 library(ggplot2)
@@ -268,4 +268,4 @@ draft_dir <- file.path(code_dir, "..", "Overleaf/figures_2025/collective_rationa
 dir.create(draft_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(alternative_files, file.path(draft_dir, basename(alternative_files)), overwrite = TRUE))
 
-message("6_Figures_Appendix.R completed. Outputs: ", file.path(code_dir, "results/figures"))
+message("09_Figures_Appendix.R completed. Outputs: ", file.path(code_dir, "results/figures"))

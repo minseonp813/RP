@@ -1,10 +1,10 @@
-# 2_3_build_panel_individual.R
+# 05_build_panel_individual.R
 # Latest update: 2026-10-11
 # Purpose: Reshape the enriched pair panel into one row per member and wave,
 #          carrying own/partner indices, M benchmarks and individual controls.
-# Inputs: data/panel_final.dta from 2_1_build_panel.R, data/panel_group.dta from
-#         2_2_build_panel_group.R and data/network_panel_clean.dta from
-#         2_1_build_panel.R; data/base_raw.dta and data/end_raw.dta.
+# Inputs: data/panel_final.dta from 03_build_panel_final.R, data/panel_group.dta from
+#         04_build_panel_group.R and data/network_panel_clean.dta from
+#         03_build_panel_final.R; data/base_raw.dta and data/end_raw.dta.
 # Outputs: data/panel_individual.dta and
 #          data/checks/panel_individual_selected_missing_imputation_summary.csv.
 # Sections:
@@ -18,9 +18,9 @@
 #   8. Add missing indicators and zero-impute selected regression controls.
 #   9. Add exact-choice controls, sample flags and placebo-adjusted distance.
 #  10. Validate member-distance adding-up, save the panel and report dimensions.
-# M values calculated by 1_1_calculate_indices.R retain their canonical analysis
+# M values calculated by 01_calculate_indices.R retain their canonical analysis
 # names (M_ccei, M_hm, M_maxmpi, M_ra); they are carried forward without control imputation.
-# The CCEI benchmark must be present from section 7 of 1_1_calculate_indices.R.
+# The CCEI benchmark must be present from section 7 of 01_calculate_indices.R.
 
 # ----------------------------------------------------------------------------
 # 1. Setup and value helpers
@@ -766,7 +766,7 @@ write_csv(
 # 9. Prepare exact-choice controls and placebo-adjusted distance
 # ----------------------------------------------------------------------------
 if (!all(c("M_ccei", "n_ccei_donors") %in% names(panel_individual))) {
-  stop("Missing CCEI benchmark columns. Run section 7 of 1_1_calculate_indices.R, then rebuild the panels.")
+  stop("Missing CCEI benchmark columns. Run section 7 of 01_calculate_indices.R, then rebuild the panels.")
 }
 
 # Match the retained Stata controls' float precision so existing fits are preserved.

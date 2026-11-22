@@ -1,8 +1,8 @@
 ################################################################################
-# 4_Figures_Main.R: Locked main Figures 3--8.
+# 07_Figures_Main.R: Locked main Figures 3--8.
 # Latest update: 2026-10-11
 # Figures 1/2 are drawn directly in the manuscript's LaTeX.
-# Run 3_Tables_Main.do first. This file writes only the main manuscript panels
+# Run 06_Tables_Main.do first. This file writes only the main manuscript panels
 # and their supporting estimates/counts to results/figures and collective_quality.
 # Figure 4 estimates 500 reassignments for Table 3 Columns (2)/(3) only.
 # Figure 9 remains in the separate ML workflow.
@@ -513,4 +513,4 @@ draft_figure_dir <- file.path(code_dir, "..", "Overleaf/figures_2025/collective_
 dir.create(draft_figure_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(ame_files, file.path(draft_figure_dir, basename(ame_files)), overwrite = TRUE))
 
-message("4_Figures_Main.R completed. Outputs: ", file.path(code_dir, "results"))
+message("07_Figures_Main.R completed. Outputs: ", file.path(code_dir, "results"))

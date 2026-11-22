@@ -1,5 +1,7 @@
 # MM reconstruction: full-run validation
 
+Current launcher: [`10_Section7.py`](../10_Section7.py) in `Code`. Historical command paths below are retained as recorded.
+
 Validated against the supplied current draft, Table 4 (printed page 40), and the November 8 Section 7 handoff/technical estimator description. This is a new implementation of the written design. The original MM scripts and member-level estimates were not recovered; the original emailed ZIP was independently verified to omit them. No seeds, settings, or coefficients were tuned to the published targets.
 
 ## Commands and provenance

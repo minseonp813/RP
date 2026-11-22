@@ -1,5 +1,7 @@
 # Independent Study C validation
 
+Current launcher: [`10_Section7.py`](../10_Section7.py) in `Code`. Historical command paths below are retained as recorded.
+
 Validated `Replication_Package/section7/study_C_data_based.py` and `analyze_C.py` without editing either source. All generated test files are under `/private/tmp/rp_section7_review/study_c_smoke/`. The supplied archived MLE estimates were copied to `estimation/member_estimates.csv` and explicitly labeled by `member_estimates.snapshot.json`; these tests do not claim fresh parameter estimation or reproduction of the absent original MM implementation. Original MM scripts/estimates were not recovered in the bounded local search.
 
 ## Result

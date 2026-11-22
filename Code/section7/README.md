@@ -1,12 +1,12 @@
 # Section 7 replication
 
-Run `7_Section7.py` from the main `Replication_Package` directory. Paths are
+Run `10_Section7.py` from the main `Code` directory. Paths are
 resolved from the script, so the working directory does not change the inputs.
 New outputs go to `results/section7`; set `SECTION7_RESULTS` to isolate a run.
 
 ## Main codebase and source recovery
 
-`Replication_Package` matches the supplied November 20 manuscript's Tables 1
+`Code` (formerly `Replication_Package`) matches the supplied November 20 manuscript's Tables 1
 and 3 and Figure 6. `Code_Replication Package_Upload` has an older four-column
 Table 3 with a different sample and specification. See `MAIN_CODEBASE_AUDIT.md`.
 The coauthor's November 8 email also names `RP/Replication_Package/data` as
@@ -51,21 +51,21 @@ MLE precision regressions, test the RP routines against brute force, and
 regenerate Figure 8 from **frozen summaries**:
 
 ```sh
-python3 7_Section7.py check
+python3 10_Section7.py check
 ```
 
 Fresh estimation and simulations, using the explicitly reconstructed MM
 estimator, are separate:
 
 ```sh
-python3 7_Section7.py estimate-mm-reconstructed --workers 2
-python3 7_Section7.py table4 --estimator mm
-python3 7_Section7.py simulate-c --estimator mm --rematchings 10 --workers 2
-python3 7_Section7.py analyze-c --estimator mm
-python3 7_Section7.py simulate-b --pairs 10000 --phis 0.5 --workers 2
-python3 7_Section7.py weight-diagnostics --b-only
-python3 7_Section7.py figure8
-python3 7_Section7.py validate
+python3 10_Section7.py estimate-mm-reconstructed --workers 2
+python3 10_Section7.py table4 --estimator mm
+python3 10_Section7.py simulate-c --estimator mm --rematchings 10 --workers 2
+python3 10_Section7.py analyze-c --estimator mm
+python3 10_Section7.py simulate-b --pairs 10000 --phis 0.5 --workers 2
+python3 10_Section7.py weight-diagnostics --b-only
+python3 10_Section7.py figure8
+python3 10_Section7.py validate
 ```
 
 Study C includes the actual 652 pairs per wave and ten random re-matchings of
@@ -83,13 +83,13 @@ Useful optional commands:
 
 ```sh
 # Small independent run; smoke outputs cannot overwrite full simulations.
-python3 7_Section7.py simulate-c --estimator mm --rematchings 1 --phis 0,.25,1 --max-pairs 3 --workers 2
-python3 7_Section7.py analyze-c --estimator mm --smoke
+python3 10_Section7.py simulate-c --estimator mm --rematchings 1 --phis 0,.25,1 --max-pairs 3 --workers 2
+python3 10_Section7.py analyze-c --estimator mm --smoke
 # Counterfactual mentioned in the draft's footnote; analyze separately.
-python3 7_Section7.py simulate-c --estimator mm --mode fullrg --phis 0.25,0.5,1 --workers 2
-python3 7_Section7.py weight-diagnostics --tag _mm
+python3 10_Section7.py simulate-c --estimator mm --mode fullrg --phis 0.25,0.5,1 --workers 2
+python3 10_Section7.py weight-diagnostics --tag _mm
 # Original maximum-likelihood estimator and its diagnostic collective fits.
-python3 7_Section7.py estimate-mle
+python3 10_Section7.py estimate-mle
 ```
 
 `table4 --members /path/to/member_estimates_mm.csv --estimator mm` can use a
@@ -122,7 +122,7 @@ cluster reference degrees of freedom, which can matter near a cutoff.
 
 ## Section 7.3 and remaining source issues
 
-The existing `10_ml_analysis_v2.R` and `10_2_ml_plot.R` are the main package's
+The existing `11_1_ml_analysis_v2.R` and `11_2_ml_plot.R` are the main package's
 CLAN workflow. Its current expected model/result files are absent, and the
 plotter's selected variables and sign treatment differ from the draft's
 Figure 9. The manuscript itself still has `XXX` effect magnitudes. The older

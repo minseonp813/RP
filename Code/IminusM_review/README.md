@@ -12,12 +12,12 @@ replication data and benchmark files but do not overwrite them.
 
 ## Benchmark calculation after integration (2026-10-06)
 
-The production entry point is now `../1_1_calculate_indices.R`, section 7. It
+The production entry point is now `../01_calculate_indices.R`, section 7. It
 calls the single shared `../programs/build_placebo_donor_matrices.R` for CCEI,
 HM, MaxMPI and risk aversion, using the balanced pair roster, actual indices
-and choice data from `1_1_calculate_indices.R`. New full outputs go to `../results/benchmarks/` and
-the benchmark columns are carried through `2_1_build_panel.R`, `2_2_build_panel_group.R`,
-and `2_3_build_panel_individual.R`. Section 7 can resume
+and choice data from `01_calculate_indices.R`. New full outputs go to `../results/benchmarks/` and
+the benchmark columns are carried through `03_build_panel_final.R`, `04_build_panel_group.R`,
+and `05_build_panel_individual.R`. Section 7 can resume
 from the actual-index checkpoint without recalculating the preceding indices.
 
 The pre-integration scripts and panel files are preserved locally in
@@ -29,7 +29,7 @@ tables and figures to the new full benchmarks is a subsequent step.
 The redundant review launchers 01 and 04 and historical pilot launcher 04a
 were removed on 2026-10-06; copies are retained locally in
 `../../Code-Old/Archive/draft_figures_A7_4_2026-10-06/Code/IminusM_review/`.
-Main `1_1_calculate_indices.R` is the entry point for all full benchmark calculations.
+Main `01_calculate_indices.R` is the entry point for all full benchmark calculations.
 `02_ccei_ra_analysis.do` still reads the retained
 `outputs/data/ra_placebo_member_wave.dta`. The old caches have no input/config
 identity and cannot be resumed by the new builder. No full calculation was
@@ -50,7 +50,7 @@ copies under `outputs/adopted`.
 
 This sequence documents the original review results, rather than an active
 pipeline. The benchmark launchers are now archived; use main
-`1_1_calculate_indices.R` for new full
+`01_calculate_indices.R` for new full
 calculations and retain the old outputs when comparing specifications.
 
 1. Archived review 01 (RA benchmark)
@@ -63,7 +63,7 @@ calculations and retain the old outputs when comparing specifications.
 
 The retained review builds used 50 reproducibly sampled HM donors and 20
 reproducibly sampled MaxMPI donors per target and include split-half stability
-checks. Exact full HM and MaxMPI builds now belong to main `1_1_calculate_indices.R`; each requires
+checks. Exact full HM and MaxMPI builds now belong to main `01_calculate_indices.R`; each requires
 850,208 target-donor comparisons, and some exact cross-cost problems are
 computationally intensive.
 
@@ -105,7 +105,7 @@ from there. Figures 4 and A7 were added to the manuscript on 2026-10-06,
 with revised captions, notes and related result text.
 
 Review launchers 01 and 04 duplicated the full production builds in main
-`1_1_calculate_indices.R`;
+`01_calculate_indices.R`;
 04a reproduced historical sampled/capped pilot builds. These launchers have
 been removed from active code. The old benchmark outputs remain for historical comparison. Full production
 HM/MaxMPI outputs for Table A5 are now in `../results/benchmarks/`; the
@@ -116,7 +116,7 @@ full-benchmark migration is described below.
 Table A5 is now fitted directly by the standalone alternative-measure section
 of `../08_Tables_Appendix.do`, using actual distance with M as a control and
 the six Table 3 specifications. Full HM and MaxMPI benchmarks are generated
-by section 7 of `../1_1_calculate_indices.R` into `../results/benchmarks/`;
+by section 7 of `../01_calculate_indices.R` into `../results/benchmarks/`;
 `PLACEBO_MEASURES=hm,maxmpi` selects just those builds and `PLACEBO_CORES`
 sets parallel workers. Both builds include all 651 non-own same-wave
 donors, without a time cap. Existing RA benchmarks already include all 651

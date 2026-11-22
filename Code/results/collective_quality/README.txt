@@ -3,7 +3,7 @@ Section 6 collective-quality pipeline
 Run from Code. Main estimates/plots are in 3/4; appendix estimates/plots are
 in 5/6. The former standalone 11/12 scripts have been removed.
 
-1. Main estimates: 3_Tables_Main.do, section headed "Figure 8 estimates".
+1. Main estimates: 06_Tables_Main.do, section headed "Figure 8 estimates".
 
    programs/build_collective_analysis_sample.do imports
    ../TalkFile_ceiv_fresh_3dp.csv, preserves its endpoint-attainment flags, and
@@ -15,7 +15,7 @@ in 5/6. The former standalone 11/12 scripts have been removed.
    Figure 8 uses Class FE, Class FE + controls and Pair FE + controls, with
    class-clustered t(63) intervals on 1,304 pair-waves and 64 classes.
 
-2. Main plots: 4_Figures_Main.R, sections for Figures 6--8.
+2. Main plots: 07_Figures_Main.R, sections for Figures 6--8.
 
    Figure 6 checks outcome shares against the main LPM export. Figure 7 reads
    the common sample and writes four group_{ccei,ceiv}_{bar,cdf}.pdf panels.
@@ -28,7 +28,7 @@ in 5/6. The former standalone 11/12 scripts have been removed.
    sig_mark as above, and set code_dir to Code. Its class-FE helper is sourced
    by the section. Figure 8 defines its own paths and sources the AME plot helper.
 
-3. Appendix estimates: 5_Tables_Appendix.do.
+3. Appendix estimates: 08_Tables_Appendix.do.
 
    "Table A7" prepares the sample, estimates the six
    categorical regressions, exports table5_coefficients.csv/table5_diagnostics.csv
@@ -49,7 +49,7 @@ in 5/6. The former standalone 11/12 scripts have been removed.
    extensions/alternative_linear_ame.csv for HM and RevMaxMPI LPMs.
    Log: Logs/5_collective_alternatives.log.
 
-4. Appendix plots: 6_Figures_Appendix.R, independently runnable A10--A12 sections.
+4. Appendix plots: 09_Figures_Appendix.R, independently runnable A10--A12 sections.
 
    A11 reads joint_outcome_ame.csv from 5 and writes figure6_a_ame_*.png.
    A12 reads alternative_linear_ame.csv from 5, exports alternative_sd_units.csv

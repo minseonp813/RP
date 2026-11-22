@@ -1,5 +1,5 @@
 ********************************************************************************
-* 5_Tables_Appendix.do: Locked appendix Tables A1--A7 and figure estimates.
+* 08_Tables_Appendix.do: Locked appendix Tables A1--A7 and figure estimates.
 * Last updated: 2026-10-11. Run from Code after the canonical panel preparation.
 * Tables: buffers, baseline correlations, mover status, CCEI changes,
 * alternative measures, strictly higher CCEI, and collective-outcome categories.
@@ -440,7 +440,7 @@ restore
 
 ********************************************************************************
 * Table A5: alternative measures with full same-wave donor benchmarks.
-* Run independently from Code after section 7 of 1_1_calculate_indices.R.
+* Run independently from Code after section 7 of 01_calculate_indices.R.
 * HM/MaxMPI use results/benchmarks; RA retains its verified 651-donor benchmark.
 * Actual distance is the outcome; six specifications match Table 3, excluding RA
 * controls. All panels use Table 3's 2,560 defined CCEI-distance observations,

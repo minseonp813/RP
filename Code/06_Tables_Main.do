@@ -1,5 +1,5 @@
 ********************************************************************************
-* 3_Tables_Main.do: Locked main Tables 1--3 and Figure 8 estimates.
+* 06_Tables_Main.do: Locked main Tables 1--3 and Figure 8 estimates.
 * Last updated: 2026-10-11
 * Original analysis authors: Byunghun Hahn and Minseon Park.
 * Run from Code. Figures 6--8 use the sample prepared here; 4 draws the figures.

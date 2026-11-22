@@ -1,5 +1,7 @@
 # Section 7 integration and validation
 
+Current launcher: [`10_Section7.py`](../10_Section7.py) in `Code`. Historical command paths below are retained as recorded.
+
 Validated against `Rationality_Based_Preference_Aggregation.pdf`, created
 November 20, 2026 (82 pages; Section 7 on printed pages 38–44). The draft's
 SHA-256 and page references are in `reference/draft_reference.json`.
