@@ -55,14 +55,17 @@ in 5/6. The former standalone 11/12 scripts have been removed.
    A12 reads alternative_linear_ame.csv from 5, exports alternative_sd_units.csv
    and writes alternative_{HM,MaxMPI}_lpm_ame_{maximum,minimum}.png.
    A10 reads decomposition/full-model exports from 5 and the main LPM exports
-   from 3, and writes only joint_outcome_shapley.pdf. The review PNG is in 99_10.
+   from 3, and writes only joint_outcome_shapley.pdf. The review PNG's generator
+   is preserved in ../../Archive/cleanup_2026-11-22/99_10_Figures_Appendix_Backup.R.
    All panels retain their existing output paths and styling. Figure 8/A11/A12
    effects are percentage points per one-SD increase; stored effects are per
    0.1 units. CCEI SDs are 0.058234780484 (higher) and 0.151319396465 (lower).
 
 The active appendix workflow contains only Tables A1--A7 and Figures
-A4--A8/A10--A12. Other table/model sections are in 99_9_Tables_Appendix_Backup.do;
-other plots and preview PNGs are in 99_10_Figures_Appendix_Backup.R. Shared
+A4--A8/A10--A12. Other table/model sections are preserved as an archival workflow
+in ../../Archive/cleanup_2026-11-22/99_9_Tables_Appendix_Backup.do; other plots
+and preview generators are in
+../../Archive/cleanup_2026-11-22/99_10_Figures_Appendix_Backup.R. Shared
 R2 plotters in programs serve manuscript exports and optional backup previews.
 The figures are ordered and labeled to match the current draft. The older
 validation records below retain their contemporary figure numbering.

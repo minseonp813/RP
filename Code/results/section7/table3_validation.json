@@ -1,0 +1,6 @@
+{
+  "coefficient_rounding_match": true,
+  "se_rounding_match": true,
+  "sample_match": true,
+  "r2_note": "Original Python helper reports within R2; manuscript Table3 individual FE columns report overall R2."
+}

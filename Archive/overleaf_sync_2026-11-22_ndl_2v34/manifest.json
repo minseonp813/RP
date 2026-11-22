@@ -1,0 +1,56 @@
+{
+  "rp_overleaf": {
+    "repo": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Overleaf",
+    "head_before": "b5bf5ea5e1ec61866321359f959870310fd60d2e",
+    "branch": "draft/updates-2026-10-10",
+    "remote_target": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+    "status_before": "?? main_v3.synctex(busy)\n",
+    "files": {
+      "main_v3.pdf": {
+        "sha256": "3588aa1123108d45c6fc4f8e42e7cceba6b86035323b9854683641a46165a691",
+        "bytes": 2698598
+      },
+      "main_v3.synctex(busy)": {
+        "sha256": "e65d22a4877cf888bcf1f52df1bcfd6efb4ea6af96901bc2310afca54b98c8c5",
+        "bytes": 458752
+      }
+    }
+  },
+  "group_decision": {
+    "repo": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision",
+    "head_before": "7f1b31b182d2d9581ca9b7de5c82ec7f93f75bcb",
+    "branch": "master",
+    "remote_target": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+    "status_before": " M notes/260612_note_minseon.md\n?? figures_2025/ccei_bargaining_had_individual_low_RA_diff.png\n?? figures_2025/ccei_bargaining_whose_suggestion_high_RA_diff.png\n?? figures_2025/ccei_bargaining_whose_suggestion_low_RA_diff.png\n?? image.png\n?? tables_2025/table_attrition_balance_diagnostics.csv\n",
+    "files": {
+      "figures_2025/ccei_bargaining_had_individual_low_RA_diff.png": {
+        "sha256": "0485025b8c730b368759ca422b23428b12a44fba17ec49b02ed018962047988e",
+        "bytes": 82152
+      },
+      "figures_2025/ccei_bargaining_whose_suggestion_high_RA_diff.png": {
+        "sha256": "f29bcd5c60b0793ede208de4cbb4c00f956f25ccc5e830ff51db0103bb75f1a1",
+        "bytes": 81194
+      },
+      "figures_2025/ccei_bargaining_whose_suggestion_low_RA_diff.png": {
+        "sha256": "3823bfc93aa58165afe5dc97f685f651f655478d5fa52628932560310f2c4547",
+        "bytes": 79810
+      },
+      "image.png": {
+        "sha256": "f297f14c95eb2c6219cc1ac29c6af7a093eb3046ba18818e58dec526af7c102b",
+        "bytes": 63426
+      },
+      "main_v3.pdf": {
+        "sha256": "2389f63df0db9c70646c0c9e319104c578ce6a951b6841847dfdc872f7bee579",
+        "bytes": 2637946
+      },
+      "notes/260612_note_minseon.md": {
+        "sha256": "aa9a2335a0caa25e380d4bb5e81752168c1a47dd7a4aa2ff2ef2bfb927fad809",
+        "bytes": 9000
+      },
+      "tables_2025/table_attrition_balance_diagnostics.csv": {
+        "sha256": "ec1c89facd887d2b80307b801f88398b042a369f4b0eadbb53b7b2fbb2a830d2",
+        "bytes": 362
+      }
+    }
+  }
+}

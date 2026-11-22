@@ -1,0 +1,9 @@
+{
+  "estimator": "mle",
+  "members_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Replication_Package/section7/reference/member_estimates_mle.csv",
+  "panel_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Replication_Package/data/panel_individual.dta",
+  "precision_standardization": "sample SD before excluding undefined distances",
+  "r_squared": "within fixed effects",
+  "cluster": "class",
+  "fe_nested_in_cluster_df": true
+}

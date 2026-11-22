@@ -1,0 +1,14 @@
+removed_path	preserved_copy	sha256	bytes	modified_utc
+Replication_Package/01_Label.do	Code-Old/01_Label.do	e63f6c75ee9ae279dca29322a821d7072b7f98314b91765506037f2611948d8e	2787	2026-09-19T01:36:23+00:00
+Replication_Package/0_Presets_for_Tables.do	Code-Old/0_Presets_for_Tables.do	70180a63321e4f2fc85c6a52a66a67d36fd677d08ec08a7be868f100c2cb4c90	6099	2026-09-19T01:36:23+00:00
+Replication_Package/1_All_Tables.do	Code-Old/1_All_Tables.do	6b728899b5b75585a3362f4130eccc87a03d18464702a57d58c11fbd6233044f	29929	2026-09-19T01:36:23+00:00
+Replication_Package/1_summary_stats.do	Code-Old/1_summary_stats.do	a634638f3e39d410b5e923de4a863a7a57497245d2cd36841ec5f76f74b4e3e8	16623	2026-09-19T01:36:23+00:00
+Replication_Package/2_1_ccei_change_sources.do	Code-Old/2_1_ccei_change_sources.do	18010e90ed085add2f70e7344d0de658d5e99ec68d4744a5677e08a739389c91	3978	2026-09-19T01:36:23+00:00
+Replication_Package/2_main_results.do	Code-Old/2_main_results.do	49a8765f3f3a9e2da038f89add386c7b4872a302af013a6af478437d4e444524	22286	2026-09-19T01:36:23+00:00
+Replication_Package/3_All_Figures.R	Code-Old/3_All_Figures.R	c00024e633ff6720b22b7ff9e1d75735c0dfb32975821abf8622aced85048a05	62326	2026-09-19T01:36:23+00:00
+Replication_Package/Figure3.do	Code-Old/Figure3.do	59521a90450e78eee028eeb5c8705080add62b5e70e426439ab3209799921dc6	8198	2026-09-19T01:36:23+00:00
+Replication_Package/Figure_Illustrations.do	Code-Old/Figure_Illustrations.do	653afd2bbb6d582a270f1d41b71e076a18ba151c359969931d208d9073ce91bc	12792	2026-09-19T01:36:23+00:00
+Replication_Package/99_1_Temp_cei_min [99_1로 통합].do	Replication_Package/99_1_Temp_cei_min.do	c1202e94040c344beb692d5a41c42801a5ff7c04c1a043c5dcda75f2571c6883	12898	2026-09-12T01:50:41+00:00
+Replication_Package/RP_ML_060226/10_TableX_ML_fast.R	Code-Old/RP_ML_060226/10_TableX_ML_fast.R	99cb243c09cb9914b3d6b7248eb1962425a235b87b404b6cba4543568692d81e	43519	2026-09-19T01:36:23+00:00
+Replication_Package/RP_ML_060226/10_TableX_ML_parallel.R	Code-Old/RP_ML_060226/10_TableX_ML_parallel.R	1a59a5a4c030f75518760b87f4c3b7012ea57eb6d89430973020d87810fef3d5	43524	2026-09-19T01:36:23+00:00
+Replication_Package/RP_ML_060226/10_TableX_ML_report.R	Code-Old/RP_ML_060226/10_TableX_ML_report.R	fbf65b3d2bbcade81159efd1bcc2bb31ff85ae4be738a07c3235838a52029c45	44566	2026-09-19T01:36:23+00:00

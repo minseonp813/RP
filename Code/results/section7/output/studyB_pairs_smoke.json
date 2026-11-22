@@ -1,0 +1,27 @@
+{
+  "status": "fresh run of supplied Study B model; main-figure alignment outputs",
+  "arguments": {
+    "phis": "0.5",
+    "pairs": 20,
+    "workers": 2,
+    "noise": "ru"
+  },
+  "phis": [
+    0.5
+  ],
+  "population_seed": 8000,
+  "pair_seed_base": 5000000,
+  "donor_pool": 300,
+  "donors_per_pair": 30,
+  "compute_tei": false,
+  "n_pairs": 20,
+  "source_sha256": {
+    "study_B_matching.py": "747ba54307a8d466488516441c0ca8bb4600caa5922fe5816859e2424df3eefb",
+    "config.py": "838ac0dc7adcf8d7df655537ca7c2dbc09358af5f888f7fe73222cbdb3f99f49",
+    "common.py": "38644d1ccd75aaeb696c43278f994df9a080d907f36a8df7a92165ca77af21e1",
+    "dgp.py": "6a0742a9dc84870ea298976c32e73456284501861808213cbc584544d7baeae8",
+    "rpd_core.py": "0fa1d12cdc926bf0d4f41104f843dc58ee85a66a4668cd791d3d5de6c1b3dada"
+  },
+  "output_sha256": "77391809b05f6eb7e8deaf42210e91abbc1fd2122b07eb51e2a929c5972979a9",
+  "elapsed_seconds": 1.4252619743347168
+}

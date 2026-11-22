@@ -1,0 +1,60 @@
+{
+  "python": "3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1"
+  },
+  "draft": {
+    "filename": "Rationality_Based_Preference_Aggregation.pdf",
+    "sha256": "f26e770deb6825148de7780c5674dd777b6a8d7461e3234a19f4b71a356a7e85",
+    "pdf_creation_date": "2026-11-20",
+    "section7_printed_pages": "38-44",
+    "table4_printed_page": 40,
+    "figure8_printed_page": 42
+  },
+  "full_c_launch_source_sha256": {
+    "study_C_data_based.py": "58bbbd2998b74886ef07f95944e0c788ba1eae2258f92ff1de54a176a59ea7dd",
+    "estimate_model.py": "bf7b93314d0a612934ea7daaacc2c9a69481107f342b57c3c5ddbb7e98e5b956",
+    "rpd_core.py": "0fa1d12cdc926bf0d4f41104f843dc58ee85a66a4668cd791d3d5de6c1b3dada",
+    "dgp.py": "6a0742a9dc84870ea298976c32e73456284501861808213cbc584544d7baeae8",
+    "config.py": "838ac0dc7adcf8d7df655537ca7c2dbc09358af5f888f7fe73222cbdb3f99f49",
+    "estimate_mm_reconstructed.py": "a3dc0d63ffc8a4bfb345eb88561b494a53645af941afa22d432c1f55a515bb04"
+  },
+  "current_source_sha256": {
+    "7_Section7.py": "6858701e86da88e716e4edbdfc76f6680f6939e2fbb01f2b092f84133b6224c2",
+    "section7/analyze_C.py": "b4c5f91de5d4ed8e19ca88cacae598c3486250b63201c4ebdb72eceab7a117e7",
+    "section7/common.py": "38644d1ccd75aaeb696c43278f994df9a080d907f36a8df7a92165ca77af21e1",
+    "section7/config.py": "838ac0dc7adcf8d7df655537ca7c2dbc09358af5f888f7fe73222cbdb3f99f49",
+    "section7/dgp.py": "6a0742a9dc84870ea298976c32e73456284501861808213cbc584544d7baeae8",
+    "section7/estimate_mm_reconstructed.py": "a3dc0d63ffc8a4bfb345eb88561b494a53645af941afa22d432c1f55a515bb04",
+    "section7/estimate_model.py": "bf7b93314d0a612934ea7daaacc2c9a69481107f342b57c3c5ddbb7e98e5b956",
+    "section7/figure_main9.py": "6037fae4de4877b26c05cd757ddc0985a1d6ad951eb07d5bb4cfde4f2c2b5fc5",
+    "section7/figure_weight_comparison.py": "677bc98d52bb07813d83a887baf7aee2dd33f988fefbde5afc03deade11ad4c9",
+    "section7/rpd_core.py": "0fa1d12cdc926bf0d4f41104f843dc58ee85a66a4668cd791d3d5de6c1b3dada",
+    "section7/study_B_matching.py": "747ba54307a8d466488516441c0ca8bb4600caa5922fe5816859e2424df3eefb",
+    "section7/study_C_data_based.py": "58bbbd2998b74886ef07f95944e0c788ba1eae2258f92ff1de54a176a59ea7dd",
+    "section7/table_precision_distance.py": "61ab68426a71ea0d31559757d80c7aef63a080f75f6d03f35f8eaa75e999a6c1",
+    "section7/validate_results.py": "b4d8d3cdb249ae3a47c3cd6e583fa5e8a67fc4b3b067ca98e7c3bb6c253072c9"
+  },
+  "data_sha256": {
+    "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "output_sha256": {
+    "estimation/member_estimates_mm.csv": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+    "estimation/table4_coefficients_mm.csv": "f374622855763679f721eecc212a37b0dd14db306114d855ba4f6936554adb6e",
+    "output/studyC_pairs_mm.csv": "64977f2d623ddc93e597df66089fc4c16d930a4b7fe6fed62bcabb03c1c30406",
+    "output/studyC_pairs_fullrg_mm.csv": "1555f28a04d88a8bfa06a8d6dc275d7da18b656f58b120cb2cfb8fe52f205a4e",
+    "output/studyB_pairs.csv": "c6f2de39bcb57cd2d061f692566110552678f52589f516c86032039d8b00617d",
+    "output/studyC_by_phi_mm.csv": "53b9a1d28c1815c3d40fb7971d9ef787de9b0da2b83898d77b62b395733100d9",
+    "output/weight_mapping_bins_B.csv": "64c80f2f5b585e6da24b03919ed2fbf1afea48cd2bd0ba13d8b97b7a3600cdf2",
+    "figures/fig8_mm.pdf": "082c4530bea3da2da54d53a1696817949e5a98cc0e8050607e50f08a2873aef2",
+    "validation_comparison.csv": "5be33e318edc0a05b4fe4003fa970d92323477fa6067edbe602acf282419a1ab"
+  },
+  "note": "Fresh MM results use an explicitly documented reconstruction; historical original MM source was not recovered."
+}

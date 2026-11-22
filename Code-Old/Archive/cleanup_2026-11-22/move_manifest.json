@@ -1,0 +1,2654 @@
+[
+  {
+    "source": "01_Label.do",
+    "destination": "Archive/cleanup_2026-11-22/01_Label.do",
+    "size": 2787,
+    "sha256": "e63f6c75ee9ae279dca29322a821d7072b7f98314b91765506037f2611948d8e"
+  },
+  {
+    "source": "0_Presets_for_Tables.do",
+    "destination": "Archive/cleanup_2026-11-22/0_Presets_for_Tables.do",
+    "size": 6099,
+    "sha256": "70180a63321e4f2fc85c6a52a66a67d36fd677d08ec08a7be868f100c2cb4c90"
+  },
+  {
+    "source": "1_All_Tables.do",
+    "destination": "Archive/cleanup_2026-11-22/1_All_Tables.do",
+    "size": 29929,
+    "sha256": "6b728899b5b75585a3362f4130eccc87a03d18464702a57d58c11fbd6233044f"
+  },
+  {
+    "source": "1_summary_stats.do",
+    "destination": "Archive/cleanup_2026-11-22/1_summary_stats.do",
+    "size": 16623,
+    "sha256": "a634638f3e39d410b5e923de4a863a7a57497245d2cd36841ec5f76f74b4e3e8"
+  },
+  {
+    "source": "2_1_ccei_change_sources.do",
+    "destination": "Archive/cleanup_2026-11-22/2_1_ccei_change_sources.do",
+    "size": 3978,
+    "sha256": "18010e90ed085add2f70e7344d0de658d5e99ec68d4744a5677e08a739389c91"
+  },
+  {
+    "source": "2_4_build_distance_panel.do",
+    "destination": "Archive/cleanup_2026-11-22/2_4_build_distance_panel.do",
+    "size": 1925,
+    "sha256": "b6474ec1623024f5ba16958a68f264a66d41b814afa672a745d87f1cc3315bc6"
+  },
+  {
+    "source": "2_main_results.do",
+    "destination": "Archive/cleanup_2026-11-22/2_main_results.do",
+    "size": 22286,
+    "sha256": "49a8765f3f3a9e2da038f89add386c7b4872a302af013a6af478437d4e444524"
+  },
+  {
+    "source": "Figure3.do",
+    "destination": "Archive/cleanup_2026-11-22/Figure3.do",
+    "size": 8198,
+    "sha256": "59521a90450e78eee028eeb5c8705080add62b5e70e426439ab3209799921dc6"
+  },
+  {
+    "source": "Figure_Illustrations.do",
+    "destination": "Archive/cleanup_2026-11-22/Figure_Illustrations.do",
+    "size": 12792,
+    "sha256": "653afd2bbb6d582a270f1d41b71e076a18ba151c359969931d208d9073ce91bc"
+  },
+  {
+    "source": "99_1_Temp_cei_min.do",
+    "destination": "Archive/cleanup_2026-11-22/99_1_Temp_cei_min.do",
+    "size": 12898,
+    "sha256": "c1202e94040c344beb692d5a41c42801a5ff7c04c1a043c5dcda75f2571c6883"
+  },
+  {
+    "source": "99_7_placebo_normalized_regressions.do",
+    "destination": "Archive/cleanup_2026-11-22/99_7_placebo_normalized_regressions.do",
+    "size": 426,
+    "sha256": "252a76354891cd0fc4dbfde581a290b87f260e3bfbec7877cbc7ae8b9542826b"
+  },
+  {
+    "source": "99_8_placebo_normalized_figures.R",
+    "destination": "Archive/cleanup_2026-11-22/99_8_placebo_normalized_figures.R",
+    "size": 3735,
+    "sha256": "88f91c5947ca62269ea945a3b095cf35cd1a749109002d76da266671dfe07c81"
+  },
+  {
+    "source": "99_20_appendix_mover.do",
+    "destination": "Archive/cleanup_2026-11-22/99_20_appendix_mover.do",
+    "size": 5588,
+    "sha256": "b2eb34e2232842dc8b7de30506bbb5f404d03ef92bd83f4ea3fa5ef0eb8a1557"
+  },
+  {
+    "source": "99_21_appendix_robustness.do",
+    "destination": "Archive/cleanup_2026-11-22/99_21_appendix_robustness.do",
+    "size": 7663,
+    "sha256": "b6286aed32e83013ddcc59d767e20c685213843196b8a833eec5953616aae49d"
+  },
+  {
+    "source": "99_22_table4_placebo_normalization.do",
+    "destination": "Archive/cleanup_2026-11-22/99_22_table4_placebo_normalization.do",
+    "size": 5153,
+    "sha256": "05240ff3d2f8c52c8e9d103c3c0dcb9903e2d69f2fe5a11dc41018b25f2a5d6f"
+  },
+  {
+    "source": "3_All_Figures.R",
+    "destination": "Archive/cleanup_2026-11-22/3_All_Figures.R",
+    "size": 62326,
+    "sha256": "c00024e633ff6720b22b7ff9e1d75735c0dfb32975821abf8622aced85048a05"
+  },
+  {
+    "source": "99_6_placebo_reassignment.R",
+    "destination": "Archive/cleanup_2026-11-22/99_6_placebo_reassignment.R",
+    "size": 21356,
+    "sha256": "df940f3e57a7d1ba5f2833b6de3e7029db0d00353b10cfae707e6c15ee48b1fa"
+  },
+  {
+    "source": "99_6_placebo_reassignment_hm.R",
+    "destination": "Archive/cleanup_2026-11-22/99_6_placebo_reassignment_hm.R",
+    "size": 21344,
+    "sha256": "d054d089ed27e2c9e1acea5d473cf25bd99d6cb3d0b4669f894b61c28c676dc2"
+  },
+  {
+    "source": "99_6_placebo_reassignment_maxmpi.R",
+    "destination": "Archive/cleanup_2026-11-22/99_6_placebo_reassignment_maxmpi.R",
+    "size": 21447,
+    "sha256": "6ae946bf2e3f68b5ac249a6795cd91337e76f684f26c497802da46c15d5cbe9e"
+  },
+  {
+    "source": "99_9_Tables_Appendix_Backup.do",
+    "destination": "Archive/cleanup_2026-11-22/99_9_Tables_Appendix_Backup.do",
+    "size": 34840,
+    "sha256": "a070672242f84611eb176741f2f25a9eecf86c07ea79b90860388cf20ae4975e"
+  },
+  {
+    "source": "99_10_Figures_Appendix_Backup.R",
+    "destination": "Archive/cleanup_2026-11-22/99_10_Figures_Appendix_Backup.R",
+    "size": 15429,
+    "sha256": "26f1be62c03daf82c8954197f0c08f543cd1f337a0e6cff5880c9784cb23591d"
+  },
+  {
+    "source": "99_9_disjoint_choice.R",
+    "destination": "Archive/cleanup_2026-11-22/99_9_disjoint_choice.R",
+    "size": 11655,
+    "sha256": "0f60dfcdbbc768f088403829d19951de0969fe82d947b5976671a9eb42eeb0ef"
+  },
+  {
+    "source": "99_10_build_odd_even_indices.R",
+    "destination": "Archive/cleanup_2026-11-22/99_10_build_odd_even_indices.R",
+    "size": 5017,
+    "sha256": "7f03df1947daf235667c0ff3bd5333778a7c2e541544f4fa5e84b120c7a60c02"
+  },
+  {
+    "source": "99_11_taking_turns_permutation.R",
+    "destination": "Archive/cleanup_2026-11-22/99_11_taking_turns_permutation.R",
+    "size": 17699,
+    "sha256": "6833c4333f9a43d6d6b00432842ca7288bfbd877a8bf8a38a3fa46880ef22323"
+  },
+  {
+    "source": "99_12_taking_turns_robustness.do",
+    "destination": "Archive/cleanup_2026-11-22/99_12_taking_turns_robustness.do",
+    "size": 8383,
+    "sha256": "4d9c25e2eb3fb328c6a50edee78da0b693a4d18cc435fea230969337fe08a31b"
+  },
+  {
+    "source": "99_13_taking_turns_figures.R",
+    "destination": "Archive/cleanup_2026-11-22/99_13_taking_turns_figures.R",
+    "size": 4730,
+    "sha256": "8076a3d58f21e3150494e7ba70b164b2ee6fb38b8e198020f76a8e91a433923c"
+  },
+  {
+    "source": "IminusM_review/02_ccei_ra_analysis.do",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/02_ccei_ra_analysis.do",
+    "size": 14056,
+    "sha256": "a86d1fb136334a8d360cccb07c2951355449471ad6c871fa2d00c53c503c924d"
+  },
+  {
+    "source": "IminusM_review/03_review_outputs.R",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/03_review_outputs.R",
+    "size": 14967,
+    "sha256": "bee25e5a772095cdcff3dbbef4214c0a5c18e673c9f2739a9a22cea3a0867e8a"
+  },
+  {
+    "source": "IminusM_review/05_alternative_measure_analysis.do",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/05_alternative_measure_analysis.do",
+    "size": 6071,
+    "sha256": "f7ef1893afa05866b10b733183909535fa7cbee25a39ccc95944468e26eee86c"
+  },
+  {
+    "source": "IminusM_review/06_benchmark_sensitivity.do",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/06_benchmark_sensitivity.do",
+    "size": 4139,
+    "sha256": "b98e6f8eb3b23280e9030182cadfff6c6902e57406be86d690e03773b3e5e6f4"
+  },
+  {
+    "source": "IminusM_review/07_hm_sample_stability.R",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/07_hm_sample_stability.R",
+    "size": 2675,
+    "sha256": "5f097cf618b51f32ab843b81a63d4908dfa7554bf29a0d97d9ee3dfa8832a58a"
+  },
+  {
+    "source": "IminusM_review/08_hm_sample_stability.do",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/08_hm_sample_stability.do",
+    "size": 3113,
+    "sha256": "300c8e9189ba7f6827adfe47cf9e42ac9621bb2570990e280d016a79c1015bcc"
+  },
+  {
+    "source": "IminusM_review/10_export_adopted_assets.py",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/10_export_adopted_assets.py",
+    "size": 1874,
+    "sha256": "bc7a9e3c25c8d16a1a892a769b043e072c0a3cbfee2b9e358c58b9cba5dc2926"
+  },
+  {
+    "source": "IminusM_review/ADOPTED_SPECIFICATION.md",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/ADOPTED_SPECIFICATION.md",
+    "size": 24199,
+    "sha256": "00b714402e0e54927ac18bdb416994ba0b77ce1b1d8c0c57ca4b5d96f539d3ab"
+  },
+  {
+    "source": "IminusM_review/README.md",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/README.md",
+    "size": 10424,
+    "sha256": "4e4369790e046d9b52f2c6b76498857ec53c1e0ea24d41f1826b4989668d2617"
+  },
+  {
+    "source": "IminusM_review/outputs/DECISION_SUMMARY.md",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/DECISION_SUMMARY.md",
+    "size": 5496,
+    "sha256": "7b940bd85c7c78f0c8c6748436b68973749a4301fe88e54cd10df4cc62113992"
+  },
+  {
+    "source": "IminusM_review/outputs/REVIEW_RESULTS.md",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/REVIEW_RESULTS.md",
+    "size": 10809,
+    "sha256": "988ec58a0c5c399071909007a84053fc5f08453f82fd090a3f7a767fbdee1cfb"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/hist_IminusM_ig.png",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/hist_IminusM_ig.png",
+    "size": 129146,
+    "sha256": "8fa3366edab44f9339f35685d6476b4b2df82d605c90cfd46c3840891a381924"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main1.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main1.ster",
+    "size": 25377,
+    "sha256": "32ff5ddc03b6b9ea84cf7beb7615d28e7cb1a98422234b6b8daad1d438336529"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main2.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main2.ster",
+    "size": 39947,
+    "sha256": "45be073fcec7b6cfdc37d1a685c8856c5bbba7ec4690716e47d3d57a0f7ddb1b"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main3.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main3.ster",
+    "size": 38588,
+    "sha256": "a351f8dacb8fd62f74076103489977cead382cc8618b8a4a8f56e02581675d59"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main4.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main4.ster",
+    "size": 25325,
+    "sha256": "1ae58eca70460ea60a47ebcf2f181e669f6e9531253cf6b3af0a34c6cfca731d"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main5.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main5.ster",
+    "size": 39919,
+    "sha256": "02ab58dd50541ff02cb280c79c2572c3cd51697ad7030da0dcaef4d1e6e200ad"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/main6.ster",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/main6.ster",
+    "size": 38560,
+    "sha256": "ef06e24e636b41dea9402814659d7d514d09bc5ab68945155f42b7c860e9dfc9"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/table_bargainingCCEI_M.tex",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/table_bargainingCCEI_M.tex",
+    "size": 3009,
+    "sha256": "e667fc0c8aa4ff3865ec0a41e1d8287aedd30fed5760893856f6f938495c42fb"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/table_bargainingCCEI_bothlow_M.tex",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/table_bargainingCCEI_bothlow_M.tex",
+    "size": 715,
+    "sha256": "739269e5d03147b63666923069e6d01f22fb39a04d902cc191a2fb44919f6b3c"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/table_bargainingCCEI_buffers_M.tex",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/table_bargainingCCEI_buffers_M.tex",
+    "size": 1864,
+    "sha256": "9b9c35b0bbb21becad75fa5d6919ee0f870825f78bdaa3feea68ed4ba7b34bb8"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/table_bargainingCCEI_mover_M.tex",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/table_bargainingCCEI_mover_M.tex",
+    "size": 3800,
+    "sha256": "6a1021cf0ef2ddcbdbccc9f7a281a7cc1777f013d6946ac600f08151dd26f774"
+  },
+  {
+    "source": "IminusM_review/outputs/adopted/table_ccei_summary_IminusM.tex",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/adopted/table_ccei_summary_IminusM.tex",
+    "size": 1149,
+    "sha256": "f11cb4f27ef9d5927e8eee01e3f1523a1cb48b812ebc2aee17d2fffd184e9de4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "size": 578592,
+    "sha256": "3253a4dab72ca14b1aaca27ed8f3d4a4beb13e71e39b87dbdc7c85b72a2876f4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "size": 45470,
+    "sha256": "09d746b8da24ec3d394bbbde34bf2faec26589bf4327769d49177d4b629b4e3f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "size": 43241,
+    "sha256": "c780098c78577571ec42bb7bc0fb33e3501c0ad987153edcfb089a8ced15f335"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "size": 44319,
+    "sha256": "d9d84a7d7f07fce2c8193e62919e40165726ffbfdff629e22a9bbd2d65cb9e16"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "size": 45351,
+    "sha256": "0af634d301b864defa247c570c334c27aaae7023e735601d4095cb81b139c947"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "size": 44601,
+    "sha256": "f1b1cac364c9d0ee72b59e2b3e3d293a0d7b99afae69b8ef5c625d535b40da86"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0005.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0005.csv",
+    "size": 44184,
+    "sha256": "24b9eeaf27333ff3f97b90bb23809fc0d1b28725cd6b385ad6b59b5ad9ec452e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0006.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0006.csv",
+    "size": 44157,
+    "sha256": "07d0addca622f444cc40125d59665a5940acd5579baf1cba9b43298025bea813"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0007.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0007.csv",
+    "size": 44830,
+    "sha256": "992ce87e8ba5e49a0e28c83bf211ccec6a7e7f868cb11fe1522ff7a2798feacb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0008.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0008.csv",
+    "size": 44750,
+    "sha256": "dd23d751a053336c1d298d4249f57b792fda17dcc978befa644886b5615f8781"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0009.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0009.csv",
+    "size": 44464,
+    "sha256": "ac514853d2c36e3b843f701464c2d7bf2d56eaefa80cfce04099c3f9acc1be32"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0010.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0010.csv",
+    "size": 44398,
+    "sha256": "4f3ba9a219b624d7a5723ee954498444eb08b1cf3d301f809b16fdd6e562c81e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0011.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0011.csv",
+    "size": 44245,
+    "sha256": "c044c06857c381be4055c1db42ab4932299f48e950e4785845a054af3cc7c912"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0012.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0012.csv",
+    "size": 44254,
+    "sha256": "a49422b289136411242ada0fb5b49b22663cd93eeacc8119f4e20b9e263cf563"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0013.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0013.csv",
+    "size": 44595,
+    "sha256": "f05477e54e364f11db7532123f66474dee376c92f826c32e6f8892f4b2892eb5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0014.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0014.csv",
+    "size": 43501,
+    "sha256": "326bf855c9592a23e3f0e0307309e381ad9cff129e1e43c4ff9525f38019c5ac"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0015.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0015.csv",
+    "size": 44828,
+    "sha256": "f540b0b7d8f8c8f55ceddbf41bdfe1af3ab2526e4dfecd61179f478b3383d8f3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0016.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0016.csv",
+    "size": 45040,
+    "sha256": "f6632a24383e5614787b7a5182345acc75c0f41ba53d7c2a26dabdd7f81301f2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0017.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0017.csv",
+    "size": 44135,
+    "sha256": "e2f5e8886faa64b4948c642b7e5d26ba2e67a0857ec768e81db7ee9069c7c237"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0018.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0018.csv",
+    "size": 44434,
+    "sha256": "0869ee5613bb8bc92412d7eaf2842e8fb228f2df4f58b28f226fad34ae117d78"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0019.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0019.csv",
+    "size": 44371,
+    "sha256": "3cf0de44606cab942da84fb2b5e7432e83366e321d95af35312cd1df0897548e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0020.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0020.csv",
+    "size": 44583,
+    "sha256": "cc06c95d22067a2830869d94b35f3a08e0ab00ad7872d8a33fd8fca649d0ecff"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0021.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0021.csv",
+    "size": 43872,
+    "sha256": "9137296c04e01f43975cf1d06c12f121514d02a1ac04a822039ac116e0b37b58"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0022.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0022.csv",
+    "size": 44116,
+    "sha256": "54e00419f51cc93b443c1b83e6bef10c6c7cac2e91800853fadb458d871e3dc2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0023.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0023.csv",
+    "size": 42309,
+    "sha256": "6b1aa5974e2f13af11c0dc26ab3c2b4c95a80a076cc37e9ee832dcc9fb8f38fa"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0024.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0024.csv",
+    "size": 43695,
+    "sha256": "8c082313e6b65131f0af2a6d61a7d1da7fc214f8f7b174b25e06a3bfe33492a8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0025.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0025.csv",
+    "size": 43671,
+    "sha256": "cfdee95f83b5690afe5ebc273444c64edde607023e795a64bbc31f51b3e65c76"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0026.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0026.csv",
+    "size": 44669,
+    "sha256": "96fd25e21ce9bbad2b5ed8d0781bdb5aeee0034e868b22ecbf6e223b6fc100a8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0027.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0027.csv",
+    "size": 44555,
+    "sha256": "720fdeb4eec4872079ac0d7591588665b73a01b8437fe6971dcbf30ac94d1a6b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0028.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0028.csv",
+    "size": 44306,
+    "sha256": "460055b1deff4134f8c0d5fc8426b6fe064f139529bdb1bf01c43b66891e1906"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0029.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0029.csv",
+    "size": 43854,
+    "sha256": "715ae36af5600e29a2ae817a372e0a47f340b524002c34fcceaea79c5da99e93"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0030.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0030.csv",
+    "size": 44419,
+    "sha256": "9e0983af76c3d31088b6d4d96649f7a4383644a310608870a0d799eb15021dc9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0031.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0031.csv",
+    "size": 44757,
+    "sha256": "0092d4248c9682b082fc6ef767e39e58c331bfedfc68310fbf23a79497734661"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0032.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0032.csv",
+    "size": 44232,
+    "sha256": "ac796ab91822b8385db953e6453fc51d493a27aa8104af9c62874c58cb4f9786"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0033.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0033.csv",
+    "size": 44888,
+    "sha256": "5e08c1a746b76f56cae0963a2eb1ffffb87e813953ee625e9de31e802bca9a5c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0034.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0034.csv",
+    "size": 44180,
+    "sha256": "c31b88bce4f422fd941df820ebabb0abfe3f967da7fe453ab40929a8d3cfe33a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0035.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0035.csv",
+    "size": 44106,
+    "sha256": "c93f4605538c6aed9e52a130b2689f81b89dc56c9f082f908dbe9d8f37886910"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0036.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0036.csv",
+    "size": 42705,
+    "sha256": "23eca1082e5911e71cfce3b7003fee2963ee5188302d682a2c446db2cc806a73"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0037.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0037.csv",
+    "size": 45230,
+    "sha256": "16650b7a9cea2018e0d64e16af4cbd2bd4dc4740b014dcf29903e5ecb0b836de"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0038.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0038.csv",
+    "size": 44487,
+    "sha256": "4adec9f2047825a912e5059459dcd3362b14b99b7196a7fb8c5a4fb8b77a8aab"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0039.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0039.csv",
+    "size": 44592,
+    "sha256": "9127d120f13e047c9506d693cf8d6bd83bcd8cee17470241dce5af79d791d449"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0040.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0040.csv",
+    "size": 44017,
+    "sha256": "99f0ca5df83cca6ba6a72e7580c9b3e2be933c3c87af3416759f29b7728c0b7b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0041.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0041.csv",
+    "size": 43769,
+    "sha256": "24ae9ecbbe68bf7d74cbb39543a124588630752928ca456e45d131f341eb0f73"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0042.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0042.csv",
+    "size": 45055,
+    "sha256": "fceb9bef18d45d64ca77d519ad165608c46b740eb1e7f8e94eff60a9fce2e071"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0043.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0043.csv",
+    "size": 43145,
+    "sha256": "ca1b1bb30b5b31362a0c6a3163deab54420f554efc3abc94ed044efa15be8fc6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0044.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0044.csv",
+    "size": 43354,
+    "sha256": "f8c50b9f4982b4b057aead1b366ae32d0de14e2aea9f76aecb6c23b5d5f2b92c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0045.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0045.csv",
+    "size": 44373,
+    "sha256": "ac3fcaa99068e3ff39331007af0c565eb320bb86455a2282775a6472a5bce7b9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0046.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0046.csv",
+    "size": 43723,
+    "sha256": "2957b0c6174c62239bbd76688844076fef40f78655566b5028fa323ac5cc5f6a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0047.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0047.csv",
+    "size": 45482,
+    "sha256": "8ca0f21ee4b8ab8510929586fbc05bf261eba8c39d9c3dc3c781fbe0192339a5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0048.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0048.csv",
+    "size": 44527,
+    "sha256": "d723f3c58a1f9430e996c02cb5129d8ba3e58476e3219f17c174fc6df819ccff"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0049.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0049.csv",
+    "size": 44390,
+    "sha256": "5042f425e3e9444786fe9dfdde3efa80795a948195d4856ac92428e453b8e1b0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0050.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0050.csv",
+    "size": 44745,
+    "sha256": "04c13a6bdca92a56d62b9913e5346e40aaf40775c2e59a9c70e37c29482df091"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0051.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0051.csv",
+    "size": 43985,
+    "sha256": "2524b733e147df39dd9445997372bebc29ded6b50e201040c27e511fbc4ecf41"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0052.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0052.csv",
+    "size": 44091,
+    "sha256": "bb07685301b607b17ba70e41b90b3cf8e26ab4eb4bee8a15eee7aa80648830a5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0053.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0053.csv",
+    "size": 44360,
+    "sha256": "042037f2d4bc173bb6978d72c5aff94492963fd1cf2d48ff7a1874021966a8d4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0054.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0054.csv",
+    "size": 44386,
+    "sha256": "07b223280672ea9f0bb3bcf677b7d8d121d74fbde5d8d759c5fc96a4b4f8aac4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0055.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0055.csv",
+    "size": 44262,
+    "sha256": "cf0ba523d069e7fa7f97c3608ad924cfca55c96c87ef098d8c94cde204c53efc"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0056.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0056.csv",
+    "size": 43812,
+    "sha256": "fcd8a781f686ca91b0576bc8f413753427faba3f2f7d5b76606369c984d1272e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0057.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0057.csv",
+    "size": 45036,
+    "sha256": "c247e56ef69c8ebd1ea5eccc8ebad60460c8d595dd502aef06118fbfe7ca0bc6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0058.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0058.csv",
+    "size": 45036,
+    "sha256": "e39eb9289721ddd4cbde6353e411f46dc33f9927c006395f9140c3c073786b73"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0059.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0059.csv",
+    "size": 44014,
+    "sha256": "66f5c8553703f4a6eaa913a75efff8eb7291bd130355f97116ac2c25b47add3f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0060.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0060.csv",
+    "size": 42967,
+    "sha256": "763bed3636982a628d2042715c01bffb75c365075ba9f93fa77eafc6da338348"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0061.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0061.csv",
+    "size": 43265,
+    "sha256": "09f6fa9d07561d55f037e22c94679d2795ee36fe9209423830af7eece1954e75"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0062.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0062.csv",
+    "size": 43804,
+    "sha256": "50a20cd7d0c7f0cd49b4aa7ffa4df13624809a62e9118ab269774c5727153dce"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0063.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0063.csv",
+    "size": 43627,
+    "sha256": "d69037a927516887ae3386246ac403915715ce5581218367827559ea10435b60"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0064.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0064.csv",
+    "size": 44162,
+    "sha256": "1cc3ce6ed84b71b4c990d40de79e3b196334296025e537f700da93f1e42ad5a1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0065.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0065.csv",
+    "size": 44382,
+    "sha256": "e2091718f161e8c73602a39d3ed8aba6b80207397d1cfc40f2538d29266f09c5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0066.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0066.csv",
+    "size": 44168,
+    "sha256": "8a4a82ccaac87772b43469e6b2e5ec27b6adc8070f56a3cc812450cc301fa8e9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0067.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0067.csv",
+    "size": 44917,
+    "sha256": "dee1ac87f9b1c54c81a6702ff5707b1a1d0e3c841b70f65f5be006439f38acb1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0068.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0068.csv",
+    "size": 43415,
+    "sha256": "d240814746649034f269f9dd2c0641bc6eea5165ea6864e31684bd4e663a0a01"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0069.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0069.csv",
+    "size": 43093,
+    "sha256": "a88cd331335f844b1b51f4847b7b858feda1cd698ed39743d4b6cee2153d616c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0070.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0070.csv",
+    "size": 44013,
+    "sha256": "d35e40b9bf9342c21ffd3d691c6595f4c64996ebbc491d6a38dd68c6429744eb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0071.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0071.csv",
+    "size": 43873,
+    "sha256": "bd7905ae4e141d91e7d33c4c6f12ebab3fe047d1715574e90eee895265a4265f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0072.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0072.csv",
+    "size": 43209,
+    "sha256": "faf7d0d30f95c9a4f499d9d7bd0ad132b93c092dd322d132211f2e2175c7320a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0073.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0073.csv",
+    "size": 43972,
+    "sha256": "6e25df4eea0d2074274ef18c8d121b087c70ac8d0a4aa0f460abb13feaa00f3d"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0074.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0074.csv",
+    "size": 43479,
+    "sha256": "66da71b5a9750fe617a1f33ee0fa9b72661c5b7836fd54034e738286e4fb3a7b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0075.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0075.csv",
+    "size": 43968,
+    "sha256": "5675b15c13ba9d8832e18a0e4874c8103b6b57c0d45b470aad6b87c1a7a60acd"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0076.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0076.csv",
+    "size": 45212,
+    "sha256": "aac4ec27ad662eb63dc1b7caecec38a9957daa7962eb5f2d298d3b9430b17ac0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0077.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0077.csv",
+    "size": 45014,
+    "sha256": "a48601563aa49ac25bbec06483182a6942b4341d8801dd08aa8d9cfcc0e761a3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0078.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0078.csv",
+    "size": 43606,
+    "sha256": "01184a68d108ff0d8704fecfe6f71ec89c5431cfcae3ba8b656baf4302e764e1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0079.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0079.csv",
+    "size": 44719,
+    "sha256": "6ebaf03dadeed93649ba399d17ff4c59fff867d108a98fdfe56fdb37de8e51f1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0080.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0080.csv",
+    "size": 44074,
+    "sha256": "2cade49f1739c457519fb17dce0de447dfd5a82b5285c88b7cc35c656db78fe2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0081.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0081.csv",
+    "size": 44345,
+    "sha256": "0382b7b9ebae918126dd170f68f76581042f5ff2a4d3d1d914546feeece12eda"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0082.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0082.csv",
+    "size": 44388,
+    "sha256": "ff8fdea2e19ab8dfdf92ed03a94101adc64cbec1664e4bc4d86da7dc599c9e07"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0083.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0083.csv",
+    "size": 43557,
+    "sha256": "e572bc9db45e3cb60b53e74ed413488a867ee4b576c24116f4fd6a1b91ec6e60"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0084.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0084.csv",
+    "size": 44399,
+    "sha256": "64c1fce00b7ec7f89143e594789133269e169ccc2e4e4190ad727d33187f2d3f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0085.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0085.csv",
+    "size": 43926,
+    "sha256": "7ec0e03ea82dd586affa2db786f086e458e75c6a93b525dbe27df56a7d9a5812"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0086.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0086.csv",
+    "size": 42834,
+    "sha256": "23c7292756eb7a11b88a8a9b2c612dee97b90151ae2a06fff48f4704462c2a45"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0087.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0087.csv",
+    "size": 43449,
+    "sha256": "31669a979801301f7a033621c9165591126b24eeb19d4930a9e80596ad3e412e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0088.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0088.csv",
+    "size": 44279,
+    "sha256": "f6ec7b2b71c00d2735c6cb242aba193f84d5a058767b458c934894bc63357e5f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0089.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0089.csv",
+    "size": 42765,
+    "sha256": "1d5a7363b84dfca8548ecf7b9aed1d2af90ebc70b3f5b7e571b35f76a8a56daf"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0090.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0090.csv",
+    "size": 44274,
+    "sha256": "64e2b76ddaac01c145890a696171dfebeb067d7de4ab4b95bb9e120fad1cc0ac"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0091.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0091.csv",
+    "size": 44704,
+    "sha256": "18bfd4b7650c2a98ff21313813673a68590df47547c89e6581e1b67f0ffb300e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0092.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0092.csv",
+    "size": 43998,
+    "sha256": "5cdb04bdc4fb2886e0c73eea5b446beaa61e179d6ef98097d22953ee9b874b70"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0093.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0093.csv",
+    "size": 43422,
+    "sha256": "6921a69d7de412da494ea9267b06529fe7f09852f3eb3f51cc7b6bef26f14228"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0094.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0094.csv",
+    "size": 44258,
+    "sha256": "0eec1791a241816ac1c5486b78d9a175bf8a6515c035199a1e83faae2508f82a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0095.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0095.csv",
+    "size": 42282,
+    "sha256": "091bf0f300c67386156c605126e269523dedfe153fd1e155d731426a5711d67d"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0096.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0096.csv",
+    "size": 43998,
+    "sha256": "ddf96acc568680a0fe0a0b071172c5397846a9f869be46335b23df8c2207b3b6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0097.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0097.csv",
+    "size": 43729,
+    "sha256": "eb5bbe87b516d4cabe08b0dca7f6a05e2a9791c8136b7ae7dd51a461205a7a86"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0098.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0098.csv",
+    "size": 44125,
+    "sha256": "f5d7d2590cdccf25a75386952f06ee600a92a7f145824499cb47b7a61858865e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0099.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0099.csv",
+    "size": 42554,
+    "sha256": "e0aa28b179bc82a7c4d382ecabbebf48705453a3b40aaec44b82a1bc44797d54"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0100.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0100.csv",
+    "size": 42923,
+    "sha256": "bcb738544c0bf2d6dab322b5948c13a67bfafbdb8632ba4f17bc5fe44f4299a8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0101.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0101.csv",
+    "size": 43469,
+    "sha256": "112370adf099d436e263e9921b049f389c9d2c5ce60cb0c7a0df2f6e9e780e9a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0102.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0102.csv",
+    "size": 42944,
+    "sha256": "6c101415334780549dd9e2aecfe860a55f1509da8ee0283ac00eb58a1ce5f664"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0103.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0103.csv",
+    "size": 42784,
+    "sha256": "44bc8bf62f7ebd113c08ad98eac7441299091f8f8f94e9723a46bdb41ec1ae43"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0104.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0104.csv",
+    "size": 44943,
+    "sha256": "c5a63f4d8dd43777ee964ad218e566660d0d3a60286abcaaa0760751888eaea6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0105.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0105.csv",
+    "size": 44017,
+    "sha256": "f0116143f77c5beff6a4decdd269728b6b208eabfb793bdd48a2400e13d6cc65"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0106.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0106.csv",
+    "size": 43289,
+    "sha256": "e3d0b94b583c694522fdf48f0763b40a61b66355266cc5430378477384b9977b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0107.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0107.csv",
+    "size": 43314,
+    "sha256": "1491d47c16008b3ad79c736cbb7907e36ec2e6b9ffa42ce20663dca725891d81"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0108.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0108.csv",
+    "size": 43776,
+    "sha256": "ba8a2841f610a5672be516abea49d8473e2c5509e790a4b84badd621c0da1d62"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0109.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0109.csv",
+    "size": 44242,
+    "sha256": "01393ca73177937f119e554498983ce8b9a79beba54947cf3f5b25218fa6a9da"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0110.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0110.csv",
+    "size": 43519,
+    "sha256": "e1f299e84b3939ee4a22e7f37f90798ec13b4f4c2c0128b38eceb85e319e6d1e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0111.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0111.csv",
+    "size": 43595,
+    "sha256": "190a79227ce29c07937f4af3a11391e629e93e803dca29be0dc99b406611da92"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0112.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0112.csv",
+    "size": 44022,
+    "sha256": "b16119ae1ba19bd1b7ff40bab7a31a4bb37db30fecbee208428a1a42599db774"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0113.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0113.csv",
+    "size": 43108,
+    "sha256": "35df9019e5e56d03d55ac95ea4e93a3a6cf1f67c60056ce1e600d3da799b3c18"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0114.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0114.csv",
+    "size": 43477,
+    "sha256": "447dad28802076ce56dd7b97596d144540f59fd563f5ab0a069aecd261a5955c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0115.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0115.csv",
+    "size": 44176,
+    "sha256": "9fe1396e38fe62991a015f74787d2ac011b72d0e76d8b41794af46f931e1a6d3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0116.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0116.csv",
+    "size": 44490,
+    "sha256": "c12a92796e898ecf36acab868eb84ce7bb18b8e3a9fc15a9f4e66f9d648d18e5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0117.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0117.csv",
+    "size": 42872,
+    "sha256": "b866fc46b847ae57bab8b311ce882af11f422f5e90074bc2846562ad4c5c2914"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0118.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0118.csv",
+    "size": 44833,
+    "sha256": "d2c7451115711cb68bc1b45a88849102cc485a1af001985961c91a1772237aa0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0119.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0119.csv",
+    "size": 43793,
+    "sha256": "a8f307fce908a8977ab2e7b23a7abe6782c00cf849cd3784af4ff5cca4206864"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0120.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0120.csv",
+    "size": 43934,
+    "sha256": "1b46ae39943508023ac4f231c3cdf7ac80175a8a4b7ebd58bed925a0c49e3460"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0121.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0121.csv",
+    "size": 43314,
+    "sha256": "b38e20641a9451065cf28a4d1340c73463f8a6c58dffa0810787db85f8b93ea9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0122.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0122.csv",
+    "size": 44627,
+    "sha256": "f2dc457224c60c90360822d37964658ad1f09b9868ae76d0b3178fba47f768e6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0123.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0123.csv",
+    "size": 43874,
+    "sha256": "31588b3354049e58b4c226aa6275cb384b756100f0bd58fa39ea558bb30e5225"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0124.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0124.csv",
+    "size": 43593,
+    "sha256": "00a60520ee3d25fe2b8bacec6a61f8a95568574a3bea8a5e2898e5f993dffa97"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0125.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0125.csv",
+    "size": 43389,
+    "sha256": "83cb49f6d5ed6b3103249b05ac3e73587c83822e89d2e6627c8ce560d985c1c1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0126.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0126.csv",
+    "size": 43566,
+    "sha256": "ae554cd570ea7d8d10161681ee9f9648f84db9a35316b81f0065298f518795bd"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0127.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0127.csv",
+    "size": 43110,
+    "sha256": "023e5e4d4188f177a98669a50b9761e42bed648ac4efc05d1f186bda24de3573"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0128.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0128.csv",
+    "size": 44488,
+    "sha256": "3691aed41ff097c625d32b72ab8d972b652df11042d4922d18115c8763471b32"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0129.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0129.csv",
+    "size": 44168,
+    "sha256": "021bb29b428296b159eb83c81cfe2d9841efa5c82efadda8f16f9429c7f1ecb1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0130.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0130.csv",
+    "size": 43525,
+    "sha256": "c3dff9d20683d2d88c0771db3629deef50aead99f5141d10d91395d8f8538152"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0131.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0131.csv",
+    "size": 43687,
+    "sha256": "a9dfc489998b601021dd40c35155bf6ec82f81cbc2ea8b9d1db34f8f0814d668"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0132.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0132.csv",
+    "size": 44069,
+    "sha256": "58bfef965cf6795c71cfff1174f6a48498c01a55b27cb6de5e49699bb4ac6bae"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0133.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0133.csv",
+    "size": 43151,
+    "sha256": "fe892513566d96405a28b4be691b7f15c5527ab15a1ef207ed08f0c5a7c6cf74"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0134.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0134.csv",
+    "size": 44233,
+    "sha256": "73917c8b6454a6acf76e66c91013719277b6e63ee9e325a2f4dd57052bdf0389"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0135.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0135.csv",
+    "size": 44081,
+    "sha256": "604e45420969507aecf24856cd580df5fe50f0847818a441b2a5eabb12f3a1c8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0136.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0136.csv",
+    "size": 43102,
+    "sha256": "08dbc4468e59b9f4d5df08ac8bd36faa929fb7b3675f24ee4c47b1980d7ead90"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0137.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0137.csv",
+    "size": 43106,
+    "sha256": "de56aefa8aecdf33827bf213ad7141836ac1ec09ef664be7e4028bcc9a41f63c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0138.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0138.csv",
+    "size": 43198,
+    "sha256": "14d3ef0fe24d1b20c2e7b717523dd390bd9f4e8c01b6e47e719bca34220614f0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0139.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0139.csv",
+    "size": 42718,
+    "sha256": "44483f78fb41d609d59843b60de40ea99df6184231352fac9cd737ba1cc543c8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0140.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0140.csv",
+    "size": 43716,
+    "sha256": "1fca6f6b3f21c3a9e07ac52e302593a728223fa17afd3776ce3b47110a8ee080"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0141.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0141.csv",
+    "size": 42546,
+    "sha256": "df7b9a7d030a2b68ec0b4ca369c45873700de075d422ea945cd483c7fccd6453"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0142.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0142.csv",
+    "size": 43537,
+    "sha256": "5dc304b99e6e3fe5b77ed73004deeb454bce1c0c19e4fc3b0bdfe761e9f739aa"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0143.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0143.csv",
+    "size": 44217,
+    "sha256": "34aed20171168099cfbfbf453ae7bcf209e074d7194a54d808a3fa1bdf0ee71a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0144.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0144.csv",
+    "size": 42689,
+    "sha256": "bb062ebe23b60b9ffb18401fa0565f9790bd57a667bff028cb1eedfa7a48b4c2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0145.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0145.csv",
+    "size": 43848,
+    "sha256": "55978aef1ea20d30bc8833163b10f332e7e57c45e05aaf6f3fbbae2eddea721e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0146.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0146.csv",
+    "size": 42804,
+    "sha256": "bd19d926dbab450254fa76c843088c2181e25d39a853ef18ae4ba800f06b584f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0147.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0147.csv",
+    "size": 44406,
+    "sha256": "4cddae7ca38f9cd4042b884d0d0f1b68742e93914718178ba45b2c565344a464"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0148.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0148.csv",
+    "size": 43220,
+    "sha256": "c6ae89bb5a26282718f3255b1792006254f2c93400aeaad4853b22e9a71ea364"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0149.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0149.csv",
+    "size": 43648,
+    "sha256": "acd7fb5e3f7f8d3515bc623a9227447b02f38915165fddcda388850d0a4cd05f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0150.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0150.csv",
+    "size": 43938,
+    "sha256": "dc9ca8cc1d0a82777b440cccc8781aac62651f426cb972cc62e95f5c6546cbdc"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0151.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0151.csv",
+    "size": 43808,
+    "sha256": "7ce5d572753361e431ec1d81fe12c45e63d37ad11ada36523197cec8deb379a1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0152.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0152.csv",
+    "size": 44085,
+    "sha256": "e6040b269c374e9949363405f919124a9adb606ba80c1916137790c16ef5ea13"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0153.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0153.csv",
+    "size": 44284,
+    "sha256": "51bcbedf21012b855c551233789c42b0281a82320879c177fa97e8b72b9c68c0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0154.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0154.csv",
+    "size": 44055,
+    "sha256": "71ee43ec7b2a162211c377a5bd235163ee8cfa1894fc4f273999d8b4b2a6daaa"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0155.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0155.csv",
+    "size": 43006,
+    "sha256": "5225bcdc1bd1d8c5d264b3c42ce65684c0f061475b808c4ee800e926301bba67"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0156.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0156.csv",
+    "size": 43171,
+    "sha256": "bbe0f4455769fdfca3b2340a908883a972401112deb4714d97140b5f89001791"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0157.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0157.csv",
+    "size": 43803,
+    "sha256": "676a5681ce922d72691969766a3cb68f7d28569df8b03836c139253ab7e5a165"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0158.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0158.csv",
+    "size": 43182,
+    "sha256": "3dfe232adb5613b7bf068884cff4e8746dcde2533d76382fd09711f6986fe296"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0159.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0159.csv",
+    "size": 43862,
+    "sha256": "060a75c7b55f2fb8e997e63dabd7d2525a8d4a08fcc87e2835ff01b8070c6570"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0160.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0160.csv",
+    "size": 43266,
+    "sha256": "48fa04ee87dd7bfd06ca8a8cf09d011009b1da468b8ba06c4b22a00c98c25f7c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0161.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0161.csv",
+    "size": 43550,
+    "sha256": "fbd4e92e45bf82183a598f9077a64c3755dcc7e655f84facfac1c812160301a5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0162.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/donor_matrix_chunks/donor_matrix_chunk_0162.csv",
+    "size": 42857,
+    "sha256": "289728c5f3d9548db4a9be9482af5914401807f4fc89365bc8940d461d63f4c8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/placebo_donor_matrix.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/placebo_donor_matrix.csv",
+    "size": 6332180,
+    "sha256": "f149a9ebc991eeec5d70e8454d540f78e89fd37f246b3b2db910261d4b702924"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/placebo_normalized_member_wave.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/placebo_normalized_member_wave.csv",
+    "size": 495458,
+    "sha256": "d3d3c806440471f15677198698678580847512b92ceff95f0c7d82d6b1180179"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/hm_sample50/placebo_normalized_member_wave.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/hm_sample50/placebo_normalized_member_wave.dta",
+    "size": 602667,
+    "sha256": "c7c5e4bad7e3abf00a8bff9dae3094d9b7240bea76af0be2d44bfde5d30bbaa4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "size": 28107,
+    "sha256": "52757ea21ef704b680e2a08e383c7900f059e4996793890325d1f14e41a7911a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "size": 27825,
+    "sha256": "b41c83e28bdfdd9a16d7587717c855dd9db8ba5fa52d43d38697924e534003d1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "size": 27876,
+    "sha256": "d0b4ed65df93ecf3b52a0f96be529bf462e4b0e4a6e4344431c781af4fa6f342"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "size": 28290,
+    "sha256": "8bb093a4ed478d6276eb460fb3e5f2bfe5b4226d2e13bd2a173258869c4a7d1a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "size": 28161,
+    "sha256": "e6b712a825be44f30b117d9b3a6cce89c82ff4e0bbc7f19d5d99e53d35873023"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0005.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0005.csv",
+    "size": 28113,
+    "sha256": "91ac8c70cea8b329a568b7e90fd3f1705e072c6e4fcfb10f1f336d5e624842a3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0006.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0006.csv",
+    "size": 28015,
+    "sha256": "67f2d25a6ab22fc38fe67eb2bf17329e3db8960d86b66e90897fa1117c7353c4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0007.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0007.csv",
+    "size": 27572,
+    "sha256": "3a56d85984cbde8f2f5bf0382aef1fa487c9ab32df1bc01e0a3b693e84d8bb90"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0008.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0008.csv",
+    "size": 28009,
+    "sha256": "815ee3b1333b3de4731543f63f366de6f9e9d1da91a6020891b3783aecd9049b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0009.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0009.csv",
+    "size": 27814,
+    "sha256": "dcf206546a046326fa93e0aa92344f2da014b20aafdcdab3478cbbcb407a88e0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0010.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0010.csv",
+    "size": 27811,
+    "sha256": "c13528635d689145022164a347ca82e132a5ab16f594224b7229ddf7e77c09fc"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0011.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0011.csv",
+    "size": 27853,
+    "sha256": "8e4d49475d6b0dede8815c368858b101085afac375528345139b39f6797088ff"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0012.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0012.csv",
+    "size": 28083,
+    "sha256": "d0ddc2abe4fa49a1c0db8cf01bf6a1d6e5ea0b3d839179e084da7b9fe4bbd1a9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0013.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0013.csv",
+    "size": 28085,
+    "sha256": "9302b6cc537b032234df72b4c3b5b129edcae2c246cb019eafa93bf61d9b367d"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0014.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0014.csv",
+    "size": 27617,
+    "sha256": "85c7ed6c9d3aae56cde5d06f93f54f89bc567c305a2f0bd5ccf6a3606c56e250"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0015.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0015.csv",
+    "size": 28219,
+    "sha256": "a29f58ee0d4ba6210f2797a9f1b9e176af115e0fec4d55e92c5609ef002d693e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0016.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0016.csv",
+    "size": 28103,
+    "sha256": "22e26f517f57baf36ac7eabc1dda0946638fb1e0749cd9662ee476fa05ab1c97"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0017.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0017.csv",
+    "size": 27835,
+    "sha256": "8680aa009ce9590e30ec4b7d62a1eb00853881e27a9dfe47fbe65d264c73e04a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0018.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0018.csv",
+    "size": 27765,
+    "sha256": "e95a2aa3473457339f3c317b7177679bb115710680f85fb17ad431cfdeadd4a0"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0019.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0019.csv",
+    "size": 27595,
+    "sha256": "d87851f87dbcc87a8f87afdee956c169663c37700062631b1443c1d0bbf822ec"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0020.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0020.csv",
+    "size": 27702,
+    "sha256": "fc472baf1eab9ae048471908ff8a821fd832056ff84d860c41a60161964d19c2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0021.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0021.csv",
+    "size": 27436,
+    "sha256": "ad2fbc0016308872de5d7974a145a08f7ee9906a3c17bd720451fac030a6d51d"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0022.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0022.csv",
+    "size": 28069,
+    "sha256": "adf9249addd8fa688340d4120ca5ce7d292b15f559926cc0f1e7307541004dc9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0023.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0023.csv",
+    "size": 27619,
+    "sha256": "0283f8da9f6b725295558a5a3fd0660f0a76d15d73463e1d622b4119f592d61f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0024.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0024.csv",
+    "size": 28038,
+    "sha256": "8b71496454825d3fad3e80c34ac388ede7d8e0b8982dba2af9febe6e27ae9c7b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0025.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0025.csv",
+    "size": 27949,
+    "sha256": "66096c21fca7cadc287fc52074700574e5b82c0e8f69cd2104402f73898d7f0a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0026.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0026.csv",
+    "size": 28092,
+    "sha256": "0a6baacf6577d7810597ae197b7ac1c82b42ad756799aee501ecc40f8bf4a409"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0027.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0027.csv",
+    "size": 28117,
+    "sha256": "53a6f3cbb8329692698f36766c1626ddf85d0d586dd1d768f9ebf97bd5ea29a8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0028.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0028.csv",
+    "size": 27440,
+    "sha256": "34f6786193d1d2ba42f99e6f896e22a6920e32bc644a026e709f24661e4f0694"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0029.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0029.csv",
+    "size": 27927,
+    "sha256": "b93a946b730e448b4ff8771e0a9382c7d1e9740b00e99066dd5bf2b7319867c1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0030.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0030.csv",
+    "size": 27803,
+    "sha256": "6c9ffbea9caac682d2a7c93f6cd84ce86c63332d0c380db895976a825a802f88"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0031.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0031.csv",
+    "size": 28159,
+    "sha256": "f1e0b827adc503e194564274eedc4e798d92b97c87ba066d2618da8521a8cbd9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0032.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0032.csv",
+    "size": 28142,
+    "sha256": "d358988fcc0947048890befa59fde99b92bfce370d66774276c0853d46f7d7ec"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0033.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0033.csv",
+    "size": 28060,
+    "sha256": "286c619f42bd124fcd4891b2ec68a9bd1111b7a451f3665cfbc44807b7818ba3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0034.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0034.csv",
+    "size": 28223,
+    "sha256": "ba7540b1cc084aa776dd4b333e975198b72a23958cfe324f808b9163bd4b59aa"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0035.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0035.csv",
+    "size": 28159,
+    "sha256": "96ec89e0429f212761cf25becbb235725675dfbb818d46b52a310f8e8b25ab20"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0036.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0036.csv",
+    "size": 27602,
+    "sha256": "b39a5545d681307f13234a246afcf2503450dabcc9046127b96e126e33b7e4b4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0037.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0037.csv",
+    "size": 27496,
+    "sha256": "a9ee56e6ddac597c8d54ec2ee85abd2a7cb5325a4cf0f3958a14e28dbc690fc2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0038.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0038.csv",
+    "size": 28195,
+    "sha256": "7abcf92ddfd8c37ce7e9acb12b60a95da4f5df3fd706c0031e04590a44f96c16"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0039.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0039.csv",
+    "size": 28032,
+    "sha256": "52ed971a633037bcb19081fc015e1be4e0d7c698a6a4f518be38e11575764a87"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0040.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0040.csv",
+    "size": 27880,
+    "sha256": "cdad13a80e4c0d9bd7edb0dd682aedeb5a771ceede2ec30d46e998db3792244e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0041.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0041.csv",
+    "size": 28016,
+    "sha256": "a7d87b73685869e84eb916f13753b80b8b78759cc21c45b53488e286ca2b2b8b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0042.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0042.csv",
+    "size": 28048,
+    "sha256": "0167f2e5d6894d5bac00ada8a4704d611de19b6596e3dd9e47e1b38bfad9aafc"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0043.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0043.csv",
+    "size": 27687,
+    "sha256": "1d3c5a123c2773cb9d2a4a1bf09db16393f4e3eac3616f1585f49683a2999fc3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0044.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0044.csv",
+    "size": 27774,
+    "sha256": "e82be9fe1f0289226b363d3ad3e72b93c26e554b4581aa003763fe9b6b2b6fee"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0045.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0045.csv",
+    "size": 28090,
+    "sha256": "64261f1aadac20a0fdb9b8e4df8715becf60aa8457024a029f4f8cce3d243cdb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0046.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0046.csv",
+    "size": 28188,
+    "sha256": "81f5d6c28846718f262f3168d5c0c35812f5bff3c7a23e6a129b8e596b023b44"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0047.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0047.csv",
+    "size": 27763,
+    "sha256": "a966ad0802ce7f5d28fab49da576378aa87b14f7f4d5795891371eafd414828f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0048.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0048.csv",
+    "size": 28052,
+    "sha256": "0bec6cce2d6022563ccbf33ab7147cd7f202406a3f96e2f4c92445b83dd6927b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0049.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0049.csv",
+    "size": 28106,
+    "sha256": "a0f8f4d280b6f2d7171aab74f439ab3a5a9b47a55434f52f99707acb7bdfba61"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0050.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0050.csv",
+    "size": 27693,
+    "sha256": "bfc35d2eea628d06e220d1b55f1546108fadd4cc1bb0b29939edf46a82fea598"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0051.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0051.csv",
+    "size": 28122,
+    "sha256": "e5ad4434f2bad86534f8f7978a0c2c3084bc2eae808b4b177f304c73658843d4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0052.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0052.csv",
+    "size": 27937,
+    "sha256": "868f71d020ea2ec24ce311177226c84fc2f4f371adf581ec19a8d89b0386bf96"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0053.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0053.csv",
+    "size": 27950,
+    "sha256": "627fbb2005417ff0660c5fb36430519c26d7a5974727ebf3d68735f331bd0e4f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0054.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0054.csv",
+    "size": 27872,
+    "sha256": "f655618c7fc9d9daa01fb507fb741ebd5f394ed6276b2fe91e0c526d7b4ce9e2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0055.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0055.csv",
+    "size": 27777,
+    "sha256": "275d260b21923677f94d2b58cdfe22fc86ad6b960a2d7af793600b2ece8fca13"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0056.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0056.csv",
+    "size": 27158,
+    "sha256": "7767c8aeed2f40387d15cad91c938a5196e4036da653acd6ece2db6cda712996"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0057.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0057.csv",
+    "size": 28098,
+    "sha256": "276ab8dc277445b9969563c4e5db88fcd4010b49279528100aec3454a872d1d8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0058.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0058.csv",
+    "size": 27728,
+    "sha256": "8d7e836f3ec4c73cffcb257987d3910e6e601b289928ebbaf535635ba06659ae"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0059.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0059.csv",
+    "size": 27428,
+    "sha256": "7e29194fbc59f29b499a3a99e6e772faad5b2d3863e38c0019f47cce12057acf"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0060.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0060.csv",
+    "size": 28085,
+    "sha256": "1152ec4a311e91c5e3093ca15e13319a869135e308174e25eaa2e81e30e0e1d3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0061.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0061.csv",
+    "size": 27197,
+    "sha256": "81b7c1b71c35abee538e5f958a11bbfadd06dbccc4d8e4d260b87a233a126f47"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0062.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0062.csv",
+    "size": 27689,
+    "sha256": "9ae3e7d7b2a7889e50f7818222d95a4ec01bb000d129547b50968c1368bdabee"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0063.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0063.csv",
+    "size": 27822,
+    "sha256": "e6ecc74902436f8fd845f699cbedc33931ef1becae4df78d581cb57c05880db7"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0064.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0064.csv",
+    "size": 27615,
+    "sha256": "7eb6b443b11ca81785b37fbb0f1ee6da61052d384f798bed41021eec0ae9c6f8"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0065.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0065.csv",
+    "size": 28190,
+    "sha256": "895bca419909200919cca8b7617f287cfe8d2f30d7049c773ea1d5cede49b29a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0066.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0066.csv",
+    "size": 27776,
+    "sha256": "28ccbfaf4b25264a7504a612d03fca122fcd62fceda1c3102bfbb25f4491b082"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0067.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0067.csv",
+    "size": 28031,
+    "sha256": "49944cafddda203c4b673df5e01242b0b4c01f57bf18b3d75acfc35eb01086dc"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0068.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0068.csv",
+    "size": 28022,
+    "sha256": "57dadb3a464fa970a273cc326b160332109126d00ca688be3c8afd9d46565b34"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0069.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0069.csv",
+    "size": 28173,
+    "sha256": "cef2a24c39181e688f1d680eee1504ebd2b2e8709454724a0b9383d556cbba25"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0070.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0070.csv",
+    "size": 28124,
+    "sha256": "bd4fe8919772b3cebee5b07cdf27aa44da033758c2eae1049b6e1c67819f278a"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0071.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0071.csv",
+    "size": 28086,
+    "sha256": "7fa00080da56f23d76f0fc4380d7e4bd8ebfb97c9da5384fc3fc6fe75b902e1b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0072.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0072.csv",
+    "size": 28136,
+    "sha256": "d78ff3b8cb848b2f1985a1a6e6823829cc808d0ab75ae65136593853119e9a4b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0073.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0073.csv",
+    "size": 28165,
+    "sha256": "ce28035f834376e59494f4914341e2f389a088cba3412caa82e541662b1ecaf4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0074.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0074.csv",
+    "size": 27806,
+    "sha256": "6fc87df0c6c194bf818445b7b11aa08d59a5ac7c116d2f01c524b8ca4b56c4e2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0075.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0075.csv",
+    "size": 27830,
+    "sha256": "a028118785d25f823513dea517041126919b1896b572d7ab4b46c7b43a71adc5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0076.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0076.csv",
+    "size": 26906,
+    "sha256": "61b69238b8b30b82207dad007f4594436ab7d09bee7be2446545dff43967f872"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0077.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0077.csv",
+    "size": 28143,
+    "sha256": "6a3ba0c79324c209f0cc3e0c24b96bdbe90140c3d977dc13cf9b326a90914d03"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0078.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0078.csv",
+    "size": 27788,
+    "sha256": "55425d3427d707382ce76816cac45a29308d0bf0325c3a21bdad94bb531024c3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0079.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0079.csv",
+    "size": 28144,
+    "sha256": "2e65314c3ff16da3f697641b5a55c7f7f0e1f875daa5ee22e26ba643d9eed960"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0080.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0080.csv",
+    "size": 27884,
+    "sha256": "34c6019e5ba41c5746a464d537562026a292d5a07aab1c41ca2fa6b53550028f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0081.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0081.csv",
+    "size": 26949,
+    "sha256": "dbee10f2db6134a7af65a8d3dcae36ec606dec0d6f81feee4a539ab19fe87536"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0082.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0082.csv",
+    "size": 27098,
+    "sha256": "23898a1cb948f0c12d5355ee704b6b895a7c6e610aecc9ea7b578e86d3c2db5c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0083.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0083.csv",
+    "size": 27422,
+    "sha256": "5923e4941074eb4708339b63c5c70ec547a3e6eb72c123311f6dd0dddcb395ae"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0084.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0084.csv",
+    "size": 27839,
+    "sha256": "2093f3b30730df58d17c4090b01e694ee3787509f00cb73d8c8452ae95113032"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0085.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0085.csv",
+    "size": 27361,
+    "sha256": "a56d2e5da226e3bca6b0cf8fe20f301edf9fa08f974c5e116ca332474dd3fe81"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0086.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0086.csv",
+    "size": 27730,
+    "sha256": "6cf24fcd37962a37c4c6f7c5d27b8081678a71eb37d99d63591da420952d3564"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0087.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0087.csv",
+    "size": 27518,
+    "sha256": "4cb15167b71c1c919dd09cfe883e63cf02024324810e14a386d6251d8afec16f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0088.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0088.csv",
+    "size": 27326,
+    "sha256": "a52ca7684182fa987a93a5a738bb8dd0bba41b44b31f9fb15348b11304aa18c7"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0089.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0089.csv",
+    "size": 26722,
+    "sha256": "867b09413b38838bf8c18327da2fb379c1e2842077f1ac775ec6a5fc96262c15"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0090.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0090.csv",
+    "size": 27182,
+    "sha256": "54619c0d546c7f8b3d523b32297e5a50ac6ded7c5e9e49aad9140475eedb891c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0091.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0091.csv",
+    "size": 27423,
+    "sha256": "9cfc22ffca73485baeb1c41ce5cf73e33a82f84d28b65fb0e02555f514f0ec5f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0092.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0092.csv",
+    "size": 27739,
+    "sha256": "3311fbeb9b282410e36c970b1f145eb64f7b869d8b459f736f6726ec058ad584"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0093.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0093.csv",
+    "size": 26199,
+    "sha256": "b919d0eac8894e46dd06ae820f30f3beb5ba5aa98b97a8a5b962589c783d4d59"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0094.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0094.csv",
+    "size": 26768,
+    "sha256": "aa61970dc642b1dc9d8357549f487eb65efc34b7ee184981f43d3b368c051527"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0095.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0095.csv",
+    "size": 27379,
+    "sha256": "c73e26de9f86118f3fc85ee870e4ae65f2539a46e180bcd778b4f5447d5dfe69"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0096.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0096.csv",
+    "size": 27906,
+    "sha256": "25c5326b020ee01e4a0113a5c1ec0fb35a32c9d744e5becc452ba79b01235518"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0097.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0097.csv",
+    "size": 27075,
+    "sha256": "5465b549ea55cf24760948f565b300545daa4bb61f875e82896fca463b82b270"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0098.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0098.csv",
+    "size": 27933,
+    "sha256": "bf085805d516460d0e181c3e260542d69ea073c1142b5d12c4cd9e1beaa21308"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0099.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0099.csv",
+    "size": 26149,
+    "sha256": "9295d493c9a4ce0c6717689c43e43490b106171e37027c80ba866d5174d25d53"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0100.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0100.csv",
+    "size": 27192,
+    "sha256": "52b2fbc848a7184ebeaae24059217f26298f984139bdb0fb2514e3730ab0254f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0101.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0101.csv",
+    "size": 27141,
+    "sha256": "d17b4bb0c9c09bc491f9ef9ba2f1954db2ca4101d0692d8442b6c629404438e7"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0102.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0102.csv",
+    "size": 26489,
+    "sha256": "5703ce4a8511f7456b3096faa689a4f48f373ee016bb7321f65a73b8de3de9ad"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0103.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0103.csv",
+    "size": 27150,
+    "sha256": "3a1bce93aecf47872fb2ecaef901796a90cae4825c286f11477cc0e2fedbc1b5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0104.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0104.csv",
+    "size": 27053,
+    "sha256": "9982d03a659207973daa00db3c07a8d8919d07ab5da0f6875d115f2c9f5185c7"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0105.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0105.csv",
+    "size": 27887,
+    "sha256": "30e434a55fea63faf4ec2bb22d0227b33e07fd3014fa325da4488b2e72ec382e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0106.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0106.csv",
+    "size": 27893,
+    "sha256": "e05a30d636b145ef7adbd729d8b26947b613a54b263e755f430b076e516ae81e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0107.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0107.csv",
+    "size": 27324,
+    "sha256": "f0889f02e41858fbb536c3ba6b4af920269459e6345de119ecca28049a0c14cf"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0108.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0108.csv",
+    "size": 27651,
+    "sha256": "7d31ad1d09c1f733166d9a982b6d40e63fc55fe9ac313380a9b509e5c1d26165"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0109.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0109.csv",
+    "size": 27753,
+    "sha256": "f49ba6bd9242fc863f7cc13d946f53c1959c8dd2306e3f4316dc6e4bf3a64813"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0110.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0110.csv",
+    "size": 27649,
+    "sha256": "056be7aef0dcb5aee3bd7922a9f32ad4d8c7d85d941e0d1cfd4db73816cf67eb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0111.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0111.csv",
+    "size": 27498,
+    "sha256": "f7e1ded456e9377acbe071cca53f4dacb87b077066c43afb8e31aa97b4422f33"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0112.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0112.csv",
+    "size": 27638,
+    "sha256": "8b43379b38de218fdbcae56d7893ed53ef51a2972905cc4eb09858ad28394508"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0113.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0113.csv",
+    "size": 27703,
+    "sha256": "fb392074eba11e78fb8264a3dc9da0a6a83ec0222ed1b19b16a38f063aa4686f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0114.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0114.csv",
+    "size": 27930,
+    "sha256": "0c50dbe53bf06bb9c8124b96474bcf2cff86f434a7885c63f5f90e4a581551e5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0115.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0115.csv",
+    "size": 27586,
+    "sha256": "8d5286cb294eff4d31b30ae405217845449970de49637d674b9cdc2f4be7aa97"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0116.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0116.csv",
+    "size": 28064,
+    "sha256": "23864a1d1ee2e885e102434df23c8992fdf9800aa9b24ec4e8969fd78fad21e9"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0117.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0117.csv",
+    "size": 27516,
+    "sha256": "89f55955017a6066b98c3c650ab030beef119908be77e2210aa2c4a7d567065e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0118.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0118.csv",
+    "size": 27470,
+    "sha256": "37c1fa47a399b353283096bb28af469ef0e866af20fe22d66590bddd5f8a18a7"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0119.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0119.csv",
+    "size": 27458,
+    "sha256": "35da754c72e7be52b8092e8e9c6681bd16df308fd36d3c9f8f06d4980687e83b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0120.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0120.csv",
+    "size": 27816,
+    "sha256": "280096d2e00550e2f4b5970b125c9aa8b6291bb2ba86a2442eb67e8a2e8cb6d6"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0121.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0121.csv",
+    "size": 27489,
+    "sha256": "7411662153c51c71cf1f10a06b28c0b73dc4dd5f1f56d4360ae1ce22e7731ab5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0122.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0122.csv",
+    "size": 27909,
+    "sha256": "22763bd4fcac635565d8dcd6a8f909c8dc042bd3f07136d6725764471a7e5d4c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0123.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0123.csv",
+    "size": 27817,
+    "sha256": "ac58e95cc3f1b44283bc7896337c8814654bd64141f1ea8c365b8dcaafbb7248"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0124.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0124.csv",
+    "size": 27738,
+    "sha256": "469a956a2c2fa28e30ba2dd792c590910428ca234d7d7fe0d8962563ca2857d1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0125.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0125.csv",
+    "size": 27839,
+    "sha256": "cb55fa219da0674460788db7da77c32b996f5b24f12baba4b8ed0289ca458283"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0126.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0126.csv",
+    "size": 27738,
+    "sha256": "f61d3de5d0510261cc04b6b90626bc8187f9d3a138bc5855fb490b1dffbb0b90"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0127.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0127.csv",
+    "size": 27815,
+    "sha256": "85d0851791a96ed8bdf7cd3e963cdec551818353072a8cca85bfde8c7d5752a2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0128.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0128.csv",
+    "size": 27414,
+    "sha256": "908732d41a86ca9e1dc3ff76c73b21dc60f9b56321921ab5e1b876fc4bd69a60"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0129.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0129.csv",
+    "size": 25917,
+    "sha256": "b46bdc6ad458f6b329d97af29cb5d9f215278350497fefc763f244c11ef51fdd"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0130.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0130.csv",
+    "size": 27584,
+    "sha256": "7b22087c2f61de7d701559e988773aa1a8ed87812b24cf18a84d6ece29b78fd4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0131.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0131.csv",
+    "size": 27228,
+    "sha256": "f925f93b70cc366630724cabf20ef9c077540932e38e3ef8b961867ce003378b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0132.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0132.csv",
+    "size": 27775,
+    "sha256": "acbdff0441cc00c7c2c86aa858089badc7ebccebeb47560ddf721022ec84e776"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0133.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0133.csv",
+    "size": 26908,
+    "sha256": "1516d85565df8f76b181b7074b48240dcbdadc152d34ef1401134a105627a631"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0134.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0134.csv",
+    "size": 26792,
+    "sha256": "57e7f5e584871b975b18ff90689b6ced4928e8367960a3b173fb75a0c898ab21"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0135.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0135.csv",
+    "size": 27774,
+    "sha256": "ee922bfa934c8d2e618152d7f00294409a3ce720bec71bc92eb89127c4cb6bb4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0136.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0136.csv",
+    "size": 27902,
+    "sha256": "03e40969fff0264f0e642c8bc906a5db46da7edcd8d08da62f5886c3f53de854"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0137.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0137.csv",
+    "size": 26780,
+    "sha256": "8ad67106daa8d1a164737a4e8dd1d819223f4754de8af2d2ef14e2299b8e8afd"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0138.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0138.csv",
+    "size": 27357,
+    "sha256": "f99ec19cc476b34e54a16b446b9c25324c046ca195a47c837561861be2fb633b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0139.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0139.csv",
+    "size": 27586,
+    "sha256": "64fa69766ee5c4d08c42cfc8aa2d8382df909867f0e730f0585f82a5d3a5bc3b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0140.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0140.csv",
+    "size": 27576,
+    "sha256": "ed775ffa66363bd6a05e499312aab29735f74a5d303eb6fff30bdd8b155a04c5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0141.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0141.csv",
+    "size": 27095,
+    "sha256": "fbad050a60724d2e299812f5e9c0855c603276215cc8d9f5fa0d78a70a108c00"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0142.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0142.csv",
+    "size": 27131,
+    "sha256": "0437102d075a2546220d8fa0838509863a7f58b03c9c52a8182c03bb19bf43ce"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0143.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0143.csv",
+    "size": 27627,
+    "sha256": "d6656f9141f6d40c3a58355e8ab9b6ee60d784941ae610107429922142656abf"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0144.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0144.csv",
+    "size": 27568,
+    "sha256": "ff17d3857b4b797f001e4f88531b53438d1db6f5fd9a08d4891090cfd50ec4d5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0145.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0145.csv",
+    "size": 28029,
+    "sha256": "14b56fbb2c5c99b46fae1e51ed5b59f989e1f86458d59384408ac6f42c872dc5"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0146.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0146.csv",
+    "size": 27628,
+    "sha256": "bc0e3d0070f4f9adb35dfae98f9bd3f3d156005095c7b38bdaa2083de627b841"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0147.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0147.csv",
+    "size": 26747,
+    "sha256": "2029272e65dc743efd947f82dd565207372483b2830d0078505873136d75370c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0148.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0148.csv",
+    "size": 26888,
+    "sha256": "a943b8f53d8f97ebd3ac66626c2330fe11ffbc069fd03cc85ec79863d45c99a4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0149.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0149.csv",
+    "size": 27626,
+    "sha256": "70b083a695b2713256479db695e3517cf14ec930901461551641ac78d66a82b3"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0150.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0150.csv",
+    "size": 27540,
+    "sha256": "0abaefd29b44a41c4ffd3b09770313fe27ddb754678dcbf10963defe96dc4b23"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0151.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0151.csv",
+    "size": 27898,
+    "sha256": "02a9ed245184de8d836261ecc5beee71d3d4ec9e18a60484f48b937127322a12"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0152.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0152.csv",
+    "size": 27242,
+    "sha256": "7ceb5569d090b96369400360902e1775f2e63cb331cf4302b023f2028c1983e1"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0153.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0153.csv",
+    "size": 27956,
+    "sha256": "33b4f3fdc7795cbe3ff54bdbc55835e322a485309e7f3f99a5f6ed0f5ec431c2"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0154.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0154.csv",
+    "size": 27871,
+    "sha256": "e14d43e2a84113d146a8e1ccb113d45361b204f2f912248769eb86151d29e33e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0155.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0155.csv",
+    "size": 27480,
+    "sha256": "46396df3efc50aa8c2d246b8fea75917702649302e8f9a0c4c8adb61af2efc94"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0156.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0156.csv",
+    "size": 27408,
+    "sha256": "79ff3bcecc4852b768b63221309b4f129a7fd7ef6032d62fa5c374571a65b6cb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0157.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0157.csv",
+    "size": 26271,
+    "sha256": "33c5f44f50bc8025e2585fefa930af0b1d574f6a6c319b30836dbd95d0437fca"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0158.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0158.csv",
+    "size": 27495,
+    "sha256": "b4346532f1a03ca655a1541f530435dcda945b4977f694a727236f8f572eab6b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0159.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0159.csv",
+    "size": 27027,
+    "sha256": "d1a1b56e22d6071bf113fcf47656268b2eafd1eac9557d90fdf94cf66acdc7ba"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0160.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0160.csv",
+    "size": 27901,
+    "sha256": "2e4b24a0222c45e64456046532b4c84dc730f7d6502de51dcc3b7b5071fc606e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0161.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0161.csv",
+    "size": 27642,
+    "sha256": "38101e9d089cf5438ed0ae0f4d763aa07bf95623873d1d7bf8a28851a5b1ab6b"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0162.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/donor_matrix_chunks/donor_matrix_chunk_0162.csv",
+    "size": 27609,
+    "sha256": "efebed7a2056832d83e99c1d1ef9c011aeee30a737647ab56816ce6d5db2679c"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_donor_matrix.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_donor_matrix.csv",
+    "size": 4149843,
+    "sha256": "ea2201a4245f80513f0dbaf8167f48c1b5517f2f00c688f869849b20c5d48fbe"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_normalized_member_wave.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_normalized_member_wave.csv",
+    "size": 555734,
+    "sha256": "6c9cb989d66603553664db836a94863668130332c984507395dff261d350e20f"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_normalized_member_wave.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample20/placebo_normalized_member_wave.dta",
+    "size": 602667,
+    "sha256": "9324622cdceec6c14d3d991116383a24ad0f84cb268ee9577fbf9964595d136e"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0000.csv",
+    "size": 68089,
+    "sha256": "08e9c0fa273f46beff269e190eacfa61bd4d3173a66d2118b20e10b640f7f1bb"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0001.csv",
+    "size": 67563,
+    "sha256": "51ccd7c400de016fc1789ab24dc42d12c8fbf1d8c51a0f3324415b64fafb9668"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0002.csv",
+    "size": 67452,
+    "sha256": "2203e85cdab245f183951b39b9fb271cf0da990082267cd11d373e4879541668"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0003.csv",
+    "size": 68404,
+    "sha256": "306453b2dd5eda406169557a6e44b735db92760dc335a94eae9685e774a9ffd4"
+  },
+  {
+    "source": "IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/benchmarks/maxmpi_sample50/donor_matrix_chunks/donor_matrix_chunk_0004.csv",
+    "size": 68088,
+    "sha256": "c09dee6a41f49462e8e368eae94beeb7cf959f1b6c35fdd34a1d9d1910b04a1b"
+  },
+  {
+    "source": "IminusM_review/outputs/data/ccei_ra_candidate_analysis.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/ccei_ra_candidate_analysis.csv",
+    "size": 5828232,
+    "sha256": "8bfb30d4fe4542501eb05384bddf8635075936e4787b75395d468105ea762e46"
+  },
+  {
+    "source": "IminusM_review/outputs/data/ccei_ra_candidate_analysis.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/ccei_ra_candidate_analysis.dta",
+    "size": 11212209,
+    "sha256": "c5c324f0446188a3074b54b580e1d3d429afbc36abcb2869bacaded5aea156fa"
+  },
+  {
+    "source": "IminusM_review/outputs/data/hm_sample_stability.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/hm_sample_stability.dta",
+    "size": 218203,
+    "sha256": "14bbfcf9c8ae67e1c83a09adfc3850869e01ee6688090d33b0173d595ffbb1a9"
+  },
+  {
+    "source": "IminusM_review/outputs/data/maxmpi_sample_stability.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/maxmpi_sample_stability.dta",
+    "size": 218203,
+    "sha256": "6cf2140fdd586a45fb26ae8613aee9740c3c6dd546cb322738ea0d14df82e5f0"
+  },
+  {
+    "source": "IminusM_review/outputs/data/ra_donor_matrix.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/ra_donor_matrix.csv",
+    "size": 88900087,
+    "sha256": "d87539980ba2ac187bc387a1183922b5cbc9fae2d8830f140ef3b591773e9fa7"
+  },
+  {
+    "source": "IminusM_review/outputs/data/ra_placebo_member_wave.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/ra_placebo_member_wave.csv",
+    "size": 585075,
+    "sha256": "53d30a03ffa7e5290337169251a75d965f3d3a883c85d0e9524e04a99dd73707"
+  },
+  {
+    "source": "IminusM_review/outputs/data/ra_placebo_member_wave.dta",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/data/ra_placebo_member_wave.dta",
+    "size": 337435,
+    "sha256": "287c717bf26375c2bec1b3598ca6b5a8d1268497c03e340d1cdd346b5f8f066d"
+  },
+  {
+    "source": "IminusM_review/outputs/figures/ccei_IminusM_by_higher_ccei_bar.png",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/figures/ccei_IminusM_by_higher_ccei_bar.png",
+    "size": 108593,
+    "sha256": "626712f803b17f988b4ec6dbf75e709414bf4f22c1a36f29eeff3d6365b74b7f"
+  },
+  {
+    "source": "IminusM_review/outputs/figures/ccei_IminusM_by_higher_ccei_cdf.png",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/figures/ccei_IminusM_by_higher_ccei_cdf.png",
+    "size": 157005,
+    "sha256": "64e93fcfd5afb19eceb5c1d0dc0bd4ce99f855e664521305b8802c5156a0019b"
+  },
+  {
+    "source": "IminusM_review/outputs/figures/ccei_coefficient_comparison.png",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/figures/ccei_coefficient_comparison.png",
+    "size": 177012,
+    "sha256": "82204b70b1df55031499c7ecbde5aa9fffcb36d4630cb4af0134bb3516b29ca3"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/adopted_specification.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/adopted_specification.log",
+    "size": 12261,
+    "sha256": "39e884e03d78c0f10c436b58def6fd33d64567fbdf9a3ef46b108ac3e28e4464"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/alternative_measure_analysis.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/alternative_measure_analysis.log",
+    "size": 10574,
+    "sha256": "32cdb236b80835640e2da257ba948f64bf02d9df17fa3bfbe999f7e380574e68"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/benchmark_sensitivity.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/benchmark_sensitivity.log",
+    "size": 6200,
+    "sha256": "865ddb706f54ecccb460a3604411bd810a6fe8975d1b684d550c560715b0e981"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/ccei_ra_analysis.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/ccei_ra_analysis.log",
+    "size": 21448,
+    "sha256": "db5f7498cd170e4c01cecf6c1ad307d590dcecf0b483306c030c887954cf19ca"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/hm_sample_stability.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/hm_sample_stability.log",
+    "size": 9680,
+    "sha256": "6c8e04f9d778c6de3ff587601dfa97208fa13acf4fcb2d62fd98d9de6351f208"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/stata_batch_05_alternative_measure_analysis.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/stata_batch_05_alternative_measure_analysis.log",
+    "size": 12093,
+    "sha256": "a67562c7e9fc84c8f316e0f043ef6a2694a6b06000f9a67956fa8ba10f5a352c"
+  },
+  {
+    "source": "IminusM_review/outputs/logs/stata_batch_08_hm_sample_stability.log",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/logs/stata_batch_08_hm_sample_stability.log",
+    "size": 10948,
+    "sha256": "c2148d04ccfba218d47369a2f279b182ae949194ebbfa647e1182f9523b78ce8"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/alternative_measure_comparison.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/alternative_measure_comparison.csv",
+    "size": 9627,
+    "sha256": "7106448a561a6b3924f2892129b338f47012cc21326570a973c6dad2c266e047"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/alternative_sample_stability.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/alternative_sample_stability.csv",
+    "size": 3535,
+    "sha256": "86f11001a9a640085fdda913d582aabdc702bf4200c8e7db40a57122b0fc4fb0"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/baseline_correlations_IminusM.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/baseline_correlations_IminusM.csv",
+    "size": 3919,
+    "sha256": "9410780b1dcea367f26cbdd2cd747facd775351f9f83978457334cbd6a7f5eb5"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/benchmark_sensitivity.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/benchmark_sensitivity.csv",
+    "size": 5769,
+    "sha256": "4a54824b348254ef11a64bcd48fe98bc92f007106bd6d91bdfe02ad008c9191e"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/buffer_results.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/buffer_results.csv",
+    "size": 1104,
+    "sha256": "38ef1e906a55bd6132d1759e53dff7eb0c4b74ac0a6cc428a88c49049501fe1e"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/figure_distribution_stats.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/figure_distribution_stats.csv",
+    "size": 744,
+    "sha256": "f05327abb0d61e56c8041880cae796f50e872b8b2a65585270e5908be50fce97"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/hm_sample_stability.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/hm_sample_stability.csv",
+    "size": 1648,
+    "sha256": "234da0f69cc7f9bb2fa11a2d2f560a48a2d7afbda948306ec60d5b81e0360c0a"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/main_comparison.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/main_comparison.csv",
+    "size": 5414,
+    "sha256": "b065cf5744405e02b4ba95912195d94bf5a950a9b72b61ecf6f6fb65edc369de"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/main_comparison_formatted.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/main_comparison_formatted.csv",
+    "size": 4580,
+    "sha256": "8a2f44d9c1ccb8ecb974fd82f616980428bd544880f388f90cb50b7a37a4cb3a"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/maxmpi_review_diagnostics.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/maxmpi_review_diagnostics.csv",
+    "size": 157,
+    "sha256": "773fb92249fc34026a7931c24736360b438b87252fc5492a7ef5d72fbf4d1058"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/mover_results.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/mover_results.csv",
+    "size": 1019,
+    "sha256": "4fad7e2bf521708ae6663e9dbee10947d90c5a81985f2899a68601ee4c7db236"
+  },
+  {
+    "source": "IminusM_review/outputs/tables/shapley_results.csv",
+    "destination": "Archive/cleanup_2026-11-22/IminusM_review/outputs/tables/shapley_results.csv",
+    "size": 639,
+    "sha256": "1e5ed6111b6d7b4b074db9e8911442d484eade77bc9dd8a38a0fe18db8c8fc8f"
+  },
+  {
+    "source": "RP_ML_060226/10_TableX_ML.R",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/10_TableX_ML.R",
+    "size": 43517,
+    "sha256": "5e33975faa2a50052274259d8bd93202d771a167b8824ec68f754e06ac672f87"
+  },
+  {
+    "source": "RP_ML_060226/10_TableX_ML_fast.R",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/10_TableX_ML_fast.R",
+    "size": 43519,
+    "sha256": "99cb243c09cb9914b3d6b7248eb1962425a235b87b404b6cba4543568692d81e"
+  },
+  {
+    "source": "RP_ML_060226/10_TableX_ML_parallel.R",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/10_TableX_ML_parallel.R",
+    "size": 43524,
+    "sha256": "1a59a5a4c030f75518760b87f4c3b7012ea57eb6d89430973020d87810fef3d5"
+  },
+  {
+    "source": "RP_ML_060226/10_TableX_ML_report.R",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/10_TableX_ML_report.R",
+    "size": 44566,
+    "sha256": "fbf65b3d2bbcade81159efd1bcc2bb31ff85ae4be738a07c3235838a52029c45"
+  },
+  {
+    "source": "RP_ML_060226/ReadMe.docx",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/ReadMe.docx",
+    "size": 17770,
+    "sha256": "bc0225c2de6aa9b70317659c32ad29ad91ff08e732249a67a7442c6b7528c236"
+  },
+  {
+    "source": "RP_ML_060226/Tables/Table2.txt",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/Tables/Table2.txt",
+    "size": 455,
+    "sha256": "0df234b801ee09198327dcd33a242eedfe1fbbb0c9deebc44f55128aa408f613"
+  },
+  {
+    "source": "RP_ML_060226/Tables/Table3.txt",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/Tables/Table3.txt",
+    "size": 389,
+    "sha256": "5a2cfdd54d8132fbbf0edf5f7e32c5fbdda7084773a153171574e2b8c21d61f6"
+  },
+  {
+    "source": "RP_ML_060226/Tables/Table4-1.txt",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/Tables/Table4-1.txt",
+    "size": 533,
+    "sha256": "ee0a7b2f01a43eb99d65a2afc350424ef002f3a82d123d18d89c12b0e1256a03"
+  },
+  {
+    "source": "RP_ML_060226/Tables/Table5.txt",
+    "destination": "Archive/cleanup_2026-11-22/RP_ML_060226/Tables/Table5.txt",
+    "size": 18636,
+    "sha256": "357d5c68d451ebf8939ecaefecdf34892a3871d59621f86438087c765e753634"
+  },
+  {
+    "source": "Tables/table1_summary_stats.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table1_summary_stats.tex",
+    "size": 1421,
+    "sha256": "29716be7495199ec3460c0ac53a6cc8ff256a6afce7ba42d2c885df12119f9f0"
+  },
+  {
+    "source": "Tables/table_bargainingCCEI.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_bargainingCCEI.tex",
+    "size": 676,
+    "sha256": "e7b8ca2d8a75eaf618bd5b2693c7de21e8a270511c6f2bf215e1de6e5654b68c"
+  },
+  {
+    "source": "Tables/table_bargainingRA.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_bargainingRA.tex",
+    "size": 1526,
+    "sha256": "339f0926ac7e94ed786526df8f682c322ff35ea08c417bbb99162701e07271a4"
+  },
+  {
+    "source": "Tables/table_bargainingRA_distance.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_bargainingRA_distance.tex",
+    "size": 668,
+    "sha256": "8da29a76c52500a55f42b5b6e1a54ed073ed0a3631d07df944e14440fbfb3f91"
+  },
+  {
+    "source": "Tables/table_ccei_change_sources.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_ccei_change_sources.tex",
+    "size": 2914,
+    "sha256": "a4d23c8af3adf4a16f51d5f24677fda805d5242a8e9d6ba817ac14bbd83e47e5"
+  },
+  {
+    "source": "Tables/table_correlation.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_correlation.tex",
+    "size": 1354,
+    "sha256": "7ccaeeea4caaefcae404f83d79614ba388eebc1c8bfeaee6bb28d52b3979ed3d"
+  },
+  {
+    "source": "Tables/table_groupCCEI.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/table_groupCCEI.tex",
+    "size": 957,
+    "sha256": "cb240f7d96a67f7a5507090a85064c20f777ebac334bd4c4958a600e1abd8a7f"
+  },
+  {
+    "source": "Tables/tables.tex",
+    "destination": "Archive/cleanup_2026-11-22/Tables/tables.tex",
+    "size": 4452,
+    "sha256": "bbc68a5ac95bdcea0933bbd5c4ef30ae62e9b77aafc8508dc0ab3bf838afca09"
+  },
+  {
+    "source": "Replication_Package_Backup0908.zip",
+    "destination": "Archive/cleanup_2026-11-22/Replication_Package_Backup0908.zip",
+    "size": 34942614,
+    "sha256": "f34333dbb24f30f7ec0ee057d43d21cb6310dabd0ebfe68311a249d774c51b51"
+  },
+  {
+    "source": "image.png",
+    "destination": "Archive/cleanup_2026-11-22/image.png",
+    "size": 258062,
+    "sha256": "f90dc95bf97870da8e74639a075fc5c2fc0a724e56aae6921fb852fbf38a0103"
+  },
+  {
+    "source": ".ipynb_checkpoints/99_5_build_placebo_donor_matrix-checkpoint.ipynb",
+    "destination": "Archive/cleanup_2026-11-22/.ipynb_checkpoints/99_5_build_placebo_donor_matrix-checkpoint.ipynb",
+    "size": 1518,
+    "sha256": "72288a387058056e0a434a4330fc080f4f996e69585983f9c7ffd0a6c4ccbb20"
+  },
+  {
+    "source": ".log",
+    "destination": "Logs/root_2026-11-22/.log",
+    "size": 21493,
+    "sha256": "bd8cd48a0ce994163c39a3848277e8327eb278a6a37f35cee16b2d74767831d6"
+  },
+  {
+    "source": "02_ccei_ra_analysis.log",
+    "destination": "Logs/root_2026-11-22/02_ccei_ra_analysis.log",
+    "size": 23217,
+    "sha256": "79afd5b54547c0a75b2341927c001f7ee6e03d83f7340dadee75904c979b76ef"
+  },
+  {
+    "source": "06_benchmark_sensitivity.log",
+    "destination": "Logs/root_2026-11-22/06_benchmark_sensitivity.log",
+    "size": 7628,
+    "sha256": "f61195235393fc1f06c79a900b373d3a17a29f06e7b1162bec2dc3656236323d"
+  },
+  {
+    "source": "09_export_adopted_specification.log",
+    "destination": "Logs/root_2026-11-22/09_export_adopted_specification.log",
+    "size": 13857,
+    "sha256": "b4876fc763f193a1543ae686314f8227be5928455b001bbb0d3dbaa3cf3faa0c"
+  },
+  {
+    "source": "11_2_collective_quality_linear.log",
+    "destination": "Logs/root_2026-11-22/11_2_collective_quality_linear.log",
+    "size": 51480,
+    "sha256": "95c48d4dc8e727c8659eb6954da9b7d315bf5453df1d30cb09312ab77a91f622"
+  },
+  {
+    "source": "99_18_table3_choice_buffers.log",
+    "destination": "Logs/root_2026-11-22/99_18_table3_choice_buffers.log",
+    "size": 12222,
+    "sha256": "1bb86e3c1c2d5a357e383068facf29059a1ec6027ff129cf1517c8692748a0c6"
+  }
+]

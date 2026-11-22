@@ -1,0 +1,14 @@
+{
+  "n_pairs": 10000,
+  "n_defined_member_observations": 19906,
+  "raw_slope": 0.5926996203935162,
+  "adjusted_slope": 0.23768312850009532,
+  "frozen_bin_rows": 20,
+  "max_abs_bin_difference": 1.1102230246251565e-16,
+  "max_abs_slope_difference": 1.1102230246251565e-15,
+  "exported_pairs_checked": 50,
+  "max_abs_parameter_difference": 1.1368683772161603e-12,
+  "parameter_check_rtol": 1e-13,
+  "parameter_check_atol": 1e-12,
+  "max_abs_revealed_preference_index_difference": 3.608224830031759e-15
+}

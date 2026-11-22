@@ -77,6 +77,11 @@ scripts and notebooks share the same number:
 
 The former standalone mover and alternative-measure appendix scripts were
 retired; `5_Tables_Appendix.do` generates the current Tables A3 and A5 directly.
+Their originals, `99_20_appendix_mover.do` and `99_21_appendix_robustness.do`,
+are preserved in [`../Code-Old/Archive/`](../Code-Old/Archive/), together with
+the superseded `2_4_build_distance_panel.do`. Its preparation is incorporated
+into `05_build_panel_individual.R`. Their paths and hashes are recorded in
+[`moved_superseded_scripts.tsv`](../Archive/code_cleanup_2026-11-22/moved_superseded_scripts.tsv).
 Loose logs are stored in `Logs`. Batch logs that shared a name with an existing
 analysis log have a `_batch` or `_project_root` suffix. Historical logs and saved
 hash records retain the script names used when those analyses ran. The cleanup
@@ -197,3 +202,47 @@ The historical review scripts, pilots, estimates and notes were retired to
 The retirement record and file hashes are in that archive's
 `MIGRATION_CHECKS.md` and `migration_manifest.tsv`. The old review exporter
 is also archived; the manuscript generators perform their own asset copies.
+
+## Legacy duplicate cleanup (November 2026)
+
+Thirteen exact duplicate scripts were removed on November 22, 2026. Nine legacy
+drivers remain in `../Code-Old/`, and three historical ML variants remain in
+`../Code-Old/RP_ML_060226/`. The extra Korean-named temporary CEI script remains
+under the shorter name `99_1_Temp_cei_min.do`. Preserved paths and
+SHA-256 hashes are recorded in
+[`removed_duplicate_files.tsv`](../Archive/code_cleanup_2026-11-22/removed_duplicate_files.tsv).
+No retained analysis code calls the removed copies.
+
+An additional 66 duplicate-content files were removed from the nested legacy
+archives, `RP_ML_060226`, `Tables`, and the loose group-CCEI table in `results`.
+All remain in `../Code-Old/`: 45 match byte-for-byte and 21 differ only in
+CRLF/LF line endings. Both versions' hashes and preserved paths are recorded in
+[`removed_nested_duplicates.tsv`](../Archive/code_cleanup_2026-11-22/removed_nested_duplicates.tsv).
+The distinct loose bargaining-CCEI table remains in this package.
+
+The remaining 95 files in this package's `Archive` were subsequently moved to
+[`../Code-Old/Archive/`](../Code-Old/Archive/), including the migration archives
+and backup ZIP. The incoming `Dofiles` folder was named
+`Dofiles_from_Replication_Package_2026-11-22` to preserve the existing
+`Code-Old/Archive/Dofiles`. This package no longer has an `Archive` folder.
+Original and new paths are recorded in
+[`moved_package_archive.tsv`](../Archive/code_cleanup_2026-11-22/moved_package_archive.tsv).
+Historical notes and manifests retain the paths used when they were written.
+
+## Section 7 integration (November 2026 draft)
+
+`7_Section7.py` runs the Section 7 estimation, simulation, figures and
+validation using this package's canonical data. See
+[`section7/README.md`](section7/README.md) for dependencies and the run order,
+and [`section7/MAIN_CODEBASE_AUDIT.md`](section7/MAIN_CODEBASE_AUDIT.md) for the
+comparison establishing this folder as the main codebase. The older
+`Code_Replication Package_Upload` does not match the current main tables.
+
+`python3 7_Section7.py check` runs the RP self-check, fresh Table 3/MLE
+regressions, and frozen-summary Figure 8 regeneration. Fresh MM estimation
+uses the separately labeled `estimate-mm-reconstructed` stage: the original
+MM scripts and member estimates were omitted from the verified coauthor ZIP
+and were not recovered. Reconstructed results and numerical discrepancies are
+recorded under `results/section7`; frozen references remain separate. The
+existing CLAN workflow remains separate and its current draft results are
+not yet reproducible from the available model outputs.

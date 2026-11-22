@@ -1,0 +1,34 @@
+{
+  "rp_overleaf": {
+    "head": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+    "ahead": 0,
+    "behind": 0,
+    "preserved_files": [
+      "main_v3.synctex(busy)"
+    ],
+    "status": "?? main_v3.synctex(busy)",
+    "pdf_sha256": "1627177f85a17beef467334242e117b17acff15b6fc870129eabf2f244d57e45"
+  },
+  "group_decision": {
+    "head": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+    "ahead": 0,
+    "behind": 0,
+    "preserved_files": [
+      "figures_2025/ccei_bargaining_had_individual_low_RA_diff.png",
+      "figures_2025/ccei_bargaining_whose_suggestion_high_RA_diff.png",
+      "figures_2025/ccei_bargaining_whose_suggestion_low_RA_diff.png",
+      "image.png",
+      "notes/260612_note_minseon.md",
+      "tables_2025/table_attrition_balance_diagnostics.csv"
+    ],
+    "status": "M notes/260612_note_minseon.md\n?? figures_2025/ccei_bargaining_had_individual_low_RA_diff.png\n?? figures_2025/ccei_bargaining_whose_suggestion_high_RA_diff.png\n?? figures_2025/ccei_bargaining_whose_suggestion_low_RA_diff.png\n?? image.png\n?? tables_2025/table_attrition_balance_diagnostics.csv",
+    "pdf_sha256": "1627177f85a17beef467334242e117b17acff15b6fc870129eabf2f244d57e45"
+  },
+  "build": {
+    "success": true,
+    "pages": 82,
+    "unresolved_reference_warnings": 19,
+    "unresolved_citation_warnings": 1,
+    "source_unchanged_from_remote": true
+  }
+}
