@@ -31,6 +31,7 @@ suppressPackageStartupMessages({
 })
 
 data_dir <- file.path(code_dir, "data")
+draft_dir <- file.path(code_dir, "../../OverleafGit/Group Decision")
 result_dir <- file.path(code_dir, "results")
 dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
 figure_dir <- file.path(result_dir, "figures")
@@ -54,15 +55,15 @@ paper_theme <- theme_minimal(base_size = 14) +
   )
 
 ################################################################################
-# Figure 3: Revealed Preference Distance By Members' CCEI
+# Figure 4 in main_v4: Revealed Preference Distance By Members' CCEI
 # I-M means/CDFs use all 2,560 defined student-waves, ties assigned High,
-# class-adjusted category means with normal SD/sqrt(n) intervals,
+# simple category means with normal SD/sqrt(n) intervals,
 # class-clustered CR1 contrasts and ordinary two-sample KS tests.
 # This section runs independently after loading haven, ggplot2 and dplyr,
-# and defining code_dir, result_dir, figure_dir, paper_theme and sig_mark above.
+# and defining code_dir, draft_dir, result_dir, figure_dir, paper_theme and sig_mark above.
 ################################################################################
 
-source(file.path(code_dir, "programs/class_fe_category_summary.R"))
+source(file.path(code_dir, "programs/category_mean_summary.R"))
 distance_panel <- read_dta(file.path(code_dir,
   "data/panel_individual.dta"))
 stopifnot(nrow(distance_panel) == 2608, all(distance_panel$n_ccei_donors == 651),
@@ -70,19 +71,18 @@ stopifnot(nrow(distance_panel) == 2608, all(distance_panel$n_ccei_donors == 651)
 distance_panel$member <- factor(ifelse(distance_panel$HighCCEI_both_high == 1,
   "Higher CCEI", "Lower CCEI"), levels = c("Lower CCEI", "Higher CCEI"))
 
-adjusted_distance_plots <- function(data, value, mean_label, distance_label) {
-  summary <- class_fe_category_summary(data, value, "member", "Lower CCEI")
+distance_plots <- function(data, value, mean_label, distance_label) {
+  summary <- category_mean_summary(data, value, "member", "Lower CCEI")
   stats <- rename(summary$stats, member = category)
   mean_fit <- summary$fit
-  data$class_adjusted <- summary$adjusted
   clusters <- length(unique(data$class))
   df <- clusters - 1L
   stopifnot(clusters == 64L)
   contrast <- summary$category_X["Higher CCEI", ] - summary$category_X["Lower CCEI", ]
   difference_se <- sqrt(drop(t(contrast) %*% vcov(mean_fit) %*% contrast))
   ks <- suppressWarnings(stats::ks.test(
-    data$class_adjusted[data$member == "Lower CCEI"],
-    data$class_adjusted[data$member == "Higher CCEI"],
+    data[[value]][data$member == "Lower CCEI"],
+    data[[value]][data$member == "Higher CCEI"],
     alternative = "two.sided", exact = FALSE))
   difference <- sum(contrast * coef(mean_fit))
   difference_p <- 2 * pt(-abs(difference / difference_se), df)
@@ -99,7 +99,7 @@ adjusted_distance_plots <- function(data, value, mean_label, distance_label) {
     coord_cartesian(ylim = c(y_min, y_max + .015)) +
     labs(x = NULL, y = mean_label) + paper_theme +
     theme(legend.position = "none", axis.title.y = element_text(size = 13))
-  cdf <- ggplot(data, aes(class_adjusted, colour = member, linetype = member)) +
+  cdf <- ggplot(data, aes(.data[[value]], colour = member, linetype = member)) +
     stat_ecdf(geom = "step", linewidth = .85, pad = FALSE) +
     annotate("text", x = .92, y = .12, hjust = 1, size = 4.4,
       label = sprintf("KS: D = %.3f\n%s", ks$statistic,
@@ -120,14 +120,14 @@ adjusted_distance_plots <- function(data, value, mean_label, distance_label) {
   stats$difference_pct_sd <- 100 * abs(difference) / stats$pooled_sd
   stats$cdf_D <- unname(ks$statistic)
   stats$cdf_p <- ks$p.value
-  stats$difference_inference <- "Class-FE contrast, class-clustered CR1, t(63)"
-  stats$cdf_inference <- "Asymptotic two-sample KS; adjusted outcomes treated as observed"
+  stats$difference_inference <- "Simple mean contrast, class-clustered CR1, t(63)"
+  stats$cdf_inference <- "Asymptotic two-sample KS on observed outcomes"
   list(bar = bar, cdf = cdf, stats = stats)
 }
 
 actual_distance_data <- filter(distance_panel, !is.na(Istar_ccei))
 stopifnot(nrow(actual_distance_data) == 2560)
-figure3 <- adjusted_distance_plots(actual_distance_data, "Istar_ccei",
+figure3 <- distance_plots(actual_distance_data, "Istar_ccei",
   "Mean Placebo-adjusted Revealed Preference Distance",
   "Placebo-adjusted Revealed Preference Distance")
 ggsave(file.path(figure_dir, "ccei_IminusM_by_higher_ccei_bar.png"), figure3$bar,
@@ -139,7 +139,7 @@ write.csv(figure3$stats, file.path(figure_dir, "ccei_IminusM_by_higher_ccei_stat
 for (panel in c("bar", "cdf")) {
   filename <- sprintf("ccei_IminusM_by_higher_ccei_%s.png", panel)
   stopifnot(file.copy(file.path(figure_dir, filename),
-    file.path(code_dir, "../Overleaf/figures_2025", filename), overwrite = TRUE))
+    file.path(draft_dir, "figures_2025", filename), overwrite = TRUE))
 }
 
 ################################################################################
@@ -277,7 +277,7 @@ make_figure5_pair("Istar_ccei", figure_dir)
 for (filename in c("ccei_bargaining_whose_suggestion.png",
                    "ccei_bargaining_had_individual_high.png")) {
   stopifnot(file.copy(file.path(figure_dir, filename),
-    file.path(code_dir, "../Overleaf/figures_2025", filename), overwrite = TRUE))
+    file.path(draft_dir, "figures_2025", filename), overwrite = TRUE))
 }
 
 ################################################################################
@@ -369,20 +369,20 @@ figure6_file <- file.path(collective_figure_dir, "joint_outcome_quadrants.pdf")
 ggsave(figure6_file, joint_plot, width = 7, height = 6.3)
 print(joint_counts)
 
-draft_figure_dir <- file.path(code_dir, "..", "Overleaf/figures_2025/collective_rationality")
+draft_figure_dir <- file.path(draft_dir, "figures_2025/collective_rationality")
 dir.create(draft_figure_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(figure6_file, file.path(draft_figure_dir, basename(figure6_file)),
                    overwrite = TRUE))
 
 ################################################################################
-# Figure 7: Collective CCEI And CEIV By Members' Individual CCEI Category
+# Figure 6 in main_v4: Collective CCEI And CEIV By Members' Individual CCEI Category
 ################################################################################
 
 # Saved inputs are generated by the Figure 8 section in 3.
 # To run alone, load haven/ggplot2/dplyr, define paper_theme, sig_mark and
-# set code_dir to Code. Class-FE adjustment and inference match Figure 3:
+# set code_dir to Code and draft_dir to the draft repository. Means and inference match Figure 4:
 # normal SD/sqrt(n) bar CIs, class-clustered mean contrasts and ordinary KS tests.
-source(file.path(code_dir, "programs/class_fe_category_summary.R"))
+source(file.path(code_dir, "programs/category_mean_summary.R"))
 collective_result_dir <- file.path(code_dir, "results/collective_quality")
 collective_figure_dir <- file.path(code_dir, "results/figures/collective_rationality")
 dir.create(collective_figure_dir, recursive = TRUE, showWarnings = FALSE)
@@ -396,16 +396,15 @@ stopifnot(!any(c(category_data$ccei_min, category_data$ccei_max) == category_poo
                                              (category_data$ccei_max > category_pooled_median)))
 category_data$pair_category <- factor(category_data$pair_category, levels = 0:2,
                                       labels = c("Low-Low", "Low-High", "High-High"))
-draft_figure_dir <- file.path(code_dir, "..", "Overleaf/figures_2025/collective_rationality")
+draft_figure_dir <- file.path(draft_dir, "figures_2025/collective_rationality")
 dir.create(draft_figure_dir, recursive = TRUE, showWarnings = FALSE)
 
 for (outcome in c("ccei", "ceiv")) {
   variable <- paste0(outcome, "_g")
   title <- toupper(outcome)
-  category_summary <- class_fe_category_summary(category_data, variable, "pair_category", "Low-High")
+  category_summary <- category_mean_summary(category_data, variable, "pair_category", "Low-High")
   category_stats <- rename(category_summary$stats, pair_category = category)
   mean_fit <- category_summary$fit
-  category_data$class_adjusted <- category_summary$adjusted
   clusters <- n_distinct(category_data$class)
   df <- clusters - 1L
   stopifnot(clusters == 64L)
@@ -420,15 +419,15 @@ for (outcome in c("ccei", "ceiv")) {
     p <- 2 * pt(-abs(difference / difference_se), df)
     comparison_data <- filter(category_data, pair_category %in% categories)
     ks <- suppressWarnings(stats::ks.test(
-      comparison_data$class_adjusted[comparison_data$pair_category == categories[1]],
-      comparison_data$class_adjusted[comparison_data$pair_category == categories[2]],
+      comparison_data[[variable]][comparison_data$pair_category == categories[1]],
+      comparison_data[[variable]][comparison_data$pair_category == categories[2]],
       alternative = "two.sided", exact = FALSE))
     category_diffs[[i]] <- data.frame(lower = categories[1], upper = categories[2], difference = difference,
                se = difference_se, p = p, clusters = clusters, df = df,
                label = sprintf("Diff. = %.3f%s", difference, sig_mark(p)),
                cdf_D = unname(ks$statistic), cdf_p = ks$p.value,
-               mean_inference = "Class-FE contrast, class-clustered CR1, t(63)",
-               cdf_inference = "Asymptotic two-sample KS; adjusted outcomes treated as observed")
+               mean_inference = "Simple mean contrast, class-clustered CR1, t(63)",
+               cdf_inference = "Asymptotic two-sample KS on observed outcomes")
   }
   category_diffs <- bind_rows(category_diffs)
   write.csv(category_diffs, file.path(collective_result_dir, paste0("group_", outcome, "_category_differences.csv")), row.names = FALSE)
@@ -461,7 +460,7 @@ for (outcome in c("ccei", "ceiv")) {
   cdf_labels <- sprintf("%s vs %s:\nD = %.3f, %s",
     cdf_comparisons$lower, cdf_comparisons$upper, cdf_comparisons$cdf_D,
     ifelse(cdf_comparisons$cdf_p < .001, "p < 0.001", sprintf("p = %.3f", cdf_comparisons$cdf_p)))
-  cdf <- ggplot(category_data, aes(class_adjusted, colour = pair_category, linetype = pair_category)) +
+  cdf <- ggplot(category_data, aes(.data[[variable]], colour = pair_category, linetype = pair_category)) +
     stat_ecdf(geom = "step", linewidth = .9, pad = FALSE) +
     annotate("text", x = .035, y = .48, hjust = 0, vjust = 1, size = 3.8,
       label = paste(c("KS tests", cdf_labels), collapse = "\n")) +
@@ -509,7 +508,7 @@ dir.create(collective_figure_dir, recursive = TRUE, showWarnings = FALSE)
 ame_files <- plot_cei_ame(file.path(collective_result_dir, "joint_outcome_linear_ame.csv"),
                          collective_figure_dir, classification = "a", portrait = TRUE,
                          prefix = "figure8_lpm", member_sd = member_sd)
-draft_figure_dir <- file.path(code_dir, "..", "Overleaf/figures_2025/collective_rationality")
+draft_figure_dir <- file.path(draft_dir, "figures_2025/collective_rationality")
 dir.create(draft_figure_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(ame_files, file.path(draft_figure_dir, basename(ame_files)), overwrite = TRUE))
 

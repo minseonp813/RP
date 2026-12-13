@@ -1,0 +1,20 @@
+{
+  "rho": {
+    "denominator": 2608,
+    "reported": 2608,
+    "histogram_count": 2608,
+    "histogram_percent_sum": 100.0
+  },
+  "r": {
+    "denominator": 2608,
+    "reported": 2608,
+    "histogram_count": 2608,
+    "histogram_percent_sum": 100.0
+  },
+  "phi": {
+    "denominator": 1304,
+    "reported": 1286,
+    "histogram_count": 1286,
+    "histogram_percent_sum": 98.6196319018405
+  }
+}

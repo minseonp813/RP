@@ -4,9 +4,9 @@
 # A4/A5: CCEI/RA CDFs; A6: I-M histogram; A7: Table 3 R2 decomposition;
 # A8: Table 3 Columns (5)/(6) placebo tests; A10: joint-outcome R2 decomposition;
 # A11: multinomial AMEs; A12: alternative-index LPMs.
-# A1--A3 are photographs/LaTeX drawings; A9 belongs to 99_6's simulations.
+# A1--A3 are photographs/LaTeX drawings; A9 belongs to 99_8/99_9's simulations.
 # Manuscript panels retain their existing results/figures and Overleaf paths.
-# Unused plots and review previews are in 99_10_Figures_Appendix_Backup.R.
+# Unused plots and review previews are in 99_3_Figures_Appendix_Backup.R.
 ################################################################################
 
 rm(list = ls())

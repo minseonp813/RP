@@ -1,0 +1,51 @@
+{
+  "inputs_and_code_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/fit_metadata.json": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/figures/ccei_IminusM_by_higher_ccei_stats.csv": "133b75c1782766fc22ed97c4765e9168bfe25cb37bf6ea651c623edf927c8e45",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_alpha_alignment.py": "6e8d0e8e7979f6d3f7df9dd106a1c86f12a9bbf6a2d3bd76e1f114ed36ccb39f",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_diagnostics.py": "397aa30c272b5d0e4bd8fe9058456329db86cb0890edf365f4d750df6562a9fe"
+  },
+  "n_member_waves": 2608,
+  "n_defined_alignment": 2560,
+  "n_missing_alignment": 48,
+  "n_exact_half_included_with_defined_alignment": 774,
+  "n_plot_members": 2560,
+  "n_flat_phi_pairs_with_equal_precision": 60,
+  "weight": "alpha_i=expit(phi*log(r_i/r_j)), alpha_j=1-alpha_i; equal r gives alpha=.5 even if phi unreported",
+  "measures": {
+    "adjusted_alignment": ".5-Istar_ccei=.5-(I_ccei-M_ccei)"
+  },
+  "panels": 1,
+  "embedded_title_and_subtitle": false,
+  "binning": "20 target quantile bins of alpha on the Table 3 sample, including exact alpha=.5; duplicate cutpoints removed; ties never split; mean x and y plotted",
+  "regression": "Unweighted descriptive OLS alignment on alpha on the full Table 3 sample; no inference or parameter-estimation uncertainty computed",
+  "plot_y_limits": [
+    0,
+    1
+  ],
+  "plot_grid": true,
+  "reference_lines": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "fit_line_color": "black",
+  "alignment_markers": {
+    "sample": "Simple Figure 4(a) category means using all 2,560 defined-alignment member-waves",
+    "reference": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/figures/ccei_IminusM_by_higher_ccei_stats.csv",
+    "classification": "Higher CCEI if ccei_i>=ccei_j; ties both higher",
+    "higher_marker": "hollow red diamond",
+    "lower_marker": "filled red diamond",
+    "coordinates": "y=.5-simple group mean Istar from Figure 4(a); x=(y-pooled OLS intercept)/pooled OLS slope",
+    "interpretation": "Alignment-matched weights, not group mean estimated weights"
+  },
+  "outputs_sha256": {
+    "member_weights.csv": "ebc54ee02abfa6ed83082a415f3aa01665a70a2277117f6f2d50ede98fcc43cd",
+    "binned_mapping.csv": "6fe2ebffa58c9dbc86abe3c1e3c7ee9e770a5f401ee2d47e88a4aee1287c4a4c",
+    "mapping_summary.csv": "dac48365c6d1449aecb500d09a3e2da0337a53d96291d2e74916c4d3164854e2",
+    "alignment_markers.csv": "156cc5250c2d7fb125d2b059287c09dc4f899c7030fdf8aad4d7e191449d9e68",
+    "alpha_alignment.pdf": "1e423ebf3904da6d936ecae357533b3a301ff89cc6db4673aec2491807a60c2a"
+  }
+}

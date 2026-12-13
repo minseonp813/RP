@@ -6,7 +6,7 @@
 * Figure inputs: A7 (Table 3 R2), A10 (joint-outcome R2), A11 (multinomial AMEs),
 * and A12 (alternative-index LPMs). 6 draws the corresponding panels.
 * Manuscript tables go to results/tables and their existing Overleaf paths.
-* Unused analyses are retained in 99_9_Tables_Appendix_Backup.do.
+* Unused analyses are retained in 99_2_Tables_Appendix_Backup.do.
 ********************************************************************************
 
 clear all

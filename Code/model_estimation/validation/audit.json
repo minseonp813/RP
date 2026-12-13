@@ -1,0 +1,32 @@
+{
+  "results": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/results",
+  "checks": {
+    "zero_tremble": true,
+    "pair_coverage": true,
+    "member_coverage": true,
+    "reported_convergence": true,
+    "reported_stationarity": true,
+    "reported_phi_slice": true,
+    "finite_likelihoods": true,
+    "stored_likelihood_matches": true,
+    "at_least_baseline_joint_start": true,
+    "original_baseline_likelihood_reproduced": true,
+    "baseline_joint_start_recorded": true,
+    "selected_gradient_checks": true
+  },
+  "estimation_checks_passed": true,
+  "passed": true,
+  "accuracy_warnings": [],
+  "n_pair_waves": 1304,
+  "n_member_waves": 2608,
+  "n_reported_converged": 1304,
+  "max_projected_gradient": 1.1957541904823472e-05,
+  "max_phi_slice_potential_gain": 1.4210854715202006e-13,
+  "minimum_gain_over_baseline_joint_start": 0.0,
+  "max_stored_likelihood_error": 1.0231815394945443e-12,
+  "max_original_baseline_likelihood_error": 1.3073986337985843e-12,
+  "max_selected_gradient_scaled_error": 6.781250917147479e-05,
+  "max_selected_quadrature_change_192_vs_48": 0.014593321993686459,
+  "quadrature_loglik_warning_threshold": 0.05,
+  "scope": "Eight selected fitted points; quadrature checks are fixed-parameter comparisons, not refits or a full-sample high-node validation."
+}

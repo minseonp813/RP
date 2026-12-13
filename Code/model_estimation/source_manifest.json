@@ -1,0 +1,60 @@
+{
+  "original_code_root": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code",
+  "sensitivity_root": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble",
+  "tremble_baseline": 0.02,
+  "tremble_sensitivity": 0,
+  "sources": {
+    "config.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/config.py",
+      "source_sha256": "c6f6d5d95af8be088d45e59c3a12884b8288bd6b2177cea95b096ae5673ffc44",
+      "copy_sha256": "c6f6d5d95af8be088d45e59c3a12884b8288bd6b2177cea95b096ae5673ffc44"
+    },
+    "estimate_model.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py",
+      "source_sha256": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+      "copy_sha256": "48d5e548b50fec6dcf78cf9a11eaace45a78c2f136c56872a2ad7791eb5f57f0"
+    },
+    "estimate_pair_phi.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_pair_phi.py",
+      "source_sha256": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+      "copy_sha256": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1"
+    },
+    "table_precision_distance.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/table_precision_distance.py",
+      "source_sha256": "ce23b0365162873d84d3e509ad3250e000bbb639348502b07efa7bb01310a706",
+      "copy_sha256": "ce23b0365162873d84d3e509ad3250e000bbb639348502b07efa7bb01310a706"
+    },
+    "joint_estimation/estimate_joint.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py",
+      "source_sha256": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+      "copy_sha256": "d25474bdf9889e8309cd4cf9c29b6edebe2f9364713982ff98e373a7d88f6924"
+    },
+    "joint_estimation/plot_diagnostics.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_diagnostics.py",
+      "source_sha256": "397aa30c272b5d0e4bd8fe9058456329db86cb0890edf365f4d750df6562a9fe",
+      "copy_sha256": "397aa30c272b5d0e4bd8fe9058456329db86cb0890edf365f4d750df6562a9fe"
+    },
+    "joint_estimation/plot_alpha_alignment.py": {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_alpha_alignment.py",
+      "source_sha256": "6e8d0e8e7979f6d3f7df9dd106a1c86f12a9bbf6a2d3bd76e1f114ed36ccb39f",
+      "copy_sha256": "611dde6f81d526bfa25dee08ce358a418e1fea3f9668a0bf653af1dc6aefccfd"
+    }
+  },
+  "protected_baseline_outputs": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/fit_metadata.json": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/estimation/table4_coefficients_joint.csv": "2eea6d2a8aed573ecd967f37c7765ecacd259f152fcadf4c58348d9cf8a3717c",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/mapping_summary.csv": "dac48365c6d1449aecb500d09a3e2da0337a53d96291d2e74916c4d3164854e2",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf": "1e423ebf3904da6d936ecae357533b3a301ff89cc6db4673aec2491807a60c2a"
+  },
+  "data": {
+    "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "additional_numerical_start": {
+    "path": "baseline/results/pair_estimates.csv",
+    "sha256": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544"
+  }
+}

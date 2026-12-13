@@ -7,7 +7,7 @@ Run the scripts from `Code`. The current workflow entry points are:
 | Build inputs | `01_calculate_indices.R`, `02_clean_survey.R`, `03_build_panel_final.R`, `04_build_panel_group.R`, `05_build_panel_individual.R` |
 | Main outputs | `06_Tables_Main.do`, then `07_Figures_Main.R` |
 | Appendix outputs | `08_Tables_Appendix.do`, then `09_Figures_Appendix.R`, after `06_Tables_Main.do` |
-| Section 7 | `10_Section7.py`; follow the stages in `section7/README.md` |
+| Model estimation | `10_model_estimation.py`; follow the stages in `model_estimation/README.md` |
 | Separate ML workflow | `11_1_ml_analysis_v2.R`, then `11_2_ml_plot.R` |
 
 The preparation sequence ends with
@@ -45,11 +45,11 @@ draft. Figure 9 and both ML scripts are unchanged and remain a separate workflow
 | Table 1 | Student-/pair-wave summaries; distance is I-M; group CEIV comes from the supplied three-decimal values |
 | Table 2 | Twelve baseline randomization regressions and the stacked-sample attrition comparisons, with class clustering |
 | Table 3 | Six I-on-relative-CCEI specifications controlling for M; 2,560 rows and 64 classes; individual-FE columns retain one-wave students |
-| Figure 3 | Class-adjusted I-M means/CDFs; ties assigned higher CCEI; class-clustered contrasts and ordinary KS tests |
+| Figure 3 (draft Figure 4) | Simple I-M means/raw CDFs; ties assigned higher CCEI; class-clustered contrasts and ordinary KS tests |
 | Figure 4 | 500 cyclic non-own pair reassignments within wave; M and covariates fixed; Table 3 Columns (2)/(3) |
 | Figure 5 | Pooled I-M survey means; similarity panel restricts to RA disagreement at or above the pooled median |
 | Figure 6 | CCEI/CEIV scatter with coincident-point counts; CEIV endpoint status uses the solver attainment flag |
-| Figure 7 | Pooled-median pair categories; class-adjusted CCEI/CEIV means/CDFs, clustered contrasts and ordinary KS tests |
+| Figure 7 (draft Figure 6) | Pooled-median pair categories; simple CCEI/CEIV means/raw CDFs, clustered contrasts and ordinary KS tests |
 | Figure 8 | Four joint-outcome LPMs with Class FE, Class FE + controls and Pair FE + controls; one-SD effects and t(63) intervals |
 
 Table 2 reuses `data/cog_pre_clean.dta`, prepared by `02`, so its math scores
@@ -58,7 +58,7 @@ The former Table 2 import sorted duplicate IDs only by completeness, leaving
 two conflicting scores unresolved. The corrected math row is coefficient
 -0.067, randomization p=0.080 and attrition p=0.395; the joint tests are
 chi-squared(12)=11.77 (p=0.464) and F(12,62)=1.11 (p=0.369).
-The existing draft table still reports the older values.
+The draft Table 2 was refreshed to these corrected values on November 22, 2026.
 
 The lock was checked in temporary project copies. Tables 1/3 and twelve of
 the thirteen main empirical panels reproduce the draft's displayed output.
@@ -67,24 +67,26 @@ whereas Table 3 Column (2) is -0.081. Figure 4 now reads its actual coefficients
 directly from `results/tables/table3_focal_estimates.csv`, exported by `06`.
 Both new placebo panels reproduce the pre-cleanup code's plotted output and
 all 1,000 main coefficient draws match exactly. No draft assets were updated
-during this validation; Table 2 and Figure 4(a) await a separate draft refresh.
+during that validation. Table 2 has since been refreshed; the stale placebo
+panels, now in Appendix Figure A8, await a separate draft refresh.
 
-Supplementary analyses retain their existing `99_*` filenames:
+Supplementary analyses use consecutive `99_1` through `99_12` filenames,
+with input preparation before estimation and plotting within each workflow:
 
 | Scripts | Analysis |
 | --- | --- |
-| `99_1_Temp_cei_min.do` | Legacy collective-CEI exploration |
-| `99_6_placebo_reassignment*.R` | Historical placebo reassignment: CCEI, HM and MaxMPI |
-| `99_7_placebo_normalized_regressions.do`, `99_8_placebo_normalized_figures.R`, `99_22_table4_placebo_normalization.do` | Historical placebo-normalized regressions and figures |
-| `99_9_Tables_Appendix_Backup.do`, `99_9_disjoint_choice.R` | Backup appendix regressions/decompositions and leave-one-choice-out validation |
-| `99_10_Figures_Appendix_Backup.R` | Backup risk-distance, legacy Shapley and hold-out plots, plus review previews |
-| `99_10_build_odd_even_indices.R` | Odd/even choice indices |
-| `99_11_taking_turns_permutation.R` | Taking-turns permutations |
-| `99_12_taking_turns_robustness.do` | Taking-turns robustness tables |
-| `99_13_taking_turns_figures.R` | Taking-turns figures |
-| `99_17_alpha_weighted_simulation.ipynb`, `99_17_alpha_i_minus_m.py` | Alpha simulations and paired I versus I-M experiments |
-| `99_24_risk_survey_mean_check.R` | Risk-survey mean checks |
-| `99_25_within_wave_median.do`, `99_25_within_wave_median.R` | Within-wave and class-wave median sensitivity |
+| `99_1_disjoint_choice.R` | Leave-one-choice-out input preparation |
+| `99_2_Tables_Appendix_Backup.do` | Backup appendix regressions/decompositions and leave-one-choice-out estimates |
+| `99_3_Figures_Appendix_Backup.R` | Backup risk-distance, legacy Shapley and hold-out plots, plus review previews |
+| `99_4_build_odd_even_indices.R` | Odd/even choice indices |
+| `99_5_taking_turns_permutation.R` | Taking-turns permutations |
+| `99_6_taking_turns_robustness.do` | Taking-turns robustness tables |
+| `99_7_taking_turns_figures.R` | Taking-turns figures |
+| `99_8_alpha_weighted_simulation.ipynb` | Alpha simulations and calibration |
+| `99_9_alpha_i_minus_m.py` | Paired I versus I-M experiments |
+| `99_10_risk_survey_mean_check.R` | Risk-survey mean checks |
+| `99_11_within_wave_median.do` | Within-wave and class-wave median sensitivity estimates |
+| `99_12_within_wave_median.R` | Within-wave and class-wave median sensitivity figures |
 
 The former standalone mover and alternative-measure appendix scripts were
 retired; `08_Tables_Appendix.do` generates the current Tables A3 and A5 directly.
@@ -115,18 +117,14 @@ the Table 3 reference coefficients from `06` and does not require running `07`.
 Rebuilding a figure follows the current code and sample definitions; it is
 separate from relocating its unchanged inputs.
 
-Figures 3 and 7 include class fixed effects without additional controls.
-`programs/class_fe_category_summary.R` standardizes predicted means to the
-same sample-weighted class composition for every category. These means equal
-the category averages of the class-adjusted outcomes used in the CDFs.
-Both figures use mean +/- 1.96 SD/sqrt(n) bar intervals, treating the adjusted
-values as observed. Mean contrasts use class-clustered CR1 and t(63).
-CDFs show outcomes minus their estimated class effect plus its sample-weighted
-average. KS p-values use ordinary asymptotic two-sample tests, treating the
-adjusted values as observed. No bootstrapping is used in either figure.
-Figure 7's adjusted CDF values can exceed one. The former standalone class-FE
-review script was folded into `07`. Its former chat composites are no longer generated
-by the main manuscript script.
+Draft Figures 4 and 6 (the distance and pair-category sections in `07`)
+use simple category means and empirical CDFs of the observed outcomes.
+`programs/category_mean_summary.R` computes the means and normal
+mean +/- 1.96 SD/sqrt(n) bar intervals. Mean contrasts retain
+class-clustered CR1 and t(63), with no fixed effects or additional controls.
+KS p-values use ordinary asymptotic two-sample tests. No class adjustment
+or bootstrapping is used. These sections copy the figures to
+`../../OverleafGit/Group Decision/figures_2025`.
 
 Figure 8 and Appendix Figures A11--A12 express effects in percentage points
 for a one-SD increase in the indicated member's rationality. Each member's SD
@@ -165,18 +163,18 @@ coalition CSVs to `results/collective_quality/extensions`; `09` generates
 The appendix scripts are locked to the active, uncommented draft. `08` keeps
 Tables A1--A7 and estimates for Figures A7/A10--A12. `09` writes nineteen figure
 assets: eighteen panels plus the A7 legend. Figures A1--A3 are photographs or
-LaTeX drawings, and Figure A9 belongs to the separate `99_17` simulation workflow.
+LaTeX drawings, and Figure A9 belongs to the separate `99_8`/`99_9` simulation workflow.
 
-`99_9_Tables_Appendix_Backup.do` retains the alternative ties-low regressions,
+`99_2_Tables_Appendix_Backup.do` retains the alternative ties-low regressions,
 legacy collective-index/c_Ng regressions and Shapley decompositions, and the
-leave-one-choice-out section. `99_10_Figures_Appendix_Backup.R` retains the
+leave-one-choice-out section. `99_3_Figures_Appendix_Backup.R` retains the
 unused risk-distance figures, historical Shapley plots, hold-out review and
 A7/A8/A10 review PNGs. Both run from `Code` and write review results without
 copying assets to Overleaf. Run `08`/`09` before
-`99_10_Figures_Appendix_Backup.R` for the current estimates, and
-`99_9_Tables_Appendix_Backup.do` for the historical Shapley exports. The hold-out
-input builder is `99_9_disjoint_choice.R`; its estimates are generated by
-`99_9_Tables_Appendix_Backup.do`.
+`99_3_Figures_Appendix_Backup.R` for the current estimates, and
+`99_2_Tables_Appendix_Backup.do` for the historical Shapley exports. The hold-out
+input builder is `99_1_disjoint_choice.R`; its estimates are generated by
+`99_2_Tables_Appendix_Backup.do`.
 The R backup completed its smoke run; its optional legacy Shapley plots require
 `ggpattern`, which is not installed here. The Stata backup's alternative tables
 and initial legacy decompositions were smoke-tested; the remaining expensive
@@ -242,20 +240,79 @@ Original and new paths are recorded in
 [`moved_package_archive.tsv`](../Archive/code_cleanup_2026-11-22/moved_package_archive.tsv).
 Historical notes and manifests retain the paths used when they were written.
 
-## Section 7 integration (November 2026 draft)
+## Model estimation (December 2026 draft)
 
-`10_Section7.py` runs the Section 7 estimation, simulation, figures and
-validation using this package's canonical data. See
-[`section7/README.md`](section7/README.md) for dependencies and the run order,
-and [`section7/MAIN_CODEBASE_AUDIT.md`](section7/MAIN_CODEBASE_AUDIT.md) for the
-comparison establishing this folder as the main codebase. The older
-`Code_Replication Package_Upload` does not match the current main tables.
+`10_model_estimation.py` uses the adopted Gaussian-choice estimates without a uniform-choice
+mixture, retained in `model_estimation/`. From `Code`, run
+`python3.13 10_model_estimation.py outputs` to regenerate Table 4, Figure 8, and both
+parameter appendix figures from the saved fits. Run
+`python3.13 10_model_estimation.py validate` for the likelihood and numerical checks.
+Estimation is a separate `estimate-joint` stage and never runs implicitly.
+Rebuilding exhibits does not copy them into Overleaf automatically.
 
-`python3 10_Section7.py check` runs the RP self-check, fresh Table 3/MLE
-regressions, and frozen-summary Figure 8 regeneration. Fresh MM estimation
-uses the separately labeled `estimate-mm-reconstructed` stage: the original
-MM scripts and member estimates were omitted from the verified coauthor ZIP
-and were not recovered. Reconstructed results and numerical discrepancies are
-recorded under `results/section7`; frozen references remain separate. The
-existing CLAN workflow remains separate and its current draft results are
-not yet reproducible from the available model outputs.
+See [`model_estimation/README.md`](model_estimation/README.md) for the
+adopted output paths, reproduction instructions, and comparisons with the 2%
+mixture. The historical 2% estimates and comparison outputs are retained in
+`model_estimation/baseline/`; the former top-level `section7/` folder was removed.
+The pre-polish fit and December 13 cleanup record are retained in
+[`../Archive/model_estimation_cleanup_2026-12-13/`](../Archive/model_estimation_cleanup_2026-12-13/).
+The pre-cleanup package, including superseded simulations and phi lasso,
+is preserved in `../Archive/section7_pre_cleanup_2026-11-22/`.
+The separate ML workflow below is exploratory and is not part of the
+current Section 7 results.
+
+## Machine learning and Figure 9
+
+Run `Rscript 11_1_ml_analysis_v2.R`, then
+`Rscript programs/validate_ml_results.R`, then `Rscript 11_2_ml_plot.R` from
+`Code`. The scripts read the canonical `data/panel_individual.dta`.
+
+The analysis estimates descriptive heterogeneity in the higher-CCEI association
+with actual distance. It controls for `M_ccei` in both the learners and the
+GATES/BLP regressions, and includes exact corner/midpoint shares. Individual
+CCEI and the signed CCEI gap are excluded from the predictors because the gap
+defines the higher-CCEI indicator. The remaining candidate characteristics
+include individual traits, friendship/network measures, classroom perceptions,
+wave, risk-aversion controls, and the existing missing indicators.
+
+Each of 250 repeated splits assigns two thirds of classes to training and the
+remaining classes to holdout. Inner two-fold CV, repeated twice, also groups
+by class. All four learners are retained: elastic net, boosting, PCA neural
+network, and random forest. Fixed tuning grids are recorded in
+`results/ML/run_metadata.json`; elastic net evaluates 500 alpha/lambda cells
+using five reusable regularization paths. Twelve worker processes are used by
+default; set `ML_WORKERS` to change that count.
+
+CLAN compares the predicted-effect quintiles 5 and 1, using class-clustered
+inference. The contrast is less aligned minus more aligned. Split p-values
+and interval bounds are aggregated by medians, with the corresponding
+sample-splitting adjustment. These p-values are not an additional correction
+across characteristics. Saved scores average out-of-sample predictions.
+
+`11_2` selects boosting explicitly and reproduces Figure 9's fifteen
+characteristics and sign convention. Results are under `results/tables/ML`
+and `results/figures/ML`; a readable Markdown summary is
+`results/ML/results_summary.md`. The original table filenames remain, while
+the tidy CSV exports are the interfaces used by the plotter.
+After validation passes, a production plot run also copies the three panels
+to `Overleaf/figures_2025`, preserving prior PDFs under
+`results/ML/previous_figure9`. Smoke runs do not copy manuscript assets.
+
+Completed split/learner jobs are checkpointed under `results/ML/checkpoints`
+using an input, source, and settings fingerprint. Re-running the same command
+reuses matching checkpoints. A small isolated check can be run with
+`ML_SMOKE=1 ML_WORKERS=2 Rscript 11_1_ml_analysis_v2.R`, followed by the
+validator and plotter with the same `ML_SMOKE=1` setting. Smoke outputs go to
+`results/ML_smoke`; they cannot replace the production estimates.
+
+## Draft refresh (November 22, 2026)
+
+Table 2 now uses the corrected canonical-data output. Table 4 and Figure 8
+use the current reconstructed MM estimates and verified completed simulation
+outputs, with changed manuscript text and table cells marked red. Figure 8
+reaches the empirical alignment at transparency 0.294259 and mean higher-CCEI
+weight 0.643618. The coefficient-matching ranges use the current generated
+Table 4 CSV; `analyze_C.py` no longer hardcodes the older precision targets.
+The update record and original manuscript assets are retained in
+`../Logs/main_v3_update_2026-11-22/`. Historical validation records retain
+their original draft targets and hashes.

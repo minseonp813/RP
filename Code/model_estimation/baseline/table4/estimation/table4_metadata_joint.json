@@ -1,0 +1,13 @@
+{
+  "estimator": "joint",
+  "members_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv",
+  "panel_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta",
+  "precision_standardization": "sample SD before excluding undefined distances",
+  "precision_standardization_sd": 6.806091874913394,
+  "precision_standardization_n": 2608,
+  "precision_uses_collective_choices": true,
+  "r_squared": "overall centered R-squared, including fixed effects",
+  "cluster": "class",
+  "fe_nested_in_cluster_df": true,
+  "significance_reference": "normal"
+}

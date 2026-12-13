@@ -1,0 +1,32 @@
+{
+  "method": "Existing joint fit with current zero-tremble candidate histories; SLSQP only for residual small-gradient non-success flags; no forced convergence flags",
+  "initial_snapshot": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble/initial_fit",
+  "previous_file_sha256": {
+    "run_configuration.json": "7af22b48c0bffb5eb5537f7669674cfca105389c15a6dd726e298b0167d6a1c3",
+    "checkpoint.jsonl": "344840db42922a73830243aff63cb15949def87d2eca66f348392864a8724623",
+    "pair_estimates.csv": "fe206c832a7cc9fdd221836fb03149cd7264f45017122b40282b0a3be9fd8ec1"
+  },
+  "previous_estimation_elapsed_seconds": 686.0222189426422,
+  "elapsed_seconds": 0.82888229098171,
+  "targeted_pair_waves": 1,
+  "remaining_flagged_pair_waves": 0,
+  "details": [
+    {
+      "group_id": "11203291120322",
+      "t": 1.0,
+      "before_converged": false,
+      "after_converged": true,
+      "before_loglik": -162.93277700432498,
+      "after_loglik": -162.93277700432498,
+      "projected_gradient_max": 1.4365155607265478e-06,
+      "phi_slice_potential_gain": 0.0,
+      "slsqp": {
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully",
+        "initial_loglik": -162.93277700432498,
+        "final_loglik": -162.93277700432498
+      }
+    }
+  ]
+}

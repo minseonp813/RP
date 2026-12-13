@@ -1,0 +1,80 @@
+--- original/section7/estimate_model.py
++++ no_tremble/section7/estimate_model.py
+@@ -18,10 +18,9 @@
+ computed by Gauss-Hermite quadrature.  Utility is CRRA over payoffs shifted
+ by W (thousand KRW), normalized so that u(0.3,0.3) = 0 and u(3,3) = 1, the
+ same normalization as in the simulations, so that r is on the same scale as
+-the calibrated precision distribution.  Each choice is a tremble, uniform on
+-the grid, with probability TREMBLE; this bounds every choice probability away
+-from zero (exact corners are 27% of individual choices and have very low
+-utility under high risk aversion) and makes the pooled likelihood robust.
++the calibrated precision distribution. This isolated sensitivity disables
++the baseline 2% uniform-choice mixture (TREMBLE=0). The remaining likelihood
++is the pure Gaussian random-utility probability, evaluated in log space.
+ 
+ Stage 2 (pair-wave level).  Given the member estimates, the 18 collective
+ choices of a pair maximize alpha u_i + (1-alpha) u_j + r_g^{-1/2} eps_g with
+@@ -64,9 +63,9 @@
+ 
+ RHO_LB, RHO_UB = 0.005, 10.0
+ R_LB, R_UB = 1e-3, 1e4
+-TREMBLE = 0.02               # probability that a choice is uniform on the grid (robustness to outliers)
+-LOG_TREMBLE = np.log(TREMBLE / M)
+-LOG_1M_TREMBLE = np.log(1.0 - TREMBLE)
++TREMBLE = 0.0                # sensitivity: pure Gaussian random utility
++LOG_TREMBLE = -np.inf
++LOG_1M_TREMBLE = 0.0
+ 
+ 
+ # ---------------------------------------------------------------------------
+--- original/section7/joint_estimation/estimate_joint.py
++++ no_tremble/section7/joint_estimation/estimate_joint.py
+@@ -131,12 +131,18 @@
+         metadata = json.loads((folder / "fit_metadata.json").read_text())
+         if ep.sha256(folder / "pair_phi_estimates.csv") != metadata["output_sha256"]["pair_phi_estimates.csv"]:
+             raise ValueError(f"Conditional starting fits do not match metadata: {name}")
++    baseline = pd.read_csv(DIRECTORY.parents[1] / "baseline/results/pair_estimates.csv",
++                           dtype={"group_id": str}).set_index(["group_id", "t"])
+     for job in mle:
+         key = (job["group_id"], job["t"])
+         job["mm"] = {name: mm_lookup[key][name]
+                      for name in ["rho_i", "r_i", "rho_j", "r_j"]}
+         job["budgets_i"], job["indices_i"] = individual[(job["id_i"], job["t"])]
+         job["budgets_j"], job["indices_j"] = individual[(job["id_j"], job["t"])]
++        row = baseline.loc[key]
++        job["baseline_joint"] = np.r_[
++            np.log(row[["rho_i", "r_i", "rho_j", "r_j"]].to_numpy(dtype=float)),
++            float(row["phi_optimizer"])]
+         job["conditional_phi"] = {
+             name: conditional[name].loc[key, "phi_hat"] for name in ["mm", "mle"]
+         }
+@@ -157,6 +163,9 @@
+             if key not in seen:
+                 seen.add(key)
+                 points.append((f"{family}_phi_{phi:.9g}", family, theta))
++    theta = np.clip(job["baseline_joint"], LOWER, UPPER)
++    if tuple(np.round(theta, 12)) not in seen:
++        points.append(("baseline_joint", "baseline_joint", theta))
+     return points
+ 
+ 
+@@ -371,7 +380,7 @@
+         "phi_boundary_tolerance": 1e-6, "tremble": em.TREMBLE,
+         "quadrature_nodes": len(em.NODES), "grid_alternatives": em.M,
+         "group_noise": "Model-implied from jointly estimated individual precisions and phi; no free group noise",
+-        "optimizer": "L-BFGS-B; every unique MM/MLE x phi(0,.5,1,conditional estimate) starting point optimized",
++        "optimizer": "L-BFGS-B; original MM/MLE multistarts plus original joint estimate reevaluated under zero tremble",
+         "maxiter_per_start": args.maxiter, "optimizer_ftol": 1e-13,
+         "optimizer_gtol": 1e-7, "utility_log_rho_derivative_step": 1e-5,
+         "gradient": "Analytic Gaussian probability score and chain rule; central difference only for normalized-utility taste derivative",
+--- original/section7/joint_estimation/plot_alpha_alignment.py
++++ no_tremble/section7/joint_estimation/plot_alpha_alignment.py
+@@ -195,7 +195,7 @@
+              "Weights use the latest five-parameter joint MLE for each pair and wave:", "",
+              "    alpha_i = r_i^phi / (r_i^phi + r_j^phi), alpha_j = 1-alpha_i.", "",
+              "The member orientation follows the estimated pair's sorted IDs. Both members enter once per wave. "
+-             "The 60 phi-flat pairs have exactly equal estimated precisions, so their weights are .5 independently of phi. "
++             f"The {int((pairs.phi_conditionally_flat & pairs.exact_equal_precision).sum())} phi-flat pair-waves with exactly equal precisions have weights .5 independently of phi. "
+              "All observations with defined distance remain in the plot, including exact alpha=.5.", "",
+              "No group choices are simulated for these plots. The joint MLE uses each pair's actual 36 individual "
+              "and 18 collective choices. Alpha is then calculated from those estimates and matched to observed alignment.", "",

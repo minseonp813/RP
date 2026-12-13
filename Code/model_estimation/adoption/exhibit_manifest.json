@@ -1,0 +1,66 @@
+{
+  "model": "Gaussian random utility with uniform-choice probability zero",
+  "tremble": 0.0,
+  "n_pair_waves": 1304,
+  "n_member_waves": 2608,
+  "n_converged": 1304,
+  "n_flat_phi": 18,
+  "n_flat_phi_with_equal_precision": 18,
+  "input_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/results/pair_estimates.csv": "cecdfa47a0494e962a1aa7e575d555f2453c1efe92c73a3402a87c0d76909256",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/results/member_estimates.csv": "0cd0bfdee073702766b7163c9d5e4ab04ed3262e8976467ec7d4d370365fa547",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/results/fit_metadata.json": "387e1f465e8a4539dc982c6d05ac65542aae1e6904f94e6e7f889c4065bc572b"
+  },
+  "generator_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/table4/build_parameter_appendix.py": "f8dd5ae585d175248c9c328d2428e34148517fb82738e58782f761533cf7b4cb",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/plot_precision_ccei.py": "afd1da2bca56bdddc72b2bc3803742ec6a3b3266f1d6aae09a1647861c4e477c",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/plot_diagnostics.py": "397aa30c272b5d0e4bd8fe9058456329db86cb0890edf365f4d750df6562a9fe"
+  },
+  "appendix_histogram_checks": {
+    "rho": {
+      "denominator": 2608,
+      "reported": 2608,
+      "histogram_count": 2608,
+      "histogram_percent_sum": 100.0
+    },
+    "r": {
+      "denominator": 2608,
+      "reported": 2608,
+      "histogram_count": 2608,
+      "histogram_percent_sum": 100.0
+    },
+    "phi": {
+      "denominator": 1304,
+      "reported": 1286,
+      "histogram_count": 1286,
+      "histogram_percent_sum": 98.6196319018405
+    }
+  },
+  "adopted_assets": [
+    {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/table4/tables/tab_precision_table3_joint_compact.tex",
+      "target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/tab_precision_table3_joint_compact.tex",
+      "sha256": "6acbced0dd469f054e9e1ed59ccd4b7b9fc090aabca07e5c10506cbec34a7abc"
+    },
+    {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+      "target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/alpha_alignment_joint.pdf",
+      "sha256": "e5d3244b815358ca4b9809f98614eb7608d994179f4f48e514cc059f100773a1"
+    },
+    {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/table4/appendix/parameter_distributions.pdf",
+      "target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/parameter_distributions_joint.pdf",
+      "sha256": "8513b999d3f9ac69277891f39763005a4f14c1ba05ae4157e6cf582d5c9a5811"
+    },
+    {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/table4/appendix/precision_ccei_quantiles.pdf",
+      "target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/precision_ccei_quantiles_joint.pdf",
+      "sha256": "f6a8d13f60987db9d57d02a72a441b49a5de9dbe3e6cd7ed6f3cd78d334b0f99"
+    },
+    {
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/model_estimation/section7/joint_estimation/table4/appendix/parameter_summary.tex",
+      "target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/parameter_summary_joint.tex",
+      "sha256": "46b35bc5364044eb44a2282b7a097ae8d00b10c438a82f3ea20d8585c0d578b5"
+    }
+  ]
+}
