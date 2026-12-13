@@ -1,0 +1,26 @@
+Independent Python audit, 2026-12-11
+
+Current package: .
+Inputs: input/data/ (actual experimental choices, filtered to matched pairs)
+Actual outputs checked: results/ceiv_fresh.csv and results/ceiv_fresh_3dp.csv
+Independent Python source: RP_compress_20261202.zip / RP_writing/Rationality_Based_Preference_Aggregation (2)/ceiv_audit_2026-10-09/recheck_2026-10-10/independent-encoding/code/indep_core.py
+Independent source SHA-256: 3117bee173d8cdd3630c0d79853dc1c25f677c7aabfd893f8dc5ffc66a6ffa05
+
+Newly executed checks
+
+The independent Python implementation rebuilt the selected cases from observation-level payoff and budget-intercept columns, independently calculated exact individual CCEIs and checked them against the stored CCEIs. The separately encoded Z3 formulas used arithmetic engine 2 in the four empirical cases. Every new feasible witness was checked using exact rational Lindahl expenditures, price sums and adjusted GARP. Adding 1/10000 to the first comparison expenditure invalidated each witness as expected.
+
+Known-answer controls (exact eta, independent result)
+Proposition A with e=1/2: eta=1 SAT.
+Proposition B with supremum 1/2: eta=499/1000 SAT, eta=1/2 UNSAT, eta=1 UNSAT.
+
+Empirical observations (key, exact eta, independent result)
+CSV row 737   8189/8192 SAT; 16379/16384 UNSAT; 1 UNSAT.
+CSV row 1226   8189/8192 SAT; 16379/16384 UNSAT; 1 UNSAT.
+CSV row 2   1 SAT.
+CSV row 525   4629/16384 SAT; 2315/8192 UNSAT; 1 UNSAT.
+Selection: both records rounded to 1.000 without attainment, the first attained case, and the record with the lowest CEIV.
+
+All 1,304 actual output keys and full-precision bounds agreed exactly with the October archived independent-encoding table, independent witness-verification table, and HiGHS corroboration table (exact Fraction comparisons); all non-timing fields matched October's fresh output. No HiGHS re-solve was performed today. The original HiGHS audit recorded independently verified lower witnesses for all 1,304 observations and infeasibility at the tight upper endpoint in all 532 nonattained observations.
+
+Today's total-sample means from the fresh midpoints: 0.9244452634472057 at baseline, 0.9461652603617475 at endline. Four full-budget classifications (neither, CCEI alone, CEIV alone, both): 415, 117, 300, 472.

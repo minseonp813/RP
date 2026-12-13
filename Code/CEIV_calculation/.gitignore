@@ -1,0 +1,5 @@
+# Local data, solver distributions and generated calculation checkpoints.
+/input/data/
+/reference/*.csv
+/results/
+/runtime/macos-arm64/

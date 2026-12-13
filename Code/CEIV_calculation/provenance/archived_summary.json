@@ -1,0 +1,20 @@
+{
+  "rows": 1304,
+  "errors": 0,
+  "flagged": 0,
+  "ceiv_eq_1_fresh": 772,
+  "ceiv_eq_1_delivered": 772,
+  "attained_at_1": 772,
+  "classification_mismatch": 0,
+  "brackets_overlap": 1304,
+  "brackets_disjoint": 0,
+  "max_abs_diff_midpoint": 7.21786499020549e-05,
+  "upper_engine2": {
+    "not_needed_attained_at_1": 772,
+    "unsat": 532
+  },
+  "total_seconds": 525.298,
+  "z3": "Z3 version 5.1.0 - 64 bit",
+  "package_code_md5": "b23e2f29b7a3352911ad064a44d0de63",
+  "driver_md5": "1f6d840e32a2f4cb122e075f0a605027"
+}

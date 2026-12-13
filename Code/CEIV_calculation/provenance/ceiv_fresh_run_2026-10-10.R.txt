@@ -1,0 +1,112 @@
+# Fresh CEIV-only recomputation (2026-10-09). Read-only on the replication package.
+# - Rebuilds all cases from the raw data with the package's load_cases() (no cached cases,
+#   no checkpoints).
+# - CEIV is computed directly from the varying-weight test of Proposition 3(iii)
+#   (varying_model/varying_test of the package): no constant-weight (CEIC) nesting shortcut.
+# - eta = 1 is always tested; CEIV = 1 is labelled "attained" only with a verified witness.
+# - Bisection to tolerance 1e-4; every sat answer is verified in exact arithmetic
+#   (verify_varying); the binding unsat answer at the upper end is re-checked with the
+#   second Z3 arithmetic engine. Inconsistent answers stop the case with an error flag.
+#
+# Run from R or RStudio:  source("<this folder>/ceiv_fresh_run.R")
+#   Optional settings before source(): CEIV_OUT <- "<output folder>"; CEIV_WORKERS <- 8; CEIV_LIMIT <- 10
+# Run from a terminal:    Rscript ceiv_fresh_run.R [OUTDIR] [WORKERS] [LIMIT]
+args <- if (interactive() || sys.nframe() > 0) character(0) else commandArgs(trailingOnly = TRUE)
+default_out <- '/Users/eshin/Desktop/RP_writing/Rationality_Based_Preference_Aggregation (2)/ceiv_audit_2026-10-09/rerun/out_new'
+out <- if (length(args) >= 1) args[1] else if (exists('CEIV_OUT')) CEIV_OUT else default_out
+workers <- if (length(args) >= 2) as.integer(args[2]) else if (exists('CEIV_WORKERS')) as.integer(CEIV_WORKERS) else 8L
+limit <- if (length(args) >= 3) as.integer(args[3]) else if (exists('CEIV_LIMIT')) as.integer(CEIV_LIMIT) else 0L
+this_file <- tryCatch(normalizePath(sys.frame(1)$ofile), error = function(e) {
+  f <- grep('^--file=', commandArgs(FALSE), value = TRUE)
+  if (length(f)) normalizePath(gsub('~+~', ' ', sub('^--file=', '', f[1]), fixed = TRUE)) else NA_character_ })
+cat(sprintf('output folder: %s\nworkers: %d, limit: %s\n', out, workers, if (limit > 0) limit else 'all 1,304'))
+Sys.setenv(COLLECTIVE_R_LIB = '/Users/eshin/Desktop/RP_final/work/cei2_Rlib')
+PK <- '/Users/eshin/Desktop/RP_final/CEI2/data/P-RP/Replication_Package'
+source(file.path(PK, 'programs', 'collective_indices.R'))
+z3 <- '/Users/eshin/Desktop/RP_final/work/cei2_c_coll_v5/deps/bin/z3'
+tolerance <- 1e-4; seconds <- 15
+dir.create(file.path(out, 'cases'), recursive = TRUE, showWarnings = FALSE)
+
+t0 <- proc.time()[3]
+cases <- load_cases(PK, Q('1/1000000'))
+cat(sprintf('cases built from raw data: %d (%.1fs)\n', length(cases), proc.time()[3] - t0))
+if (limit > 0) cases <- head(cases, limit)
+
+test_eta <- function(model, eta, arith = '6', long = FALSE) {
+  old <- Sys.getenv('COLLECTIVE_ARITH_SOLVER', '6'); Sys.setenv(COLLECTIVE_ARITH_SOLVER = arith)
+  on.exit(Sys.setenv(COLLECTIVE_ARITH_SOLVER = old))
+  r <- varying_test(model, eta, z3, if (long) 10 * seconds else seconds)   # sat => verified exactly
+  if (r$status == 'unknown' && !long) r <- test_eta(model, eta, arith, long = TRUE)
+  r
+}
+
+one_case <- function(cs) {
+  id <- cs$meta$group_wave_id; start <- proc.time()[3]
+  model <- varying_model(cs); log <- list()
+  rec <- function(eta, r) log[[length(log) + 1L]] <<- data.frame(eta = eta, status = r$status, seconds = r$seconds)
+  witness <- NULL; lo <- 0; hi <- 1; flag <- ''
+  r1 <- test_eta(model, 1); rec(1, r1)
+  if (r1$status == 'sat') { lo <- 1; hi <- 1; witness <- list(eta = 1, value = as.character(r1$value)) }
+  else if (r1$status == 'unknown') flag <- 'eta1_unknown'
+  if (lo < 1) {
+    while (hi - lo > tolerance) {
+      mid <- (lo + hi) / 2; r <- test_eta(model, mid); rec(mid, r)
+      if (r$status == 'sat') { lo <- mid; witness <- list(eta = mid, value = as.character(r$value)) }
+      else if (r$status == 'unsat') hi <- mid
+      else { flag <- paste(flag, 'unknown_in_bisection'); break }
+    }
+  }
+  # consistency: no sat above an unsat, no unsat below a sat
+  L <- do.call(rbind, log)
+  if (any(L$status == 'sat') && any(L$status == 'unsat') && max(L$eta[L$status == 'sat']) >= min(L$eta[L$status == 'unsat'])) flag <- paste(flag, 'non_monotone')
+  if (lo > hi) flag <- paste(flag, 'lo_gt_hi')
+  if (lo > 0 && (is.null(witness) || witness$eta != lo)) flag <- paste(flag, 'lower_without_witness')
+  cross <- NA_character_
+  if (hi < 1) { rc <- test_eta(model, hi, arith = '2'); cross <- rc$status; if (rc$status == 'sat') flag <- paste(flag, 'engine2_refutes_upper') }
+  if (hi == 1 && lo < 1) flag <- paste(flag, 'upper_is_one_without_attainment')
+  row <- data.frame(group_wave_id = id, CEIV_lower = lo, CEIV_upper = hi, CEIV = (lo + hi) / 2,
+    attained_at_1 = (lo == 1 && !is.null(witness) && witness$eta == 1), upper_engine2 = cross,
+    calls = nrow(L), seconds = unname(proc.time()[3] - start), flag = trimws(flag), stringsAsFactors = FALSE)
+  saveRDS(list(row = row, log = L, witness = witness), file.path(out, 'cases', paste0(id, '.rds')))
+  row
+}
+
+res <- parallel::mclapply(cases, function(cs) tryCatch(one_case(cs), error = function(e)
+  data.frame(group_wave_id = cs$meta$group_wave_id, CEIV_lower = NA, CEIV_upper = NA, CEIV = NA, attained_at_1 = NA,
+    upper_engine2 = NA, calls = NA, seconds = NA, flag = paste('ERROR', conditionMessage(e)), stringsAsFactors = FALSE)),
+  mc.cores = workers, mc.preschedule = FALSE)
+df <- do.call(rbind, res)
+write.csv(df, file.path(out, 'ceiv_fresh.csv'), row.names = FALSE)   # full precision (bounds)
+# Display copy: CEIV to 3 decimals, seconds to 2; bounds omitted.
+disp <- data.frame(group_wave_id = df$group_wave_id, CEIV = sprintf('%.3f', df$CEIV),
+  attained_at_1 = df$attained_at_1, upper_engine2 = df$upper_engine2, seconds = round(df$seconds, 2), flag = df$flag)
+write.csv(disp, file.path(out, 'ceiv_fresh_3dp.csv'), row.names = FALSE)
+# Same layout as the package's group_indices.csv / .dta: delivered file with the CEIV
+# columns replaced by the fresh values (other columns, e.g. CEIC and CCEIs, unchanged).
+gi <- read.csv(file.path(PK, 'results/collective_indices/group_indices.csv'), stringsAsFactors = FALSE,
+               colClasses = c(group_wave_id = 'character'))
+k <- match(gi$group_wave_id, df$group_wave_id); stopifnot(!anyNA(k))
+gi$CEIV <- round(df$CEIV[k], 3); gi$CEIV_lower <- df$CEIV_lower[k]; gi$CEIV_upper <- df$CEIV_upper[k]
+gi$CEIV_status <- ifelse(df$attained_at_1[k], 'exact', 'converged')
+gi$CEIV_precision_met <- (gi$CEIV_upper - gi$CEIV_lower) <= tolerance
+gi$CEIV_half_interval <- (gi$CEIV_upper - gi$CEIV_lower) / 2
+write.csv(gi, file.path(out, 'group_indices.csv'), row.names = FALSE, na = '')
+haven::write_dta(gi, file.path(out, 'group_indices.dta'))
+
+# comparison with the delivered results
+del <- read.csv(file.path(PK, 'results/collective_indices/group_indices.csv'))
+m <- merge(df, del[, c('group_wave_id', 'CEIV', 'CEIV_lower', 'CEIV_upper')], by = 'group_wave_id', suffixes = c('', '_delivered'))
+overlap <- with(m, pmax(CEIV_lower, CEIV_lower_delivered) <= pmin(CEIV_upper, CEIV_upper_delivered))
+summ <- list(
+  rows = nrow(df), errors = sum(grepl('ERROR', df$flag)), flagged = sum(nzchar(df$flag)),
+  ceiv_eq_1_fresh = sum(df$CEIV_lower == 1, na.rm = TRUE), ceiv_eq_1_delivered = sum(del$CEIV_lower == 1),
+  attained_at_1 = sum(df$attained_at_1, na.rm = TRUE),
+  classification_mismatch = sum((m$CEIV_lower == 1) != (m$CEIV_lower_delivered == 1), na.rm = TRUE),
+  brackets_overlap = sum(overlap, na.rm = TRUE), brackets_disjoint = sum(!overlap, na.rm = TRUE),
+  max_abs_diff_midpoint = max(abs(m$CEIV - m$CEIV_delivered), na.rm = TRUE),
+  upper_engine2 = as.list(table(ifelse(is.na(df$upper_engine2), 'not_needed_attained_at_1', df$upper_engine2))),
+  total_seconds = unname(proc.time()[3] - t0), z3 = system2(z3, '-version', stdout = TRUE),
+  package_code_md5 = unname(tools::md5sum(file.path(PK, 'programs', 'collective_indices.R'))),
+  driver_md5 = if (is.na(this_file)) NA_character_ else unname(tools::md5sum(this_file)))
+jsonlite::write_json(summ, file.path(out, 'summary.json'), pretty = TRUE, auto_unbox = TRUE, digits = NA)
+print(summ)

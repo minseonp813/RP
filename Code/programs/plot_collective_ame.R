@@ -1,6 +1,7 @@
 # Shared style for the main and appendix collective-outcome figures.
 plot_cei_ame <- function(input, output_dir, classification = "original", portrait = FALSE,
-                         prefix = NULL, member_sd = NULL, consistency_label = "CCEI") {
+                         prefix = NULL, member_sd = NULL, consistency_label = "CCEI",
+                         return_plots = FALSE) {
   stopifnot(classification %in% c("original", "a", "b"))
   n_categories <- if (classification == "b") 3L else 4L
   if (is.null(prefix)) prefix <- if (classification == "original") "cei" else paste0("figure6_", classification)
@@ -63,6 +64,7 @@ plot_cei_ame <- function(input, output_dir, classification = "original", portrai
                           orientation = "y", reverse = TRUE)
   dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
   output_files <- character()
+  plots <- list()
   for (panel in seq_len(nrow(panels))) {
     keep <- rep(TRUE, nrow(d))
     for (field in split_fields) keep <- keep & d[[field]] == panels[[field]][panel]
@@ -90,7 +92,11 @@ plot_cei_ame <- function(input, output_dir, classification = "original", portrai
              width = if (portrait) 5.5 else 6,
              height = if (portrait) 3 + .5 * (n_specifications > 1) else 5, dpi = 300)
       output_files <- c(output_files, output_file)
+      if (return_plots) {
+        plot_key <- if (length(split_fields)) paste(sample_prefix, member, sep = "_") else member
+        plots[[plot_key]] <- p
+      }
     }
   }
-  invisible(output_files)
+  invisible(if (return_plots) list(files = output_files, plots = plots) else output_files)
 }

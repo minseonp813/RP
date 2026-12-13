@@ -109,14 +109,12 @@ Current sample: 1,304 pair-waves, 652 pairs, 64 classroom clusters.
 CEIV endpoint status uses ceiv_at1 from the supplied attainment flag, since two
 nonattained observations round to 1.000. Individual CCEI categories use the
 pooled median across both waves (0.9806594): 348 Low-Low, 608 Low-High, 348 High-High.
-Figures 3 and 7 include class FE without additional controls. Predicted means
-use the same sample-weighted class composition for every category, and equal
-the category averages of the class-adjusted outcomes used in the CDFs. Both
-figures use normal mean +/- 1.96 SD/sqrt(n) intervals. Contrasts use
-class-clustered CR1 and t(63). CDFs remove estimated class effects and restore
-their weighted average. KS p-values use ordinary asymptotic two-sample tests,
-treating adjusted values as observed. No bootstrapping is used in either figure.
-Adjusted Figure 7 values may exceed one. Draft figure notes await revision.
+Draft Figures 4 and 6 use simple category means and observed empirical CDFs,
+without class fixed effects or additional controls. Both figures use normal
+mean +/- 1.96 SD/sqrt(n) bar intervals. Mean contrasts retain class-clustered
+CR1 and t(63); KS p-values use ordinary asymptotic two-sample tests.
+No class adjustment or bootstrapping is used. The main generator copies these
+figures to ../../OverleafGit/Group Decision/figures_2025.
 ceiv_refresh_comparison.csv is a retained diagnostic from the CEIV refresh.
 
 The former results/new_indices folder was retired on 2026-10-11. Historical

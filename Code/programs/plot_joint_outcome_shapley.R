@@ -1,25 +1,20 @@
-# Shared joint-outcome R2 figure (6) and optional PNG preview (99_10).
+# Shared joint-outcome R2 figure (6) and optional PNG preview (99_3).
 plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf = TRUE) {
   input_dir <- file.path(code_dir, "results/collective_quality/extensions")
   output_dir <- file.path(code_dir, "results/figures/collective_rationality")
   dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
   d <- read.csv(file.path(input_dir, "joint_outcome_shapley_r2.csv"))
   fits <- read.csv(file.path(input_dir, "joint_outcome_shapley_models.csv"))
-  previous <- read.csv(file.path(code_dir, "results/collective_quality/joint_outcome_linear_ame.csv"))
-  stopifnot(nrow(d) == 40, nrow(fits) == 8, all(d$n == 1304),
+  stopifnot(nrow(d) == 48, nrow(fits) == 8, all(d$n == 1304),
             all(d$pairs == 652), all(d$clusters == 64), all(d$shapley_value >= -1e-10))
-  for (member in c("maximum", "minimum")) {
-    check <- merge(fits, previous[previous$member == member, ], by = c("specification", "outcome"))
-    stopifnot(nrow(check) == 8,
-              all(abs(check[[paste0(member, "_beta")]] - check$estimate) < 1e-12),
-              all(abs(check[[paste0(member, "_se")]] - check$se) < 5e-9))
-  }
+  check <- merge(d, fits, by = c("specification", "outcome"))
+  stopifnot(nrow(check) == nrow(d), all(abs(check$total_r2.x - check$total_r2.y) < 1e-10))
 
   # Borrow A7's exact overall-R2 decomposition, colours, hatching, and leader labels.
   blocks <- c("Individual CCEI", "Student characteristics", "Friendship measures",
-              "Corner/Midpoint shares", "Fixed effects")
+              "Corner/Midpoint shares", "CEIV placebo benchmark", "Fixed effects")
   fills <- c("#7FB2D8", adjustcolor("#D94B4B", alpha.f = .55), "#E4E4E4",
-             adjustcolor("#D94B4B", alpha.f = .8), "#C8C8C8")
+             adjustcolor("#D94B4B", alpha.f = .8), "#80B8A0", "#C8C8C8")
   outcome_labels <- c("CCEI < 1\nCEIV < 1", "CCEI = 1\nCEIV < 1",
                       "CCEI < 1\nCEIV = 1", "CCEI = 1\nCEIV = 1")
   specifications <- c("full_controls", "pair_fe")
@@ -30,7 +25,7 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
   draw_panel <- function(specification, title) {
     par(mar = c(3.6, 4.3, 2.3, .5), family = "sans")
     plot.new()
-    plot.window(xlim = c(0, 10.4), ylim = c(0, ymax), xaxs = "i", yaxs = "i")
+    plot.window(xlim = c(0, 10.4), ylim = c(0, ymax + .025), xaxs = "i", yaxs = "i")
     ticks <- seq(0, ymax, .1)
     abline(h = ticks, col = "#ECECEC", lwd = 1)
     axis(2, at = ticks, labels = sprintf("%.1f", ticks), las = 1,
@@ -78,10 +73,9 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
   draw_legend <- function() {
     par(mar = c(0, 0, 0, 0), family = "sans")
     plot.new()
-    order <- c(1, 4, 2, 5, 3)
-    legend("center", legend = c("Individual CCEI", "Student characteristics", "Friendship measures",
-                                "Corner / midpoint shares", "Fixed effects")[order],
-           fill = fills[order], border = "#333333", density = c(NA, NA, NA, 18, NA)[order],
+    order <- c(1, 4, 2, 5, 3, 6)
+    legend("center", legend = sub("Corner/Midpoint", "Corner / midpoint", blocks, fixed = TRUE)[order],
+           fill = fills[order], border = "#333333", density = c(NA, NA, NA, 18, NA, NA)[order],
            angle = 45, bty = "n", ncol = 3, cex = .9)
   }
 

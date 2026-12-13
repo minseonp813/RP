@@ -1,0 +1,9 @@
+reference byte-identical to original out_new ceiv_fresh.csv a04a78281c6f971430179dff2ffe9abb6b8a906e11319d8c77a7a70ee4a7a81b 98209 1304
+reference byte-identical to original out_new ceiv_fresh_3dp.csv 29aae989dca9a7f26507c887cfb6f94caf85b35c945b1a4ca8909f3e9834ab27 59206 1304
+retained cells identical to original panel_group.dta (1304, 9) 11736
+retained cells identical to original panel_final.dta (652, 5) 3260
+retained cells identical to original panel_individual.dta (2608, 5) 13040
+retained cells identical to original base_raw.dta (46944, 7) 328608
+retained cells identical to original end_raw.dta (46944, 7) 328608
+stored individual CCEI independent GARP checks 2608 individual e_adjusted and exact calibration mismatches 0 counts by wave/adjustment {(0, False): 382, (0, True): 922, (1, True): 710, (1, False): 594} largest float discrepancy 5.551115123125783e-17
+full group CCEI, both members joint choices and archived scores independently checked 1304

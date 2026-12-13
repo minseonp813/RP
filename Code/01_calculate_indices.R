@@ -3,7 +3,7 @@
 # Purpose: Clean choices and calculate individual/group rationality, cross-choice
 #          distances, risk aversion and non-own donor benchmarks M.
 # Inputs: data/riskpreference_pre.dta and data/riskpreference_post.dta;
-#         programs/calculate_rp_indices.R, calculate_cei.py and the shared
+#         programs/calculate_rp_indices.R and the shared
 #         programs/build_placebo_donor_matrices.R.
 # Outputs: data/base_raw.dta, data/end_raw.dta and data/panel_final.dta
 #          (one balanced pair per row, members and waves in separate columns);
@@ -15,7 +15,7 @@
 #   3. Select the balanced pair roster, apply exclusions and check the sample.
 #   4. Calculate CCEI, HM, MaxMPI, own-pair distances and risk aversion.
 #   5. Validate cross costs, member distances and exact MaxMPI completion.
-#   6. Calculate collective CEI and save the actual-index checkpoint (CEIV is imported by 11).
+#   6. Save the actual-index checkpoint before donor benchmarks.
 #   7. Build M benchmarks from choices and map results by member ID (all four by default).
 #   8. Save the wide index and benchmark panel for 03_build_panel_final.R.
 # Benchmark section 7 uses every non-own pair in the same wave (651 donors in
@@ -375,73 +375,9 @@ if (!all(measure_results$maxmpi$exhausted)) {
 }
 
 # ----------------------------------------------------------------------------
-# 6. Collective CEI and untempered CEI
+# 6. Save the actual-index checkpoint
 # ----------------------------------------------------------------------------
-python_candidates <- unique(c(
-  Sys.getenv("CEI_PYTHON", unset = ""),
-  unname(Sys.which(c("python", "python3"))),
-  file.path(Sys.getenv("USERPROFILE", unset = ""), "anaconda3", "python.exe"),
-  file.path(Sys.getenv("USERPROFILE", unset = ""), "miniconda3", "python.exe")
-))
-python_candidates <- python_candidates[
-  nzchar(python_candidates) & file.exists(python_candidates)
-]
-if (length(python_candidates) == 0) {
-  stop("Python was not found. Set CEI_PYTHON to the Anaconda python.exe path.")
-}
-
-cei_temp <- tempfile(fileext = ".csv")
-cei_status <- system2(
-  python_candidates[1],
-  c(
-    "programs/calculate_cei.py",
-    "--root", shQuote(normalizePath(".", winslash = "/")),
-    "--output", shQuote(normalizePath(cei_temp, winslash = "/", mustWork = FALSE))
-  )
-)
-if (cei_status != 0 || !file.exists(cei_temp)) {
-  stop("CEI calculation failed.")
-}
-
-cei_long <- readr::read_csv(
-  cei_temp,
-  col_types = readr::cols(
-    group_id = readr::col_character(),
-    wave = readr::col_character(),
-    .default = readr::col_double()
-  ),
-  show_col_types = FALSE
-)
-unlink(cei_temp)
-
-stopifnot(
-  nrow(cei_long) == 2 * nrow(panel_final),
-  !anyDuplicated(cei_long[c("group_id", "wave")]),
-  all(cei_long$wave %in% c("base", "end")),
-  all(cei_long$cei_g > 0 & cei_long$cei_g <= 1),
-  all(cei_long$cei_g_untempered > 0 & cei_long$cei_g_untempered <= 1)
-)
-
-cei_wide <- cei_long %>%
-  pivot_wider(
-    id_cols = group_id,
-    names_from = wave,
-    values_from = c(
-      cei_g,
-      cei_g_untempered,
-      cei_n_viol,
-      cei_n_viol_untempered
-    ),
-    names_glue = "{.value}_{wave}"
-  )
-
-panel_final <- panel_final %>%
-  left_join(cei_wide, by = "group_id")
-
-if (any(is.na(panel_final$cei_g_base)) || any(is.na(panel_final$cei_g_end))) {
-  stop("CEI group matching failed.")
-}
-
+# Current collective efficiency uses the separate CEIV workflow.
 # Save actual indices before the expensive M calculation so section 7 can resume.
 write_dta(panel_final, "data/panel_final.dta")
 

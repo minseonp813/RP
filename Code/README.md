@@ -24,6 +24,15 @@ The panel retains all 2,608 student-waves; the current Table 3 sample is the
 subsample. There is one canonical individual panel and no additional
 preparation step after `05`.
 
+The legacy CEI and untempered-CEI calculation has been retired, including
+`programs/calculate_cei.py` and `programs/CEI-files/`. Scripts `01`--`05` no
+longer require or construct the unused `cei_*` fields. Current collective
+efficiency results use CEIV, imported by
+`programs/build_collective_analysis_sample.do`; its reproduction code is in
+`CEIV_calculation/`. That package retains its frozen inputs, including historical
+CEI metadata. This cleanup leaves existing saved panels and manuscript assets
+in place; newly rebuilt panels omit the legacy CEI fields.
+
 The manuscript generators read this panel:
 
 | Script | Distance-related manuscript outputs |
@@ -83,7 +92,7 @@ with input preparation before estimation and plotting within each workflow:
 | `99_6_taking_turns_robustness.do` | Taking-turns robustness tables |
 | `99_7_taking_turns_figures.R` | Taking-turns figures |
 | `99_8_alpha_weighted_simulation.ipynb` | Alpha simulations and calibration |
-| `99_9_alpha_i_minus_m.py` | Paired I versus I-M experiments |
+| `99_9_alpha_i_minus_m.py` | Supplemental paired I versus I-M experiments; comparison outputs are generated on demand |
 | `99_10_risk_survey_mean_check.R` | Risk-survey mean checks |
 | `99_11_within_wave_median.do` | Within-wave and class-wave median sensitivity estimates |
 | `99_12_within_wave_median.R` | Within-wave and class-wave median sensitivity figures |
@@ -201,7 +210,13 @@ figure numbers used when they were written.
 
 The unused individual/wide CEIV panel copies, continuous appendix-table
 regressions and covariate review plots are no longer generated. The group
-CEIV panel remains an input to Table 1. Historical result files are retained.
+CEIV panel remains an input to Table 1. The December 13 programs/results cleanup
+removed unused legacy helpers, the old standalone sharing package, retired
+placebo-reassignment and index-exploration outputs, superseded simulation
+outputs, smoke outputs, and caches. Current donor benchmarks, model starting
+estimates, production ML checkpoints, canonical exports, and draft assets remain.
+The file inventory and unchanged draft-asset hashes are recorded in
+[`../Logs/programs_results_cleanup_2026-12-13/manifest.json`](../Logs/programs_results_cleanup_2026-12-13/manifest.json).
 
 New benchmark calculations belong to section 7 of `01_calculate_indices.R`
 and `programs/build_placebo_donor_matrices.R`. The retained CCEI and RA files

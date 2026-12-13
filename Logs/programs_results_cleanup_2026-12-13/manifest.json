@@ -1,0 +1,2341 @@
+{
+  "date": "2026-12-13",
+  "scope": "Authorized deletion of verified legacy programs/results and disposable smoke outputs/caches",
+  "draft": "main_v4.tex",
+  "draft_assets_sha256": {
+    "bib.bib": "e0b823c37502747fe99402b93c3f74f481774ae6ae5f5cb9edce215950688593",
+    "figures_2025/ccei_IminusM_by_higher_ccei_bar.png": "8c57ebbc1b7544f313735d880b52fece1647529f395beb4df570c80f67aa3859",
+    "figures_2025/ccei_IminusM_by_higher_ccei_cdf.png": "8483d6e519d2409951d09c7abd46c554aa1329be43dd0df95117371d074da141",
+    "figures_2025/ccei_bargaining_had_individual_high.png": "e10ed787c15317629b34047d2cc0507c87b07aff49805308c1c92a111ad5eae5",
+    "figures_2025/ccei_bargaining_whose_suggestion.png": "36e11088be3c4067e57e92e0e46fbb38a554c8d8443dec4d566d39ecba7be2be",
+    "figures_2025/collective_rationality/alternative_HM_lpm_ame_maximum.png": "db01c80af92a090baa59548884154fe641c38a449db2afb4dd8ac720c371a4e9",
+    "figures_2025/collective_rationality/alternative_HM_lpm_ame_minimum.png": "743e5b9d392ddd4d69fd2065071c7e00d52ba2573d86e17307a04bf088dbecf8",
+    "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_maximum.png": "d27388701dea33a745631f286dbdc3547a1786901abb378c3e523b59c7a63a28",
+    "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_minimum.png": "4a115f1321356136867997574cff7ead5d5d41744cdf803f78cbff7c1bf82674",
+    "figures_2025/collective_rationality/figure6_a_ame_maximum.png": "cf91f82d44d4858a198b3a43200318e810fce8d280be3d70ed71569af2e8f7d8",
+    "figures_2025/collective_rationality/figure6_a_ame_minimum.png": "6e3f5010358fc6a5e3d7d832d2c8024d315a6290b4b281db4fadebec30184155",
+    "figures_2025/collective_rationality/figure8_lpm_ame_maximum.png": "09d34e261e1190109e3e354dfdf42a066c56bee11bc9aa43e43a7ac00f32d7f4",
+    "figures_2025/collective_rationality/figure8_lpm_ame_minimum.png": "847329f245356e5e2b08d041a37b05af3bf0c63f5ba4708e0c052faf16bda1b9",
+    "figures_2025/collective_rationality/group_ccei_bar.pdf": "3f4cbcb364dc805b803d55746c3b80ae2ab3507aa907ad3106428ba4ca5a1cad",
+    "figures_2025/collective_rationality/group_ccei_cdf.pdf": "aeba10a2aec66900cb0dd6c11e07f4764f47b1bb82e37d0aca7dd55101003f20",
+    "figures_2025/collective_rationality/group_ceiv_bar.pdf": "8becb5d7aff985ba0fec6cab66655cdabcd1667e44568ef8bc732c3274f9ac40",
+    "figures_2025/collective_rationality/group_ceiv_cdf.pdf": "db6342d68b462b2dee1f996af35e03aae925c20f07648e9b12497c2e4f7f321b",
+    "figures_2025/collective_rationality/joint_outcome_quadrants.pdf": "bed4ca514d27af543e2db736751f7cf6f1ea90e83dc7f844a9a51c7eeb0f644c",
+    "figures_2025/collective_rationality/joint_outcome_shapley.pdf": "905f1d696a68fba7a12d78104e0ec700475f2a8ff445820ef21cf8648095a444",
+    "figures_2025/expshot.png": "cc2dc8b448a77d7a2fad8a9f99a2b0d167d9073566eede0f23d0a8edcb4cc3a8",
+    "figures_2025/figure4_placebo_col2.pdf": "b0988ab1508d87078eacf8dbd23d09829975e06f0626b5e98bbc0f66567622a6",
+    "figures_2025/figure4_placebo_col3.pdf": "b24263d0529a9fcbb46695b6dd473921401baf7fa8f8ca353a1e8c994dcda3db",
+    "figures_2025/figure4_placebo_col5.pdf": "ebb960c2aef160704589b5b08174909617ec2c36a0f8682f24405d2df00e91e1",
+    "figures_2025/figure4_placebo_col6.pdf": "09da743cecde1518f8126b35fcb6558f07422c22a5a2cf022ab57cbd5097731d",
+    "figures_2025/figure_A7/legend.pdf": "4bec07cebbd0e938ae22a3b4c197cdc65f5ea3552c2cec1527abe379905dbf66",
+    "figures_2025/figure_A7/table3_col2.pdf": "9a8c265b74022a6def5e188b3967bd6a55241f24c071e4dd4bcd6c4d7f4cc4a4",
+    "figures_2025/figure_A7/table3_col3.pdf": "767421e09ee471e7b2491b83eeae3fda5f71d83751dc38e39cffe5737946f266",
+    "figures_2025/figure_A7/table3_col5.pdf": "ed8f902254985eadd2af744b050ade34eceadc0f886806cee8b16f20bdc4056f",
+    "figures_2025/figure_A7/table3_col6.pdf": "845cae81b42d76a887dcb4bfbee4e80739a4c816bf6c6b961193c5add490663f",
+    "figures_2025/figure_group_ccei_cdf_baseline_endline.png": "88cf222d34808d62c057a69d6899e38aba1db72d94c3deba269bdf0ff0e7f0c5",
+    "figures_2025/figure_individual_ccei_cdf_baseline_endline.png": "d4e00516d1352b6f09c8aa5d70697a611f683137695066e7ca737e4cca7b37a7",
+    "figures_2025/hist_IminusM_ig.png": "8fa3366edab44f9339f35685d6476b4b2df82d605c90cfd46c3840891a381924",
+    "figures_2025/pblrealshot.jpeg": "029caa766b933bb3e03170bb2a7abccf7c0f5273dff4a25e5698d4a0084e0c4d",
+    "figures_2025/section7/alpha_alignment_joint.pdf": "e5d3244b815358ca4b9809f98614eb7608d994179f4f48e514cc059f100773a1",
+    "figures_2025/section7/parameter_distributions_joint.pdf": "8513b999d3f9ac69277891f39763005a4f14c1ba05ae4157e6cf582d5c9a5811",
+    "figures_2025/section7/precision_ccei_quantiles_joint.pdf": "f6a8d13f60987db9d57d02a72a441b49a5de9dbe3e6cd7ed6f3cd78d334b0f99",
+    "intro_v3.tex": "32c09079b67fc6ce14b79afc5130f32e1a24d121da2a5d1a93c549ceba0e9809",
+    "main_v4.pdf": "fae253ab8f107be14e0529586cbe4c48437bb3b24c8c92d73b62d1cbc917d8dc",
+    "main_v4.tex": "07da8d255081b919f5c92d639cd2e655b6b28540a5f30ed1aaa56b0c8bd3d66b",
+    "section7_v2_appendix.tex": "33bcb6cc5ec10feb9b61e8f956d227b38e31e4874666ac10af7382acfbe80f11",
+    "style.tex": "91e51d6c2873e3061b650a894b9590bd7a1256e41f70b1ff8205a0f39329dbf1",
+    "tables_2025/collective_ccei_ceiv_categories.tex": "67469ad6491f1dac79b426dff83ecd6d4552ff121f29d5b3fed6c7d9e287776d",
+    "tables_2025/section7/tab_precision_table3_joint_compact.tex": "6acbced0dd469f054e9e1ed59ccd4b7b9fc090aabca07e5c10506cbec34a7abc",
+    "tables_2025/table_attrition_balance.tex": "61f86bc05fc65df5cd2926f54e40564ca7acb5e0c8ce24a8a9eec15e96db240f",
+    "tables_2025/table_bargainingCCEI_M.tex": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+    "tables_2025/table_bargainingCCEI_bothlow_M.tex": "3c6d2e74116a1fdee58fc7cd7f18d886eae0ae16168ae8d2c12c3b955fe015a7",
+    "tables_2025/table_ccei_summary_IminusM.tex": "3c44bb99ca09e19a8b684160bbf707d6d7e2fca3f5097c2e04ae5f419f624840",
+    "tables_2025/table_correlation_IminusM.tex": "067294ef3b2c055c49764c9c9d4ac7a69815ffc2422fa4fde36be6e8b14becc5",
+    "tables_2025/table_individual_ccei_change.tex": "b36d9505140fd2d38792ebfffaaa8fa8a8bba7f42c7b5e2b8efd0e5150eebd13"
+  },
+  "protected_input_stats": {
+    "Code/results/placebo_normalized/placebo_donor_matrix.csv": {
+      "bytes": 134428625,
+      "mtime_ns": 1789177529000000000
+    },
+    "Code/results/section7/estimation/member_estimates_mm.csv": {
+      "bytes": 832945,
+      "mtime_ns": 1795315819568199500
+    },
+    "Code/results/section7/estimation/member_estimates_mm_metadata.json": {
+      "bytes": 2035,
+      "mtime_ns": 1795315819583429622
+    },
+    "Code/results/section7/mle_individual/estimation/member_estimates.csv": {
+      "bytes": 906864,
+      "mtime_ns": 1795358794026718210
+    },
+    "Code/results/section7/mle_individual/estimation/member_estimates_metadata.json": {
+      "bytes": 1744,
+      "mtime_ns": 1795358794038388677
+    },
+    "Code/results/section7/pair_phi/mm/pair_phi_estimates.csv": {
+      "bytes": 473440,
+      "mtime_ns": 1795359835319458368
+    },
+    "Code/results/section7/pair_phi/mm/fit_metadata.json": {
+      "bytes": 2056,
+      "mtime_ns": 1795359835464273809
+    },
+    "Code/results/section7/pair_phi/mle/pair_phi_estimates.csv": {
+      "bytes": 480249,
+      "mtime_ns": 1795359915085488640
+    },
+    "Code/results/section7/pair_phi/mle/fit_metadata.json": {
+      "bytes": 2037,
+      "mtime_ns": 1795359915226666579
+    },
+    "Code/programs/category_mean_summary.R": {
+      "bytes": 1260,
+      "mtime_ns": 1795992891909729719
+    },
+    "Code/programs/validate_ml_results.R": {
+      "bytes": 13432,
+      "mtime_ns": 1795362628421323555
+    },
+    "Code/programs/ex_cross.R": {
+      "bytes": 5293,
+      "mtime_ns": 1788444072000000000
+    },
+    "Code/programs/warshall.R": {
+      "bytes": 560,
+      "mtime_ns": 1788444070000000000
+    },
+    "Code/programs/plot_collective_ame.R": {
+      "bytes": 6295,
+      "mtime_ns": 1797170977681858891
+    }
+  },
+  "removed_items": [
+    {
+      "path": "Code/programs/__pycache__",
+      "logical_bytes": 26305,
+      "files": [
+        {
+          "path": "Code/programs/__pycache__/validate_alpha_i_minus_m.cpython-311.pyc",
+          "bytes": 26305
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/ccei_garp.R",
+      "logical_bytes": 595,
+      "files": [
+        {
+          "path": "Code/programs/ccei_garp.R",
+          "bytes": 595
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/garp.R",
+      "logical_bytes": 878,
+      "files": [
+        {
+          "path": "Code/programs/garp.R",
+          "bytes": 878
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/placebo_normalized_regressions_one_measure.do",
+      "logical_bytes": 10491,
+      "files": [
+        {
+          "path": "Code/programs/placebo_normalized_regressions_one_measure.do",
+          "bytes": 10491
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/prepare_table3_controls.do",
+      "logical_bytes": 1523,
+      "files": [
+        {
+          "path": "Code/programs/prepare_table3_controls.do",
+          "bytes": 1523
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/sharing",
+      "logical_bytes": 13492846,
+      "files": [
+        {
+          "path": "Code/programs/sharing/20_table1_figure2_ccei.R",
+          "bytes": 8312
+        },
+        {
+          "path": "Code/programs/sharing/21_table1_figure2_maxmpi.R",
+          "bytes": 10263
+        },
+        {
+          "path": "Code/programs/sharing/22_table1_figure2_hm.R",
+          "bytes": 8168
+        },
+        {
+          "path": "Code/programs/sharing/README.md",
+          "bytes": 4610
+        },
+        {
+          "path": "Code/programs/sharing/data/base_raw.dta",
+          "bytes": 4749227
+        },
+        {
+          "path": "Code/programs/sharing/data/end_raw.dta",
+          "bytes": 4483115
+        },
+        {
+          "path": "Code/programs/sharing/data/panel_final.dta",
+          "bytes": 3002495
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_figure2_bar.png",
+          "bytes": 51483
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_figure2_cdf.png",
+          "bytes": 70796
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_figure2_stats.csv",
+          "bytes": 215
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_pairwave.csv",
+          "bytes": 309663
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_table1.csv",
+          "bytes": 1371
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/ccei_table1.tex",
+          "bytes": 1178
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_figure2_bar.png",
+          "bytes": 54964
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_figure2_cdf.png",
+          "bytes": 63761
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_figure2_stats.csv",
+          "bytes": 223
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_pairwave.csv",
+          "bytes": 170054
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_table1.csv",
+          "bytes": 1253
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/hm_table1.tex",
+          "bytes": 1214
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_figure2_bar.png",
+          "bytes": 52507
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_figure2_cdf.png",
+          "bytes": 71631
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_figure2_stats.csv",
+          "bytes": 217
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_pairwave.csv",
+          "bytes": 317139
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_table1.csv",
+          "bytes": 1423
+        },
+        {
+          "path": "Code/programs/sharing/out_measures/maxmpi_table1.tex",
+          "bytes": 1194
+        },
+        {
+          "path": "Code/programs/sharing/programs/rp_cross_costs.R",
+          "bytes": 44754
+        },
+        {
+          "path": "Code/programs/sharing/recheck/verify_rcode_bruteforce_gen.py",
+          "bytes": 9295
+        },
+        {
+          "path": "Code/programs/sharing/recheck/verify_rcode_bruteforce_run.R",
+          "bytes": 2321
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/sharing.zip",
+      "logical_bytes": 2346277,
+      "files": [
+        {
+          "path": "Code/programs/sharing.zip",
+          "bytes": 2346277
+        }
+      ]
+    },
+    {
+      "path": "Code/results/ML_smoke",
+      "logical_bytes": 2082608,
+      "files": [
+        {
+          "path": "Code/results/ML_smoke/ML/RData/data_with_het_score.RData",
+          "bytes": 969901
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/RData/datas.RData",
+          "bytes": 17606
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/analysis_sample.csv",
+          "bytes": 196928
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_001_gbm.rds",
+          "bytes": 16769
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_001_glmnet.rds",
+          "bytes": 16739
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_001_pcaNNet.rds",
+          "bytes": 16827
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_001_rf.rds",
+          "bytes": 16473
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_002_gbm.rds",
+          "bytes": 16926
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_002_glmnet.rds",
+          "bytes": 16876
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_002_pcaNNet.rds",
+          "bytes": 16864
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/45e6bd781a33e969/split_002_rf.rds",
+          "bytes": 16496
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_001_gbm.rds",
+          "bytes": 15716
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_001_glmnet.rds",
+          "bytes": 15693
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_001_pcaNNet.rds",
+          "bytes": 15763
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_001_rf.rds",
+          "bytes": 15699
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_002_gbm.rds",
+          "bytes": 15856
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_002_glmnet.rds",
+          "bytes": 15803
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_002_pcaNNet.rds",
+          "bytes": 15799
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/59f3b3879869e865/split_002_rf.rds",
+          "bytes": 15704
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_001_gbm.rds",
+          "bytes": 17616
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_001_glmnet.rds",
+          "bytes": 17580
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_001_pcaNNet.rds",
+          "bytes": 17657
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_001_rf.rds",
+          "bytes": 17322
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_002_gbm.rds",
+          "bytes": 17764
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_002_glmnet.rds",
+          "bytes": 17722
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_002_pcaNNet.rds",
+          "bytes": 17706
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checkpoints/cc09955bb1af0727/split_002_rf.rds",
+          "bytes": 17344
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/checks.csv",
+          "bytes": 5371
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/inner_cv_audit.csv",
+          "bytes": 24949
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/logs/plot_smoke.log",
+          "bytes": 1647
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/logs/session_info.txt",
+          "bytes": 2423
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/logs/validate_plot_smoke.log",
+          "bytes": 33
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/logs/validation.log",
+          "bytes": 33
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/logs/validation_plots.log",
+          "bytes": 33
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/oos_scores.csv",
+          "bytes": 172437
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/outer_split_audit.csv",
+          "bytes": 19579
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/regression_terms.csv",
+          "bytes": 3359
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/results_summary.md",
+          "bytes": 3376
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/run_metadata.json",
+          "bytes": 7140
+        },
+        {
+          "path": "Code/results/ML_smoke/ML/validation.json",
+          "bytes": 268
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/Figure4.pdf",
+          "bytes": 5813
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/Figure9_boosting_preview.png",
+          "bytes": 141067
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/Figure_clan_selected_boosting_classroom.pdf",
+          "bytes": 12371
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/Figure_clan_selected_boosting_demographics.pdf",
+          "bytes": 12208
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/Figure_clan_selected_boosting_network.pdf",
+          "bytes": 12065
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/figure9_metadata.json",
+          "bytes": 841
+        },
+        {
+          "path": "Code/results/ML_smoke/figures/ML/figure9_plot_data.csv",
+          "bytes": 5573
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/Table2.txt",
+          "bytes": 372
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/Table3.txt",
+          "bytes": 809
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/Table4-1.txt",
+          "bytes": 1570
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/Table5.txt",
+          "bytes": 21601
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/blp_estimates.csv",
+          "bytes": 847
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/clan_estimates.csv",
+          "bytes": 38985
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/gates_estimates.csv",
+          "bytes": 2028
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/gates_extreme_difference.csv",
+          "bytes": 412
+        },
+        {
+          "path": "Code/results/ML_smoke/tables/ML/learner_criteria.csv",
+          "bytes": 249
+        }
+      ]
+    },
+    {
+      "path": "Code/results/new_indices",
+      "logical_bytes": 139684870,
+      "files": [
+        {
+          "path": "Code/results/new_indices/README.md",
+          "bytes": 6452
+        },
+        {
+          "path": "Code/results/new_indices/analysis_sample.dta",
+          "bytes": 5612964
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/README.txt",
+          "bytes": 10389
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/analysis.log",
+          "bytes": 82186
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/analysis_sample.dta",
+          "bytes": 5958536
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/ceiv_refresh_comparison.csv",
+          "bytes": 56100
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/collective_ccei_ceiv_categories.tex",
+          "bytes": 1646
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/collective_rationality_summary.aux",
+          "bytes": 32
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/collective_rationality_summary.log",
+          "bytes": 13251
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/collective_rationality_summary.pdf",
+          "bytes": 324686
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/collective_rationality_summary.tex",
+          "bytes": 10257
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/figure6.ster",
+          "bytes": 3232283
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/figure6_a_ame_maximum.png",
+          "bytes": 99262
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/figure6_a_ame_minimum.png",
+          "bytes": 100307
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/figure6_ame.csv",
+          "bytes": 2072
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_bar.pdf",
+          "bytes": 5406
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_by_member_ccei_category.png",
+          "bytes": 415011
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_category_differences.csv",
+          "bytes": 882
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_category_means.csv",
+          "bytes": 603
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_cdf.pdf",
+          "bytes": 10594
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ccei_cluster_KS_draws.csv",
+          "bytes": 1372290
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_bar.pdf",
+          "bytes": 5407
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_by_member_ccei_category.png",
+          "bytes": 412308
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_category_differences.csv",
+          "bytes": 878
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_category_means.csv",
+          "bytes": 602
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_cdf.pdf",
+          "bytes": 9426
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/group_ceiv_cluster_KS_draws.csv",
+          "bytes": 1372446
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcome_counts.csv",
+          "bytes": 157
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcome_exclusion_counts.csv",
+          "bytes": 445
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcome_exclusion_flags.csv",
+          "bytes": 44031
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcome_point_counts.csv",
+          "bytes": 19839
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcome_quadrants.pdf",
+          "bytes": 36100
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/joint_outcomes_excluding_simple_choices.png",
+          "bytes": 553386
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/low_high_baseline_review/coefficients.csv",
+          "bytes": 956
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_1.ster",
+          "bytes": 25125
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_2.ster",
+          "bytes": 39337
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_3.ster",
+          "bytes": 39360
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_4.ster",
+          "bytes": 25129
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_5.ster",
+          "bytes": 39341
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ccei_6.ster",
+          "bytes": 39364
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_1.ster",
+          "bytes": 25125
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_2.ster",
+          "bytes": 39337
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_3.ster",
+          "bytes": 39360
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_4.ster",
+          "bytes": 25129
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_5.ster",
+          "bytes": 39341
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_ceiv_6.ster",
+          "bytes": 39364
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_coefficients.csv",
+          "bytes": 1720
+        },
+        {
+          "path": "Code/results/new_indices/collective_rationality_summary/table5_diagnostics.csv",
+          "bytes": 586
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/README.md",
+          "bytes": 1754
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/derivative_validation.csv",
+          "bytes": 13997
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_0_ame_maximum.png",
+          "bytes": 104352
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_0_ame_minimum.png",
+          "bytes": 104249
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_1_ame_maximum.png",
+          "bytes": 104687
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_1_ame_minimum.png",
+          "bytes": 104531
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_2_ame_maximum.png",
+          "bytes": 103970
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_2_ame_minimum.png",
+          "bytes": 104299
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_any_0_ame_maximum.png",
+          "bytes": 104352
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_any_0_ame_minimum.png",
+          "bytes": 104249
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_any_1_ame_maximum.png",
+          "bytes": 104415
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_any_1_ame_minimum.png",
+          "bytes": 104511
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_0_ame_maximum.png",
+          "bytes": 104331
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_0_ame_minimum.png",
+          "bytes": 104280
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_1_ame_maximum.png",
+          "bytes": 104496
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_1_ame_minimum.png",
+          "bytes": 104353
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_2_ame_maximum.png",
+          "bytes": 104743
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_friend_pool_2_ame_minimum.png",
+          "bytes": 104490
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_less_0_ame_maximum.png",
+          "bytes": 104502
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_less_0_ame_minimum.png",
+          "bytes": 104444
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_less_1_ame_maximum.png",
+          "bytes": 104420
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_less_1_ame_minimum.png",
+          "bytes": 104320
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_pair_0_ame_maximum.png",
+          "bytes": 104395
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_pair_0_ame_minimum.png",
+          "bytes": 104377
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_pair_1_ame_maximum.png",
+          "bytes": 104408
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_math_pair_1_ame_minimum.png",
+          "bytes": 104407
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_wave_0_ame_maximum.png",
+          "bytes": 104274
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_wave_0_ame_minimum.png",
+          "bytes": 104472
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_wave_1_ame_maximum.png",
+          "bytes": 104474
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_a_wave_1_ame_minimum.png",
+          "bytes": 104286
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_ame.csv",
+          "bytes": 8366
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_0.ster",
+          "bytes": 3241684
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_1.ster",
+          "bytes": 2872590
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_2.ster",
+          "bytes": 2633920
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_any_0.ster",
+          "bytes": 3241684
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_any_1.ster",
+          "bytes": 3122848
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_friend_shared.ster",
+          "bytes": 3885684
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_math_less_0.ster",
+          "bytes": 3177086
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_math_less_1.ster",
+          "bytes": 3241684
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_math_pair_0.ster",
+          "bytes": 3122254
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_math_pair_1.ster",
+          "bytes": 3242266
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_wave_0.ster",
+          "bytes": 3241708
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/figure6_wave_1.ster",
+          "bytes": 3232926
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/friendship_shared_ame.csv",
+          "bytes": 2392
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/model_status.csv",
+          "bytes": 620
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/plot_input.csv",
+          "bytes": 10796
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/review.pdf",
+          "bytes": 1710457
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures/review.tex",
+          "bytes": 19795
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/README.md",
+          "bytes": 1654
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/derivative_validation.csv",
+          "bytes": 13217
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_0_ame_maximum.png",
+          "bytes": 105079
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_0_ame_minimum.png",
+          "bytes": 105014
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_1_ame_maximum.png",
+          "bytes": 105238
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_1_ame_minimum.png",
+          "bytes": 105236
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_any_0_ame_maximum.png",
+          "bytes": 105079
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_any_0_ame_minimum.png",
+          "bytes": 105014
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_any_1_ame_maximum.png",
+          "bytes": 105186
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_any_1_ame_minimum.png",
+          "bytes": 105292
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_0_ame_maximum.png",
+          "bytes": 105078
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_0_ame_minimum.png",
+          "bytes": 105090
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_1_ame_maximum.png",
+          "bytes": 105262
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_1_ame_minimum.png",
+          "bytes": 105149
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_2_ame_maximum.png",
+          "bytes": 105490
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_friend_pool_2_ame_minimum.png",
+          "bytes": 105341
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_less_0_ame_maximum.png",
+          "bytes": 105224
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_less_0_ame_minimum.png",
+          "bytes": 105200
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_less_1_ame_maximum.png",
+          "bytes": 105223
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_less_1_ame_minimum.png",
+          "bytes": 105086
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_pair_0_ame_maximum.png",
+          "bytes": 105163
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_pair_0_ame_minimum.png",
+          "bytes": 105143
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_pair_1_ame_maximum.png",
+          "bytes": 105216
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_math_pair_1_ame_minimum.png",
+          "bytes": 105105
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_wave_0_ame_maximum.png",
+          "bytes": 105134
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_wave_0_ame_minimum.png",
+          "bytes": 105248
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_wave_1_ame_maximum.png",
+          "bytes": 105236
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_a_wave_1_ame_minimum.png",
+          "bytes": 105195
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_ame.csv",
+          "bytes": 7568
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_friend_0.ster",
+          "bytes": 2986964
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_friend_1.ster",
+          "bytes": 2633230
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_friend_any_0.ster",
+          "bytes": 2986964
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_friend_any_1.ster",
+          "bytes": 2872422
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_friend_shared.ster",
+          "bytes": 3606196
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_math_less_0.ster",
+          "bytes": 2924990
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_math_less_1.ster",
+          "bytes": 2986964
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_math_pair_0.ster",
+          "bytes": 2872398
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_math_pair_1.ster",
+          "bytes": 2986964
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_wave_0.ster",
+          "bytes": 2986988
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/figure6_wave_1.ster",
+          "bytes": 2978008
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/friendship_shared_ame.csv",
+          "bytes": 2393
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/model_status.csv",
+          "bytes": 592
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/plot_input.csv",
+          "bytes": 9991
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/review.pdf",
+          "bytes": 1726336
+        },
+        {
+          "path": "Code/results/new_indices/communication_figures_no_shares/review.tex",
+          "bytes": 22478
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/README.md",
+          "bytes": 4006
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/exclusions.csv",
+          "bytes": 66
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_coefficients.csv",
+          "bytes": 1793
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_coefficients.png",
+          "bytes": 69403
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_tests.csv",
+          "bytes": 922
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_wavefe_coefficients.csv",
+          "bytes": 1802
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_wavefe_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_any_wavefe_tests.csv",
+          "bytes": 922
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_coefficients.csv",
+          "bytes": 2362
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_coefficients.png",
+          "bytes": 73089
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_diagnostics.csv",
+          "bytes": 408
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_tests.csv",
+          "bytes": 2042
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_wavefe_coefficients.csv",
+          "bytes": 2361
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_wavefe_diagnostics.csv",
+          "bytes": 409
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/friend_wavefe_tests.csv",
+          "bytes": 2037
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_coefficients.csv",
+          "bytes": 1795
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_coefficients.png",
+          "bytes": 72676
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_diagnostics.csv",
+          "bytes": 298
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_tests.csv",
+          "bytes": 911
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_wavefe_coefficients.csv",
+          "bytes": 1802
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_wavefe_diagnostics.csv",
+          "bytes": 297
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_less_wavefe_tests.csv",
+          "bytes": 910
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_coefficients.csv",
+          "bytes": 1800
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_coefficients.png",
+          "bytes": 72512
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_diagnostics.csv",
+          "bytes": 300
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_tests.csv",
+          "bytes": 910
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_wavefe_coefficients.csv",
+          "bytes": 1798
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_wavefe_diagnostics.csv",
+          "bytes": 300
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/math_pair_wavefe_tests.csv",
+          "bytes": 912
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/review.pdf",
+          "bytes": 343331
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/review.tex",
+          "bytes": 15565
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/split_summary.csv",
+          "bytes": 386
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/wave_coefficients.csv",
+          "bytes": 1795
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/wave_coefficients.png",
+          "bytes": 66197
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/wave_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity/wave_tests.csv",
+          "bytes": 905
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/exclusions.csv",
+          "bytes": 66
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_coefficients.csv",
+          "bytes": 1798
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_tests.csv",
+          "bytes": 918
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_wavefe_coefficients.csv",
+          "bytes": 1800
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_wavefe_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_any_wavefe_tests.csv",
+          "bytes": 916
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_coefficients.csv",
+          "bytes": 2362
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_diagnostics.csv",
+          "bytes": 408
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_tests.csv",
+          "bytes": 2033
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_wavefe_coefficients.csv",
+          "bytes": 2365
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_wavefe_diagnostics.csv",
+          "bytes": 409
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/friend_wavefe_tests.csv",
+          "bytes": 2043
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_coefficients.csv",
+          "bytes": 1804
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_diagnostics.csv",
+          "bytes": 298
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_tests.csv",
+          "bytes": 907
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_wavefe_coefficients.csv",
+          "bytes": 1801
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_wavefe_diagnostics.csv",
+          "bytes": 297
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_less_wavefe_tests.csv",
+          "bytes": 911
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_coefficients.csv",
+          "bytes": 1801
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_diagnostics.csv",
+          "bytes": 300
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_tests.csv",
+          "bytes": 911
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_wavefe_coefficients.csv",
+          "bytes": 1801
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_wavefe_diagnostics.csv",
+          "bytes": 300
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/math_pair_wavefe_tests.csv",
+          "bytes": 914
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/split_summary.csv",
+          "bytes": 386
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/wave_coefficients.csv",
+          "bytes": 1799
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/wave_diagnostics.csv",
+          "bytes": 301
+        },
+        {
+          "path": "Code/results/new_indices/communication_heterogeneity_no_shares/wave_tests.csv",
+          "bytes": 906
+        },
+        {
+          "path": "Code/results/new_indices/figure6_a.ster",
+          "bytes": 3232190
+        },
+        {
+          "path": "Code/results/new_indices/figure6_a_ame.csv",
+          "bytes": 737
+        },
+        {
+          "path": "Code/results/new_indices/figure6_a_ame_maximum.png",
+          "bytes": 103412
+        },
+        {
+          "path": "Code/results/new_indices/figure6_a_ame_minimum.png",
+          "bytes": 103640
+        },
+        {
+          "path": "Code/results/new_indices/figure6_b.ster",
+          "bytes": 1763515
+        },
+        {
+          "path": "Code/results/new_indices/figure6_b_ame.csv",
+          "bytes": 560
+        },
+        {
+          "path": "Code/results/new_indices/figure6_b_ame_maximum.png",
+          "bytes": 96597
+        },
+        {
+          "path": "Code/results/new_indices/figure6_b_ame_minimum.png",
+          "bytes": 96901
+        },
+        {
+          "path": "Code/results/new_indices/group_corners/category_summary.csv",
+          "bytes": 3144
+        },
+        {
+          "path": "Code/results/new_indices/group_corners/group_wave_shares.csv",
+          "bytes": 217314
+        },
+        {
+          "path": "Code/results/new_indices/member_categories/group_ceiv_by_member_ccei_category.png",
+          "bytes": 385765
+        },
+        {
+          "path": "Code/results/new_indices/member_categories/group_ceiv_category_differences.csv",
+          "bytes": 277
+        },
+        {
+          "path": "Code/results/new_indices/member_categories/group_ceiv_category_means.csv",
+          "bytes": 313
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male/figure6_ame.csv",
+          "bytes": 1562
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male/figure6_comparison.png",
+          "bytes": 151223
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male/figure6_full.ster",
+          "bytes": 3232283
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male/figure6_non_male_male.ster",
+          "bytes": 1864731
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male_full_gender/figure6_ame.csv",
+          "bytes": 1559
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male_full_gender/figure6_comparison.png",
+          "bytes": 153819
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male_full_gender/figure6_full.ster",
+          "bytes": 3297399
+        },
+        {
+          "path": "Code/results/new_indices/non_male_male_full_gender/figure6_non_male_male.ster",
+          "bytes": 1921235
+        },
+        {
+          "path": "Code/results/new_indices/precision_audit.csv",
+          "bytes": 4418
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/README.md",
+          "bytes": 1167
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/category_contrasts.csv",
+          "bytes": 1495
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/distance_by_role.png",
+          "bytes": 164403
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/distance_means.csv",
+          "bytes": 570
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/review.pdf",
+          "bytes": 220143
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/review.tex",
+          "bytes": 2698
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/sample_counts.csv",
+          "bytes": 154
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_categories/within_pair_gaps.csv",
+          "bytes": 342
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/README.md",
+          "bytes": 2028
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/both_minus_ceiv_only.csv",
+          "bytes": 689
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/ccei_coefficients.csv",
+          "bytes": 1566
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/ccei_diagnostics.csv",
+          "bytes": 787
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/common_ccei_means.csv",
+          "bytes": 929
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/controlled.ster",
+          "bytes": 133665
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/controlled_coefficients.png",
+          "bytes": 86041
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/review.pdf",
+          "bytes": 259195
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/review.tex",
+          "bytes": 6038
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/unadjusted.ster",
+          "bytes": 25892
+        },
+        {
+          "path": "Code/results/new_indices/preference_distance_slopes/unadjusted_coefficients.png",
+          "bytes": 86070
+        },
+        {
+          "path": "Code/results/new_indices/review.aux",
+          "bytes": 32
+        },
+        {
+          "path": "Code/results/new_indices/review.pdf",
+          "bytes": 354373
+        },
+        {
+          "path": "Code/results/new_indices/review.tex",
+          "bytes": 5378
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/README.md",
+          "bytes": 5052
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_a_different_ame_maximum.png",
+          "bytes": 104081
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_a_different_ame_minimum.png",
+          "bytes": 104022
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_a_similar_ame_maximum.png",
+          "bytes": 104013
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_a_similar_ame_minimum.png",
+          "bytes": 103990
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_ame.csv",
+          "bytes": 1597
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_split_0.ster",
+          "bytes": 3232330
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/figure6_split_1.ster",
+          "bytes": 3242201
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/review.aux",
+          "bytes": 32
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/review.pdf",
+          "bytes": 397668
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/review.tex",
+          "bytes": 6905
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/slope_differences.csv",
+          "bytes": 220
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/split_summary.csv",
+          "bytes": 193
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ccei_different.ster",
+          "bytes": 39371
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ccei_pooled.ster",
+          "bytes": 39339
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ccei_similar.ster",
+          "bytes": 39369
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ceiv_different.ster",
+          "bytes": 39371
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ceiv_pooled.ster",
+          "bytes": 39339
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_ceiv_similar.ster",
+          "bytes": 39369
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_coefficients.csv",
+          "bytes": 815
+        },
+        {
+          "path": "Code/results/new_indices/risk_split/table5_split.tex",
+          "bytes": 1067
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/README.md",
+          "bytes": 2290
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/associations.csv",
+          "bytes": 3254
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/cooperation.common.ccei_g.png",
+          "bytes": 59377
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/cooperation.common.ceiv_g.png",
+          "bytes": 59796
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/cooperation.common.distance.png",
+          "bytes": 62656
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/response_means.csv",
+          "bytes": 5461
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/review.pdf",
+          "bytes": 561935
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/review.tex",
+          "bytes": 9161
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.common.ccei_g.png",
+          "bytes": 60965
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.common.ceiv_g.png",
+          "bytes": 61518
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.common.distance.png",
+          "bytes": 64561
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.high_gap.ccei_g.png",
+          "bytes": 59751
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.high_gap.ceiv_g.png",
+          "bytes": 60290
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/similar.high_gap.distance.png",
+          "bytes": 63290
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/whose.common.ccei_g.png",
+          "bytes": 57684
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/whose.common.ceiv_g.png",
+          "bytes": 58228
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey/whose.common.distance.png",
+          "bytes": 61210
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/README.md",
+          "bytes": 3355
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/category_counts.csv",
+          "bytes": 189
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/category_tests.csv",
+          "bytes": 4425
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/cooperation_distribution.png",
+          "bytes": 117188
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/cooperation_mean.png",
+          "bytes": 64926
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/less_cooperation_distribution.png",
+          "bytes": 118561
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/less_cooperation_mean.png",
+          "bytes": 64694
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/less_similar_distribution.png",
+          "bytes": 125139
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/less_similar_mean.png",
+          "bytes": 65677
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/less_whose_distribution.png",
+          "bytes": 118677
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/response_shares.csv",
+          "bytes": 7904
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/review.pdf",
+          "bytes": 759768
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/review.tex",
+          "bytes": 13889
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/score_means.csv",
+          "bytes": 1187
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/similar_distribution.png",
+          "bytes": 127493
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/similar_mean.png",
+          "bytes": 65908
+        },
+        {
+          "path": "Code/results/new_indices/risk_survey_categories/whose_distribution.png",
+          "bytes": 116770
+        },
+        {
+          "path": "Code/results/new_indices/scatter/group_ccei_ceiv_binscatter.png",
+          "bytes": 404842
+        },
+        {
+          "path": "Code/results/new_indices/scatter/group_ccei_ceiv_binscatter_data.csv",
+          "bytes": 1882
+        },
+        {
+          "path": "Code/results/new_indices/scatter/group_ccei_ceiv_scatter.png",
+          "bytes": 945943
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/HM.ster",
+          "bytes": 3232307
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/MaxMPI.ster",
+          "bytes": 3232307
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/README.txt",
+          "bytes": 2060
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/alternative_ame.csv",
+          "bytes": 1128
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/alternative_joint_ame.png",
+          "bytes": 191855
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/analysis.log",
+          "bytes": 81956
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/covariate_ame.csv",
+          "bytes": 10003
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/covariate_ame.png",
+          "bytes": 361831
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/figure8_math_friendship_ame.png",
+          "bytes": 287565
+        },
+        {
+          "path": "Code/results/new_indices/section6_xxx/shapley.csv",
+          "bytes": 221
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceic_1.ster",
+          "bytes": 25125
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceic_2.ster",
+          "bytes": 36621
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceic_3.ster",
+          "bytes": 39337
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceic_4.ster",
+          "bytes": 39360
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceiv_1.ster",
+          "bytes": 25125
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceiv_2.ster",
+          "bytes": 36621
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceiv_3.ster",
+          "bytes": 39337
+        },
+        {
+          "path": "Code/results/new_indices/table5_ceiv_4.ster",
+          "bytes": 39360
+        },
+        {
+          "path": "Code/results/new_indices/table5_coefficient_tests/tests.csv",
+          "bytes": 405
+        },
+        {
+          "path": "Code/results/new_indices/table5_four_panels.tex",
+          "bytes": 2902
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional.tex",
+          "bytes": 2558
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ccei_1.ster",
+          "bytes": 24355
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ccei_2.ster",
+          "bytes": 25986
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ccei_3.ster",
+          "bytes": 26230
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ccei_4.ster",
+          "bytes": 27871
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_cei_1.ster",
+          "bytes": 24284
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_cei_2.ster",
+          "bytes": 25889
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_cei_3.ster",
+          "bytes": 26129
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_cei_4.ster",
+          "bytes": 27739
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceic_1.ster",
+          "bytes": 24355
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceic_2.ster",
+          "bytes": 25986
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceic_3.ster",
+          "bytes": 26230
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceic_4.ster",
+          "bytes": 27871
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceiv_1.ster",
+          "bytes": 24355
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceiv_2.ster",
+          "bytes": 25986
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceiv_3.ster",
+          "bytes": 26230
+        },
+        {
+          "path": "Code/results/new_indices/table5_fractional_ceiv_4.ster",
+          "bytes": 27871
+        },
+        {
+          "path": "Code/results/new_indices/table5_new_panels.tex",
+          "bytes": 1297
+        },
+        {
+          "path": "Code/results/new_indices/threshold_sensitivity/both_ame.csv",
+          "bytes": 3073
+        },
+        {
+          "path": "Code/results/new_indices/threshold_sensitivity/both_category_counts.csv",
+          "bytes": 569
+        },
+        {
+          "path": "Code/results/new_indices/threshold_sensitivity/both_threshold_ame.png",
+          "bytes": 348405
+        },
+        {
+          "path": "Code/results/new_indices/threshold_sensitivity/ccei_only_ame.csv",
+          "bytes": 3212
+        }
+      ]
+    },
+    {
+      "path": "Code/results/placebo_reassignment",
+      "logical_bytes": 230274530,
+      "files": [
+        {
+          "path": "Code/results/placebo_reassignment/actual_table3_coefficients.csv",
+          "bytes": 347
+        },
+        {
+          "path": "Code/results/placebo_reassignment/actual_table3_coefficients.dta",
+          "bytes": 3883
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_final_summary.csv",
+          "bytes": 536
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_final_summary.dta",
+          "bytes": 5227
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_member_outcomes_all_repetitions.dta",
+          "bytes": 155186795
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_member_outcomes_all_repetitions.rds",
+          "bytes": 6012476
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_pair_indices_all_repetitions.dta",
+          "bytes": 64556875
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_pair_indices_all_repetitions.rds",
+          "bytes": 4099400
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_1.csv",
+          "bytes": 237
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_1.dta",
+          "bytes": 8959
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_1.rds",
+          "bytes": 272
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_1_long.csv",
+          "bytes": 353
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_1_long.dta",
+          "bytes": 4539
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_500.csv",
+          "bytes": 94794
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_500.dta",
+          "bytes": 50875
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_500.rds",
+          "bytes": 28004
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_500_long.csv",
+          "bytes": 143970
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_repetitions_500_long.dta",
+          "bytes": 76395
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_run_config.csv",
+          "bytes": 261
+        },
+        {
+          "path": "Code/results/placebo_reassignment/placebo_run_config.rds",
+          "bytes": 332
+        }
+      ]
+    },
+    {
+      "path": "Code/results/placebo_reassignment_bothlow",
+      "logical_bytes": 230287172,
+      "files": [
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/actual_table3_coefficients.csv",
+          "bytes": 351
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/actual_table3_coefficients.dta",
+          "bytes": 3883
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_final_summary.csv",
+          "bytes": 536
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_final_summary.dta",
+          "bytes": 5227
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_member_outcomes_all_repetitions.dta",
+          "bytes": 155186795
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_member_outcomes_all_repetitions.rds",
+          "bytes": 6024644
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_pair_indices_all_repetitions.dta",
+          "bytes": 64556875
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_pair_indices_all_repetitions.rds",
+          "bytes": 4099400
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_1.csv",
+          "bytes": 240
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_1.dta",
+          "bytes": 8959
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_1.rds",
+          "bytes": 272
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_1_long.csv",
+          "bytes": 358
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_1_long.dta",
+          "bytes": 4539
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_500.csv",
+          "bytes": 94843
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_500.dta",
+          "bytes": 50875
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_500.rds",
+          "bytes": 28320
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_500_long.csv",
+          "bytes": 144068
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_repetitions_500_long.dta",
+          "bytes": 76395
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_run_config.csv",
+          "bytes": 259
+        },
+        {
+          "path": "Code/results/placebo_reassignment_bothlow/placebo_run_config.rds",
+          "bytes": 333
+        }
+      ]
+    },
+    {
+      "path": "Code/results/placebo_reassignment_cceidiff",
+      "logical_bytes": 230069900,
+      "files": [
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/actual_table3_coefficients.csv",
+          "bytes": 343
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/actual_table3_coefficients.dta",
+          "bytes": 3883
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_final_summary.csv",
+          "bytes": 521
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_final_summary.dta",
+          "bytes": 5227
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_member_outcomes_all_repetitions.dta",
+          "bytes": 155186795
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_member_outcomes_all_repetitions.rds",
+          "bytes": 5813720
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_pair_indices_all_repetitions.dta",
+          "bytes": 64556875
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_pair_indices_all_repetitions.rds",
+          "bytes": 4099400
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_1.csv",
+          "bytes": 234
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_1.dta",
+          "bytes": 8959
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_1.rds",
+          "bytes": 272
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_1_long.csv",
+          "bytes": 352
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_1_long.dta",
+          "bytes": 4539
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_500.csv",
+          "bytes": 92128
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_500.dta",
+          "bytes": 50875
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_500.rds",
+          "bytes": 27612
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_500_long.csv",
+          "bytes": 141187
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_repetitions_500_long.dta",
+          "bytes": 76395
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_run_config.csv",
+          "bytes": 254
+        },
+        {
+          "path": "Code/results/placebo_reassignment_cceidiff/placebo_run_config.rds",
+          "bytes": 329
+        }
+      ]
+    },
+    {
+      "path": "Code/programs/CEI-files/__pycache__",
+      "logical_bytes": 29749,
+      "files": [
+        {
+          "path": "Code/programs/CEI-files/__pycache__/cei.cpython-312.pyc",
+          "bytes": 29749
+        }
+      ]
+    },
+    {
+      "path": "Code/results/figures/.DS_Store",
+      "logical_bytes": 8196,
+      "files": [
+        {
+          "path": "Code/results/figures/.DS_Store",
+          "bytes": 8196
+        }
+      ]
+    },
+    {
+      "path": "Code/results/section7/.matplotlib",
+      "logical_bytes": 561513,
+      "files": [
+        {
+          "path": "Code/results/section7/.matplotlib/fontlist-v3.11.0.json",
+          "bytes": 561513
+        }
+      ]
+    },
+    {
+      "path": "Code/results/section7/.numba",
+      "logical_bytes": 54216,
+      "files": [
+        {
+          "path": "Code/results/section7/.numba/section7_2a476d38fe2410fcd7ad0c5add9e51eae37d25be/estimate_mm_reconstructed.simulated_moments-54.py311.1.nbc",
+          "bytes": 53465
+        },
+        {
+          "path": "Code/results/section7/.numba/section7_2a476d38fe2410fcd7ad0c5add9e51eae37d25be/estimate_mm_reconstructed.simulated_moments-54.py311.nbi",
+          "bytes": 751
+        }
+      ]
+    },
+    {
+      "path": "Code/results/section7/output",
+      "logical_bytes": 57047276,
+      "files": [
+        {
+          "path": "Code/results/section7/output/studyB_pairs.csv",
+          "bytes": 3588681
+        },
+        {
+          "path": "Code/results/section7/output/studyB_pairs.json",
+          "bytes": 940
+        },
+        {
+          "path": "Code/results/section7/output/studyB_pairs_smoke.csv",
+          "bytes": 7243
+        },
+        {
+          "path": "Code/results/section7/output/studyB_pairs_smoke.json",
+          "bytes": 934
+        },
+        {
+          "path": "Code/results/section7/output/studyB_reference_validation.json",
+          "bytes": 501
+        },
+        {
+          "path": "Code/results/section7/output/studyC_analysis_mm.json",
+          "bytes": 1817
+        },
+        {
+          "path": "Code/results/section7/output/studyC_by_phi_mm.csv",
+          "bytes": 11660
+        },
+        {
+          "path": "Code/results/section7/output/studyC_identified_mm.csv",
+          "bytes": 1046
+        },
+        {
+          "path": "Code/results/section7/output/studyC_pairs_fullrg_mm.csv",
+          "bytes": 4428468
+        },
+        {
+          "path": "Code/results/section7/output/studyC_pairs_fullrg_mm.json",
+          "bytes": 1201
+        },
+        {
+          "path": "Code/results/section7/output/studyC_pairs_mm.csv",
+          "bytes": 48985149
+        },
+        {
+          "path": "Code/results/section7/output/studyC_pairs_mm.json",
+          "bytes": 1332
+        },
+        {
+          "path": "Code/results/section7/output/studyC_slopes_mm.csv",
+          "bytes": 380
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_B.json",
+          "bytes": 1612
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_B_smoke.json",
+          "bytes": 1611
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_bins_B.csv",
+          "bytes": 1519
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_bins_B_smoke.csv",
+          "bytes": 24
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_bins_mm.csv",
+          "bytes": 7564
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_mm.json",
+          "bytes": 4997
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_slopes_B.csv",
+          "bytes": 94
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_slopes_B_smoke.csv",
+          "bytes": 88
+        },
+        {
+          "path": "Code/results/section7/output/weight_mapping_slopes_mm.csv",
+          "bytes": 415
+        }
+      ]
+    }
+  ],
+  "removed_logical_bytes": 905978945,
+  "verification": {
+    "draft_files_unchanged": 49,
+    "r_source_files_parsed": 28,
+    "remaining_python_sources_compiled": true,
+    "production_ml_checkpoints_retained": 1000,
+    "model_numerical_audit_passed": true,
+    "model_pair_waves_checked": 1304,
+    "canonical_model_files_unchanged": true,
+    "retired_runtime_references_remaining": false
+  }
+}

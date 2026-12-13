@@ -6,7 +6,8 @@
 * Inputs: data/panel_individual.dta, panel_group.dta, panel_final.dta,
 *   riskpreference_pre.dta, male.dta, height.dta, network_survey.dta,
 *   cog_pre_clean.dta, NonCognitive_raw_pre.xlsx,
-*   ../TalkFile_ceiv_fresh_3dp.csv.
+*   ../TalkFile_ceiv_fresh_3dp.csv,
+*   CEIV_calculation/results/placebo/ceiv_placebo_mean.csv.
 * Outputs: results/tables/table_ccei_summary_IminusM.tex,
 *   table_attrition_balance.tex, table_bargainingCCEI_M.tex,
 *   table3_focal_estimates.csv; results/collective_quality/joint_outcome_linear_ame.csv.
@@ -42,7 +43,7 @@ foreach required in panel_individual.dta panel_group.dta panel_final.dta ///
 }
 
 ********************************************************************************
-* Table 1: Summary statistics, with placebo-adjusted preference distance I - M
+* Table 1: Summary statistics, with placebo-adjusted preference distance and CEIV
 ********************************************************************************
 
 use `"`data_dir'/panel_individual.dta"', clear
@@ -74,14 +75,24 @@ foreach period in 0 1 {
     }
 }
 
+tempfile table1_ceiv_placebo
+import delimited `"`code_dir'/CEIV_calculation/results/placebo/ceiv_placebo_mean.csv"', ///
+    stringcols(1) asdouble clear
+keep group_id post n_donors ceiv_placebo_mean
+isid group_id post
+assert _N==1304 & n_donors==651 & inrange(ceiv_placebo_mean,0,1)
+save `table1_ceiv_placebo'
+
 use `"`data_dir'/panel_group.dta"', clear
 merge 1:1 group_id post using `"`data_dir'/panel_group_new_indices.dta"', ///
     keepusing(ceiv_g) assert(match) nogen
+merge 1:1 group_id post using `table1_ceiv_placebo', assert(match) nogen
 assert inrange(ceiv_g, 0, 1)
+gen double ceiv_adjusted = ceiv_g - ceiv_placebo_mean
 
 foreach period in 0 1 {
     local suffix = cond(`period' == 0, "base", "end")
-    foreach var in ccei_g ceiv_g RA_g {
+    foreach var in ccei_g ceiv_g ceiv_adjusted RA_g {
         quietly summarize `var' if post == `period', detail
         local `var'_`suffix'_mean = r(mean)
         local `var'_`suffix'_sd   = r(sd)
@@ -95,7 +106,6 @@ foreach period in 0 1 {
 capture file close summary_file
 file open summary_file using `"`tex_dir'/table_ccei_summary_IminusM.tex"', write replace
 local bs = char(92)
-local distance_tex "`bs'ensuremath{I_{ig}-M_{ig}}"
 file write summary_file "& (1) & (2) & (3) & (4) & (5) & (6) `bs'`bs'" _n
 file write summary_file " & Mean & SD & p10 & p50 & p90 & N `bs'`bs'" _n
 file write summary_file "`bs'midrule" _n
@@ -103,7 +113,8 @@ file write summary_file "`bs'multicolumn{7}{l}{`bs'emph{Panel A: Baseline}} `bs'
 file write summary_file "`bs'hspace{1em}Individual CCEI & " %6.3f (`ccei_i_base_mean') " & " %6.3f (`ccei_i_base_sd') " & " %6.3f (`ccei_i_base_p10') " & " %6.3f (`ccei_i_base_p50') " & " %6.3f (`ccei_i_base_p90') " & " %9.0fc (`ccei_i_base_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group CCEI & " %6.3f (`ccei_g_base_mean') " & " %6.3f (`ccei_g_base_sd') " & " %6.3f (`ccei_g_base_p10') " & " %6.3f (`ccei_g_base_p50') " & " %6.3f (`ccei_g_base_p90') " & " %9.0fc (`ccei_g_base_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group CEIV & " %6.3f (`ceiv_g_base_mean') " & " %6.3f (`ceiv_g_base_sd') " & " %6.3f (`ceiv_g_base_p10') " & " %6.3f (`ceiv_g_base_p50') " & " %6.3f (`ceiv_g_base_p90') " & " %9.0fc (`ceiv_g_base_N') " `bs'`bs'" _n
-file write summary_file "`bs'hspace{1em}Preference distance `distance_tex' & " %6.3f (`distance_base_mean') " & " %6.3f (`distance_base_sd') " & " %6.3f (`distance_base_p10') " & " %6.3f (`distance_base_p50') " & " %6.3f (`distance_base_p90') " & " %9.0fc (`distance_base_N') " `bs'`bs'" _n
+file write summary_file "`bs'hspace{1em}Placebo-adjusted Group CEIV & " %6.3f (`ceiv_adjusted_base_mean') " & " %6.3f (`ceiv_adjusted_base_sd') " & " %6.3f (`ceiv_adjusted_base_p10') " & " %6.3f (`ceiv_adjusted_base_p50') " & " %6.3f (`ceiv_adjusted_base_p90') " & " %9.0fc (`ceiv_adjusted_base_N') " `bs'`bs'" _n
+file write summary_file "`bs'hspace{1em}Placebo-adjusted distance & " %6.3f (`distance_base_mean') " & " %6.3f (`distance_base_sd') " & " %6.3f (`distance_base_p10') " & " %6.3f (`distance_base_p50') " & " %6.3f (`distance_base_p90') " & " %9.0fc (`distance_base_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Individual risk aversion & " %6.3f (`RA_i_base_mean') " & " %6.3f (`RA_i_base_sd') " & " %6.3f (`RA_i_base_p10') " & " %6.3f (`RA_i_base_p50') " & " %6.3f (`RA_i_base_p90') " & " %9.0fc (`RA_i_base_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group risk aversion & " %6.3f (`RA_g_base_mean') " & " %6.3f (`RA_g_base_sd') " & " %6.3f (`RA_g_base_p10') " & " %6.3f (`RA_g_base_p50') " & " %6.3f (`RA_g_base_p90') " & " %9.0fc (`RA_g_base_N') " `bs'`bs'" _n
 file write summary_file "`bs'addlinespace" _n
@@ -111,7 +122,8 @@ file write summary_file "`bs'multicolumn{7}{l}{`bs'emph{Panel B: Endline}} `bs'`
 file write summary_file "`bs'hspace{1em}Individual CCEI & " %6.3f (`ccei_i_end_mean') " & " %6.3f (`ccei_i_end_sd') " & " %6.3f (`ccei_i_end_p10') " & " %6.3f (`ccei_i_end_p50') " & " %6.3f (`ccei_i_end_p90') " & " %9.0fc (`ccei_i_end_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group CCEI & " %6.3f (`ccei_g_end_mean') " & " %6.3f (`ccei_g_end_sd') " & " %6.3f (`ccei_g_end_p10') " & " %6.3f (`ccei_g_end_p50') " & " %6.3f (`ccei_g_end_p90') " & " %9.0fc (`ccei_g_end_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group CEIV & " %6.3f (`ceiv_g_end_mean') " & " %6.3f (`ceiv_g_end_sd') " & " %6.3f (`ceiv_g_end_p10') " & " %6.3f (`ceiv_g_end_p50') " & " %6.3f (`ceiv_g_end_p90') " & " %9.0fc (`ceiv_g_end_N') " `bs'`bs'" _n
-file write summary_file "`bs'hspace{1em}Preference distance `distance_tex' & " %6.3f (`distance_end_mean') " & " %6.3f (`distance_end_sd') " & " %6.3f (`distance_end_p10') " & " %6.3f (`distance_end_p50') " & " %6.3f (`distance_end_p90') " & " %9.0fc (`distance_end_N') " `bs'`bs'" _n
+file write summary_file "`bs'hspace{1em}Placebo-adjusted Group CEIV & " %6.3f (`ceiv_adjusted_end_mean') " & " %6.3f (`ceiv_adjusted_end_sd') " & " %6.3f (`ceiv_adjusted_end_p10') " & " %6.3f (`ceiv_adjusted_end_p50') " & " %6.3f (`ceiv_adjusted_end_p90') " & " %9.0fc (`ceiv_adjusted_end_N') " `bs'`bs'" _n
+file write summary_file "`bs'hspace{1em}Placebo-adjusted distance & " %6.3f (`distance_end_mean') " & " %6.3f (`distance_end_sd') " & " %6.3f (`distance_end_p10') " & " %6.3f (`distance_end_p50') " & " %6.3f (`distance_end_p90') " & " %9.0fc (`distance_end_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Individual risk aversion & " %6.3f (`RA_i_end_mean') " & " %6.3f (`RA_i_end_sd') " & " %6.3f (`RA_i_end_p10') " & " %6.3f (`RA_i_end_p50') " & " %6.3f (`RA_i_end_p90') " & " %9.0fc (`RA_i_end_N') " `bs'`bs'" _n
 file write summary_file "`bs'hspace{1em}Group risk aversion & " %6.3f (`RA_g_end_mean') " & " %6.3f (`RA_g_end_sd') " & " %6.3f (`RA_g_end_p10') " & " %6.3f (`RA_g_end_p50') " & " %6.3f (`RA_g_end_p90') " & " %9.0fc (`RA_g_end_N') " `bs'`bs'" _n
 file write summary_file "`bs'bottomrule" _n

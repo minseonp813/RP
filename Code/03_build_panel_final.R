@@ -220,16 +220,13 @@ names(noncog_baseline_for_end) <- str_replace(
 # ----------------------------------------------------------------------------
 # 3. Load the index panel and validate identifiers and class
 # ----------------------------------------------------------------------------
-panel_final <- read_dta("data/panel_final.dta")
+panel_final <- read_dta("data/panel_final.dta") %>%
+  select(-starts_with("cei_"))
 
 required_ihat_cols <- c(
   "ccei_1_base", "ccei_2_base", "ccei_1_end", "ccei_2_end",
   "maxmpi_1_base", "maxmpi_2_base", "maxmpi_1_end", "maxmpi_2_end",
   "hm_1_base", "hm_2_base", "hm_1_end", "hm_2_end",
-  "cei_g_base", "cei_g_end",
-  "cei_g_untempered_base", "cei_g_untempered_end",
-  "cei_n_viol_base", "cei_n_viol_end",
-  "cei_n_viol_untempered_base", "cei_n_viol_untempered_end",
   "Ihat_1g_base", "Ihat_2g_base",
   "Ihat_1g_end", "Ihat_2g_end",
   "Ihat_maxmpi_1g_base", "Ihat_maxmpi_2g_base",
@@ -706,13 +703,6 @@ if (length(missing_ihat_after_merge) > 0) {
     paste(missing_ihat_after_merge, collapse = ", ")
   )
 }
-
-stopifnot(
-  all(panel_final$cei_g_base > 0 & panel_final$cei_g_base <= 1),
-  all(panel_final$cei_g_end > 0 & panel_final$cei_g_end <= 1),
-  all(panel_final$cei_g_untempered_base > 0 & panel_final$cei_g_untempered_base <= 1),
-  all(panel_final$cei_g_untempered_end > 0 & panel_final$cei_g_untempered_end <= 1)
-)
 
 for (suffix in c("base", "end")) {
   ccei_1 <- panel_final[[paste0("ccei_1_", suffix)]]

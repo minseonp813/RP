@@ -199,7 +199,7 @@ source(file.path(code_dir, "programs/plot_table3_placebo.R"))
 export_table3_placebo_panels(code_dir, c(5L, 6L), input_prefix = "figureA8_placebo")
 
 ################################################################################
-# Figure A10: Joint-Outcome Overall-R2 Decomposition
+# Current draft Figure A8: Joint-Outcome Overall-R2 Decomposition
 # Run this section from Code after the collective-outcomes section in 5.
 ################################################################################
 if (!exists("code_dir")) code_dir <- getwd()
@@ -210,7 +210,7 @@ dir.create(draft_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(shapley_files, file.path(draft_dir, basename(shapley_files)), overwrite = TRUE))
 
 ################################################################################
-# Figure A11: Multinomial-Logit Individual Rationality And Joint Outcomes
+# Current draft Figure A9: Multinomial-Logit Individual Rationality And Joint Outcomes
 ################################################################################
 # Run this section from Code after the collective-outcomes section in 5.
 if (!exists("code_dir")) code_dir <- getwd()
@@ -230,7 +230,7 @@ dir.create(draft_figure_dir, recursive = TRUE, showWarnings = FALSE)
 stopifnot(file.copy(ame_files, file.path(draft_figure_dir, basename(ame_files)), overwrite = TRUE))
 
 ################################################################################
-# Figure A12: Alternative Rationality And Joint Collective Outcomes
+# Current draft Figure A10: Alternative Rationality And Joint Collective Outcomes
 # Run this section from Code after the alternative-index section in 5.
 ################################################################################
 if (!exists("code_dir")) code_dir <- getwd()
@@ -240,7 +240,7 @@ source(file.path(code_dir, "programs/plot_collective_ame.R"))
 out <- file.path(code_dir, "results/collective_quality/extensions")
 figure_dir <- file.path(code_dir, "results/figures/collective_rationality")
 dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
-# Alternative-index appendix panels use Figure 8's LPM specifications and style.
+# Alternative-index appendix panels use Figure 7's LPM specifications and style.
 a <- read.csv(file.path(out, "alternative_linear_ame.csv"))
 stopifnot(nrow(a) == 48, setequal(a$measure, c("HM", "MaxMPI")))
 sample <- haven::read_dta(file.path(code_dir, "data/collective_analysis_sample.dta"))

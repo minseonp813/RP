@@ -2,11 +2,11 @@
   "source": "new simulation summaries",
   "inputs": [
     {
-      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Replication_Package/results/section7/output/studyC_by_phi_mm.csv",
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/output/studyC_by_phi_mm.csv",
       "sha256": "53b9a1d28c1815c3d40fb7971d9ef787de9b0da2b83898d77b62b395733100d9"
     },
     {
-      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Replication_Package/results/section7/output/weight_mapping_bins_B.csv",
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/output/weight_mapping_bins_B.csv",
       "sha256": "64c80f2f5b585e6da24b03919ed2fbf1afea48cd2bd0ba13d8b97b7a3600cdf2"
     }
   ],

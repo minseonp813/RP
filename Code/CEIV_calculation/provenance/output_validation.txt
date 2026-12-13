@@ -1,0 +1,26 @@
+reference byte-identical to original out_new ceiv_fresh.csv a04a78281c6f971430179dff2ffe9abb6b8a906e11319d8c77a7a70ee4a7a81b 98209 1304
+reference byte-identical to original out_new ceiv_fresh_3dp.csv 29aae989dca9a7f26507c887cfb6f94caf85b35c945b1a4ca8909f3e9834ab27 59206 1304
+NEW ceiv_fresh.csv becdc159f9dc2efc71de239866b54c46540154350479af456b0b568e67f2997a raw bytes equal incl timing False match order True same six/nine headers True
+raw ASCII bytes canonicalized excluding clock field identical True
+group_wave_id raw string mismatches 0 semantic mismatches 0
+CEIV_lower raw string mismatches 0 semantic mismatches 0
+CEIV_upper raw string mismatches 0 semantic mismatches 0
+CEIV raw string mismatches 0 semantic mismatches 0
+attained_at_1 raw string mismatches 0 semantic mismatches 0
+upper_engine2 raw string mismatches 0 semantic mismatches 0
+calls raw string mismatches 0 semantic mismatches 0
+seconds differ 1301 and max absolute seconds difference 2.45800000000008
+flag raw string mismatches 0 semantic mismatches 0
+NEW ceiv_fresh_3dp.csv 293610a961c712297744bbac5a9f654473a6dee56e62452e6ee547e8fb1fe4f6 raw bytes equal incl timing False match order True same six/nine headers True
+raw ASCII bytes canonicalized excluding clock field identical True
+group_wave_id raw string mismatches 0 semantic mismatches 0
+CEIV raw string mismatches 0 semantic mismatches 0
+attained_at_1 raw string mismatches 0 semantic mismatches 0
+upper_engine2 raw string mismatches 0 semantic mismatches 0
+seconds differ 1283 and max absolute seconds difference 2.46
+flag raw string mismatches 0 semantic mismatches 0
+nonattained row displaying 1.000 wave/bounds/mid 1 0.9996337890625 0.999664306640625 0.99969482421875
+nonattained row displaying 1.000 wave/bounds/mid 0 0.9996337890625 0.999664306640625 0.99969482421875
+raw full precision wave means in order lower/mid/upper {0: ['0.9244312684228815184049079755', '0.9244452634472057131901840491', '0.9244592584715299079754601227'], 1: ['0.9461543545401169478527607362', '0.9461652603617475076687116564', '0.9461761661833780674846625767']}
+count checks {'attained': 772, 'interior': 532, 'false_display': 2} max width 0.00006103515625 max center change from release 0.000072178649902 brackets overlap {True: 1304}
+release group-CCEI pass by new CEIV endpoint {(True, True): 472, (False, False): 415, (False, True): 300, (True, False): 117} stored private calibration flags {'FALSE': 976, 'TRUE': 1632}

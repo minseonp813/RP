@@ -373,7 +373,7 @@ def main():
     fn,lib=notebook_functions(),compiled_costs()
     raw=[fn.prepare_raw(CODE/"data"/"base_raw.dta",0),fn.prepare_raw(CODE/"data"/"end_raw.dta",1)]
     calibrated_pool=fn.canonical_budget_pool(raw)
-    legacy=CODE.parent/"Archive"/"Code"/"Archive"/"Replication Package_BH"/"data"/"baseline_raw_129groups.csv"
+    legacy=CODE.parent/"Code-Old"/"Archive"/"Replication Package_BH"/"data"/"baseline_raw_129groups.csv"
     fixed_pool=fn.legacy_rational_budget_pool(legacy)
     fixed_pool[["intercept_x","intercept_y"]]/=1000.
     settings=scenarios(fn,args.design)

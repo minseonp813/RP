@@ -1,4 +1,4 @@
-# Shared Table 3 R2 panels (6) and optional review composite (99_10).
+# Shared Table 3 R2 panels (6) and optional review composite (99_3).
 plot_table3_shapley <- function(code_dir, preview_file = NULL, export_panels = TRUE) {
   input_file <- file.path(code_dir, "results/figure_A7_review/table3_shapley.csv")
   panel_dir <- file.path(code_dir, "results/figures/figure_A7")

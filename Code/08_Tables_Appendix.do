@@ -847,7 +847,7 @@ log close distance_shapley_review
 
 
 ********************************************************************************
-* Figures A10 and A11 estimates: exact overall-R2 Shapley and multinomial AMEs.
+* Joint-outcome Shapley decomposition (current draft Figure A8) and multinomial AMEs.
 * Run this section independently from Code. 6 draws the appendix panels.
 ********************************************************************************
 set more off
@@ -861,18 +861,20 @@ cap mkdir "Logs"
 capture log close collective_appendix
 log using "Logs/5_collective_outcomes.log", name(collective_appendix) text replace
 do "programs/build_collective_analysis_sample.do" "`c(pwd)'/data"
+do "programs/merge_ceiv_placebo.do"
 
-* Appendix multinomial-logit AMEs: class FE and class FE with full controls.
+* Current draft Figure A9: class FE and class FE with full controls, both with placebo CEIV.
 tempname ames
 tempfile ame_results
 postfile `ames' str13 specification byte outcome str7 member double estimate double se double low ///
     double high double share long n long pairs long clusters using `ame_results'
 foreach specification in class_fe full_controls {
-    local controls ""
+    local controls "ceiv_placebo_mean"
     if "`specification'"=="full_controls" {
-        local controls "controls($t5_group $t5_friend $t5_share)"
+        local controls "`controls' $t5_group $t5_friend $t5_share"
     }
-    collective_multinomial_ame joint_category, base(1) `controls'
+    * Use both indices equal to one as the base for a stable clustered covariance.
+    collective_multinomial_ame joint_category, base(4) controls(`controls')
     assert r(n)==1304 & r(pairs)==652 & r(clusters)==64
     matrix effects = r(effects)
     * Independently evaluate derivatives of fitted category probabilities.
@@ -915,14 +917,19 @@ local student "$t5_group"
 local friendship "$t5_friend"
 local shares "$t5_share"
 
-* Figure A10: exact overall-R2 decomposition of Figure 8's controlled LPMs.
-* Five blocks, including fixed effects, imply 32 coalitions on the same sample.
+* Current draft Figure A8: exact overall-R2 decomposition of the controlled LPMs.
+* Six blocks include the CEIV placebo benchmark and fixed effects.
 preserve
     local block1 "ccei_max_01 ccei_min_01"
     local block2 "`student'"
     local block3 "`friendship'"
     local block4 "`shares'"
-    foreach x of varlist `block1' `block2' `block3' `block4' class_fe pair_fe joint_category {
+    local block5 "ceiv_placebo_mean"
+    local block_count = 6
+    local n_coalitions = 2^`block_count'
+    local full_mask = `n_coalitions'-1
+    local fe_mask = `n_coalitions'/2
+    foreach x of varlist `block1' `block2' `block3' `block4' `block5' class_fe pair_fe joint_category {
         assert !missing(`x')
     }
     egen byte pairtag = tag(group_id)
@@ -932,7 +939,8 @@ preserve
     local label2 "Student characteristics"
     local label3 "Friendship measures"
     local label4 "Corner/Midpoint shares"
-    local label5 "Fixed effects"
+    local label5 "CEIV placebo benchmark"
+    local label6 "Fixed effects"
     tempname output fits coalitions coalition_r2
     tempfile decomposition full_models subset_models
     postfile `output' str13 specification byte outcome str32 block double shapley_value ///
@@ -948,7 +956,7 @@ preserve
             quietly replace indicator = joint_category==`outcome'
             quietly summarize indicator
             scalar share = r(mean)
-            quietly reghdfe indicator `block1' `block2' `block3' `block4', ///
+            quietly reghdfe indicator `block1' `block2' `block3' `block4' `block5', ///
                 absorb(`fe') vce(cluster class_fe)
             assert e(N)==1304 & e(N_clust)==64 & e(df_r)==63
             scalar target_r2 = e(r2)
@@ -958,14 +966,14 @@ preserve
             scalar minimum_se = _se[ccei_min_01]
             post `fits' ("`specification'") (`outcome') (e(r2)) (e(r2_within)) ///
                 (share) (maximum_beta) (maximum_se) (minimum_beta) (minimum_se) (1304) (652) (64)
-            matrix `coalition_r2' = J(32,1,0)
+            matrix `coalition_r2' = J(`n_coalitions',1,0)
             post `coalitions' ("`specification'") (`outcome') (0) (0) (1304)
-            forvalues mask=1/31 {
+            forvalues mask=1/`full_mask' {
                 local rhs ""
-                forvalues block=1/4 {
+                forvalues block=1/5 {
                     if mod(floor(`mask'/2^(`block'-1)),2) local rhs "`rhs' `block`block''"
                 }
-                if `mask'>=16 quietly reghdfe indicator `rhs', absorb(`fe') vce(cluster class_fe)
+                if `mask'>=`fe_mask' quietly reghdfe indicator `rhs', absorb(`fe') vce(cluster class_fe)
                 else quietly regress indicator `rhs', vce(cluster class_fe)
                 assert e(N)==1304
                 matrix `coalition_r2'[`mask'+1,1] = e(r2)
@@ -977,15 +985,15 @@ preserve
             assert abs(_b[ccei_min_01]-minimum_beta)<1e-10
             assert abs(_se[ccei_min_01]-minimum_se)<1e-10
             scalar contribution_sum = 0
-            forvalues block=1/5 {
+            forvalues block=1/`block_count' {
                 scalar contribution = 0
-                forvalues mask=0/31 {
+                forvalues mask=0/`full_mask' {
                     if !mod(floor(`mask'/2^(`block'-1)),2) {
                         local size = 0
-                        forvalues other=1/5 {
+                        forvalues other=1/`block_count' {
                             local size = `size'+mod(floor(`mask'/2^(`other'-1)),2)
                         }
-                        local weight = cond(inlist(`size',0,4),1/5,cond(inlist(`size',1,3),1/20,1/30))
+                        local weight = 1/(`block_count'*comb(`block_count'-1,`size'))
                         scalar increment = `coalition_r2'[`mask'+1+2^(`block'-1),1]-`coalition_r2'[`mask'+1,1]
                         assert increment>=-1e-10
                         scalar contribution = contribution+`weight'*increment
@@ -1014,11 +1022,11 @@ preserve
     export delimited using "`extension_out'/joint_outcome_shapley_coalitions.csv", replace
 restore
 
-di as result "SUCCESS: A10 decompositions and A11 multinomial AMEs validated."
+di as result "SUCCESS: joint-outcome decompositions and multinomial AMEs validated."
 log close collective_appendix
 
 ********************************************************************************
-* Figure A12 estimates: alternative individual HM and RevMaxMPI rationality.
+* Current draft Figure A10 estimates: alternative individual HM and RevMaxMPI rationality.
 * Run this section independently from Code. 6 draws the four appendix panels.
 ********************************************************************************
 set more off
@@ -1031,9 +1039,10 @@ cap mkdir "Logs"
 capture log close collective_alternatives
 log using "Logs/5_collective_alternatives.log", name(collective_alternatives) text replace
 do "programs/build_collective_analysis_sample.do" "`c(pwd)'/data"
+do "programs/merge_ceiv_placebo.do"
 local controls "$t5_group $t5_friend $t5_share"
 
-* Alternative-index LPMs match Figure 8; hold CEIV calibration fixed.
+* Use the Figure 7 controls and hold CEIV calibration fixed.
 tempname alternatives
 tempfile alternative_results
 postfile `alternatives' str8 measure str13 specification byte outcome str7 member ///
@@ -1052,8 +1061,8 @@ foreach measure in HM MaxMPI {
         }
         assert alternative_category==joint_category
         foreach specification in class_fe full_controls pair_fe {
-            local regressors "`controls'"
-            if "`specification'"=="class_fe" local regressors ""
+            local regressors "ceiv_placebo_mean"
+            if "`specification'"!="class_fe" local regressors "`regressors' `controls'"
             local fe class_fe
             if "`specification'"=="pair_fe" local fe pair_fe
             collective_linear_ame alternative_category, controls(`regressors') fe(`fe')
@@ -1074,5 +1083,5 @@ foreach measure in HM MaxMPI {
 postclose `alternatives'
 use `alternative_results', clear
 export delimited using "`out'/alternative_linear_ame.csv", replace
-di as result "SUCCESS: A12 alternative-index LPMs validated on the common sample."
+di as result "SUCCESS: alternative-index LPMs validated on the common sample."
 log close collective_alternatives

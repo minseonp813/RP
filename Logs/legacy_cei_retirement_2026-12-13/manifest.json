@@ -1,0 +1,51 @@
+{
+  "retired_files": {
+    "Code/programs/calculate_cei.py": "eca5091aaef947600226f688784f02f7714957da88f97c6acfc9062ffb605c6f",
+    "Code/programs/CEI-files/validation_report.txt": "6e8e590f0a9bb7f15257bfb3d684ab36c2a941bbb8c52645d8b233d23e07eb67",
+    "Code/programs/CEI-files/cei.py": "8db9a973579fe9f75a5a70625d2c712b217c8473a1c52bf644648cb8a6045313",
+    "Code/programs/CEI-files/validate_cei.py": "f1280e2e2783d0eed63243c3a30f3f59aa4b488e233ac59006faf93027d63e24"
+  },
+  "saved_panels_sha256": {
+    "data/panel_final.dta": "5edfa40759dcb73d33cd2939bbf26664c095d7a6dd91ebd7858cea35b1870970",
+    "data/panel_group.dta": "446b1548b89640fafe4b82c47b1f9a9a2bd0d0c21b8431c7f45c1512f0bd1013",
+    "data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "reason": "Legacy CEI is unused by current draft analyses; CEIV calculation and its frozen inputs remain separate.",
+  "protected_ceiv_sha256": {
+    "Code/CEIV_calculation/run.py": "19ce6f96464e4e375a2969ce940de78c37a0b1ad6058a56bfd6fdaa3c2594b76",
+    "Code/CEIV_calculation/programs/collective_indices.R": "76eeb63278f2dc50f1ad28fd7731260c5f222c3a741e36900e511f59c75e85fb",
+    "Code/CEIV_calculation/programs/replicate_3dp.R": "93337ad6fe917b73f90ec78d9747035d258da7a06a822554da6b3f4fa4aff71a",
+    "Code/CEIV_calculation/programs/ceiv_search.R": "e062975372d289cdb1108dbc225eb41678fede5aa87a3e67d84733527a80f61d",
+    "Code/CEIV_calculation/input/data/base_raw.dta": "9a4630ee8047047126cb5a40d2520a2aae2cbc8e5b10753231779c0997e5ec64",
+    "Code/CEIV_calculation/input/data/end_raw.dta": "61b5bfce5ab7705ff752ebc7aece14c16c122960a525a6374fbed3910850a46c",
+    "Code/CEIV_calculation/input/data/panel_final.dta": "62c4fa4441d5aaa339093f9758e1325dde37e0d518d7274ba9224ddcca10b33a",
+    "Code/CEIV_calculation/input/data/panel_group.dta": "a6320eb6af868fd4db7c89dfbedc532fbefdd97b176de3e189d5b487ed7e8b1d",
+    "Code/CEIV_calculation/input/data/panel_individual.dta": "af55f7c423d61bd95c337aaae924c372521db0c34724369456a7cd3bfa78c063"
+  },
+  "verification": {
+    "isolated_before_after_build": "03_build_panel_final.R -> 04_build_panel_group.R -> 05_build_panel_individual.R",
+    "retained_columns_equal_exactly": {
+      "panel_final": 556,
+      "network_panel_clean": 73,
+      "panel_group": 297,
+      "panel_individual": 517
+    },
+    "rows": {
+      "panel_final": 652,
+      "network_panel_clean": 0,
+      "panel_group": 1304,
+      "panel_individual": 2608
+    },
+    "retired_columns": {
+      "panel_final": 8,
+      "panel_group": 10,
+      "panel_individual": 10
+    },
+    "imputation_summary_byte_identical": true,
+    "saved_analysis_panels_unchanged": true,
+    "ceiv_sources_and_frozen_inputs_unchanged": true,
+    "ceiv_verifier": "PASS: 1304 matching group-wave values; 772 attained at1; two further values round to1.000",
+    "test_environment": "Temporary copies load the installed tidyverse component packages explicitly because the tidyverse metapackage is unavailable.",
+    "benchmark_fixture": "Both isolated runs use the current saved member panel to populate M_ccei and n_ccei_donors in the temporary wide panel. The stored wide panel lacks those columns; no donor calculation or canonical-panel rewrite was performed."
+  }
+}

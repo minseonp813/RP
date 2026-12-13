@@ -8,8 +8,8 @@
 #   1. Set up packages and paths.
 #   2. Load the wide panel and check required index columns and class.
 #   3. Define the wave reshape and member index rankings.
-#   4. Combine both waves and classify joint collective outcomes.
-#   5. Validate baseline-only controls, collective outcomes and member rankings.
+#   4. Combine both waves and flag group consistency.
+#   5. Validate baseline-only controls and member rankings.
 #   6. Report dimensions and save the group-wave panel.
 
 # ----------------------------------------------------------------------------
@@ -52,10 +52,6 @@ required_ihat_cols <- c(
   "ccei_1_base", "ccei_2_base", "ccei_1_end", "ccei_2_end",
   "maxmpi_1_base", "maxmpi_2_base", "maxmpi_1_end", "maxmpi_2_end",
   "hm_1_base", "hm_2_base", "hm_1_end", "hm_2_end",
-  "cei_g_base", "cei_g_end",
-  "cei_g_untempered_base", "cei_g_untempered_end",
-  "cei_n_viol_base", "cei_n_viol_end",
-  "cei_n_viol_untempered_base", "cei_n_viol_untempered_end",
   "Ihat_1g_base", "Ihat_2g_base",
   "Ihat_1g_end", "Ihat_2g_end",
   "Ihat_maxmpi_1g_base", "Ihat_maxmpi_2g_base",
@@ -138,7 +134,7 @@ make_group_rows <- function(df, suffix) {
 }
 
 # ----------------------------------------------------------------------------
-# 4. Combine waves and classify joint collective outcomes
+# 4. Combine waves and flag group consistency
 # ----------------------------------------------------------------------------
 panel_group <- bind_rows(
   make_group_rows(panel_final, "base"),
@@ -146,22 +142,11 @@ panel_group <- bind_rows(
 ) %>%
   arrange(group_id, endline) %>%
   mutate(
-    cei_full = as.numeric(cei_g >= 1 - 1e-9),
-    ccei_full = as.numeric(ccei_g == 1),
-    cei_type = case_when(
-      cei_full == 1 & ccei_full == 1 ~ 1,
-      cei_full == 1 & ccei_full == 0 ~ 2,
-      cei_full == 0 & ccei_full == 0 ~ 3,
-      TRUE ~ 4
-    ),
-    cei_type_a = as.numeric(cei_type == 1),
-    cei_type_b = as.numeric(cei_type == 2),
-    cei_type_c = as.numeric(cei_type == 3),
-    cei_type_d = as.numeric(cei_type == 4)
+    ccei_full = as.numeric(ccei_g == 1)
   )
 
 # ----------------------------------------------------------------------------
-# 5. Validate controls, collective outcomes and member rankings
+# 5. Validate controls and member rankings
 # ----------------------------------------------------------------------------
 baseline_only_noncog_stems <- c(
   "class_study", "class_dislike", "class_lonely",
@@ -188,13 +173,6 @@ for (v in baseline_only_noncog_stems) {
 if (any(is.na(panel_group$class) | panel_group$class == "")) {
   stop("panel_group contains missing class values.")
 }
-
-stopifnot(
-  all(panel_group$cei_g > 0 & panel_group$cei_g <= 1),
-  all(panel_group$cei_g_untempered > 0 & panel_group$cei_g_untempered <= 1),
-  all(panel_group$cei_type_a + panel_group$cei_type_b +
-        panel_group$cei_type_c + panel_group$cei_type_d == 1)
-)
 
 equal_ccei <- !is.na(panel_group$ccei_1) & !is.na(panel_group$ccei_2) &
   panel_group$ccei_1 == panel_group$ccei_2

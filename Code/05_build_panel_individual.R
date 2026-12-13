@@ -11,7 +11,7 @@
 #   1. Set up packages, paths and identifier/value helpers.
 #   2. Load panels and validate required index columns.
 #   3. Map member/wave rows, own/partner variables and own M diagnostics.
-#   4. Validate collective outcome categories and member class identifiers.
+#   4. Validate member class identifiers.
 #   5. Fill time-invariant controls across waves by participant ID.
 #   6. Derive member differences/interactions and validate index rankings.
 #   7. Prepare friendship/network controls.
@@ -105,10 +105,6 @@ required_ihat_cols <- c(
   "ccei_1_base", "ccei_2_base", "ccei_1_end", "ccei_2_end",
   "maxmpi_1_base", "maxmpi_2_base", "maxmpi_1_end", "maxmpi_2_end",
   "hm_1_base", "hm_2_base", "hm_1_end", "hm_2_end",
-  "cei_g_base", "cei_g_end",
-  "cei_g_untempered_base", "cei_g_untempered_end",
-  "cei_n_viol_base", "cei_n_viol_end",
-  "cei_n_viol_untempered_base", "cei_n_viol_untempered_end",
   "Ihat_1g_base", "Ihat_2g_base",
   "Ihat_1g_end", "Ihat_2g_end",
   "Ihat_maxmpi_1g_base", "Ihat_maxmpi_2g_base",
@@ -223,13 +219,6 @@ make_individual_core <- function(df, suffix, person_num) {
       as.numeric(hm_i < hm_j)
     ),
     hm_gap_ij = hm_j - hm_i,
-    cei_g = value_or_na(df, paste0("cei_g_", suffix)),
-    cei_g_untempered = value_or_na(df, paste0("cei_g_untempered_", suffix)),
-    cei_n_viol = value_or_na(df, paste0("cei_n_viol_", suffix)),
-    cei_n_viol_untempered = value_or_na(
-      df,
-      paste0("cei_n_viol_untempered_", suffix)
-    ),
     Ihat_ra_ig = value_or_na(df, paste0("Ihat_ra_", my_num, "g_", suffix)),
     RA_i = value_or_na(df, paste0("RA_", my_num, "_", suffix)),
     RA_j = value_or_na(df, paste0("RA_", partner_num, "_", suffix)),
@@ -342,29 +331,12 @@ panel_individual <- panel_individual_core %>%
   ) %>%
   arrange(group_id, endline, person) %>%
   mutate(
-    cei_full = as.numeric(cei_g >= 1 - 1e-9),
-    ccei_full = as.numeric(ccei_g == 1),
-    cei_type = case_when(
-      cei_full == 1 & ccei_full == 1 ~ 1,
-      cei_full == 1 & ccei_full == 0 ~ 2,
-      cei_full == 0 & ccei_full == 0 ~ 3,
-      TRUE ~ 4
-    ),
-    cei_type_a = as.numeric(cei_type == 1),
-    cei_type_b = as.numeric(cei_type == 2),
-    cei_type_c = as.numeric(cei_type == 3),
-    cei_type_d = as.numeric(cei_type == 4)
+    ccei_full = as.numeric(ccei_g == 1)
   )
 
 # ----------------------------------------------------------------------------
-# 4. Validate collective outcomes and class identifiers
+# 4. Validate class identifiers
 # ----------------------------------------------------------------------------
-stopifnot(
-  all(panel_individual$cei_g > 0 & panel_individual$cei_g <= 1),
-  all(panel_individual$cei_g_untempered > 0 & panel_individual$cei_g_untempered <= 1),
-  all(panel_individual$cei_type_a + panel_individual$cei_type_b +
-        panel_individual$cei_type_c + panel_individual$cei_type_d == 1)
-)
 
 class_check <- panel_individual %>%
   mutate(

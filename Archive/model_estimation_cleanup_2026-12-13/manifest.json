@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-13",
+  "archived_from": "Code/model_estimation/initial_fit",
+  "archived_to": "Archive/model_estimation_cleanup_2026-12-13/initial_fit",
+  "archived_file_sha256": {
+    "checkpoint.jsonl": "344840db42922a73830243aff63cb15949def87d2eca66f348392864a8724623",
+    "fit_metadata.json": "702c62850f4df8001f0b48aa24716c1b90a9a4e875f462b030884c525b06688a",
+    "member_estimates.csv": "9575bb6c504e7973faa09ca8c4bf7ee938a2b6427da5120a8d58f2d0f37086b7",
+    "pair_estimates.csv": "fe206c832a7cc9fdd221836fb03149cd7264f45017122b40282b0a3be9fd8ec1",
+    "run_configuration.json": "7af22b48c0bffb5eb5537f7669674cfca105389c15a6dd726e298b0167d6a1c3",
+    "optimizer_starts.csv": "1aee938fdec71fa71fbbf89f4c422fcb318a97a6d18b2cb3e72d5b22d55ce16f"
+  },
+  "removed_generated_items": [
+    {
+      "path": "Code/model_estimation/.cache",
+      "bytes": 6316139
+    },
+    {
+      "path": "Code/model_estimation/cache",
+      "bytes": 6316139
+    },
+    {
+      "path": "Code/model_estimation/adoption/previews",
+      "bytes": 114273
+    },
+    {
+      "path": "Code/model_estimation/.DS_Store",
+      "bytes": 8196
+    },
+    {
+      "path": "Code/model_estimation/logs/table_precision_distance.log",
+      "bytes": 761
+    },
+    {
+      "path": "Code/model_estimation/logs/plot_alpha_alignment.log",
+      "bytes": 548
+    },
+    {
+      "path": "Code/model_estimation/logs/baseline_table4_reproduction.log",
+      "bytes": 761
+    },
+    {
+      "path": "Code/model_estimation/logs/table4_zero_tremble.log",
+      "bytes": 761
+    },
+    {
+      "path": "Code/model_estimation/logs/plot_precision_ccei.log",
+      "bytes": 1113
+    },
+    {
+      "path": "Code/model_estimation/logs/figure8_zero_tremble.log",
+      "bytes": 611
+    },
+    {
+      "path": "Code/model_estimation/logs/audit.log",
+      "bytes": 1345
+    },
+    {
+      "path": "Code/model_estimation/logs/comparison.log",
+      "bytes": 105
+    },
+    {
+      "path": "Code/model_estimation/logs/build_parameter_appendix.log",
+      "bytes": 55
+    },
+    {
+      "path": "Code/model_estimation/adoption/plot_precision_ccei.log",
+      "bytes": 1113
+    },
+    {
+      "path": "Code/model_estimation/adoption/build_parameter_appendix.log",
+      "bytes": 118
+    },
+    {
+      "path": "Code/model_estimation/comparison/fit_diagnostics.csv",
+      "bytes": 244
+    },
+    {
+      "path": "Code/model_estimation/comparison/unidentified_weights.csv",
+      "bytes": 220
+    },
+    {
+      "path": "Code/model_estimation/comparison/table4_comparison.png",
+      "bytes": 128978
+    },
+    {
+      "path": "Code/model_estimation/comparison/table4_comparison.pdf",
+      "bytes": 26044
+    },
+    {
+      "path": "Code/model_estimation/comparison/README.md",
+      "bytes": 3059
+    },
+    {
+      "path": "Code/model_estimation/comparison/figure8_overlay.png",
+      "bytes": 90564
+    },
+    {
+      "path": "Code/model_estimation/comparison/parameter_summary.csv",
+      "bytes": 5032
+    },
+    {
+      "path": "Code/model_estimation/comparison/figure8_overlay.pdf",
+      "bytes": 20438
+    },
+    {
+      "path": "Code/model_estimation/comparison/figure8_marker_comparison.csv",
+      "bytes": 610
+    },
+    {
+      "path": "Code/model_estimation/comparison/table4_comparison.csv",
+      "bytes": 2285
+    },
+    {
+      "path": "Code/model_estimation/comparison/figure8_comparison.csv",
+      "bytes": 1067
+    },
+    {
+      "path": "Code/model_estimation/comparison/member_parameter_changes.csv",
+      "bytes": 1384394
+    }
+  ],
+  "removed_comparison_csv_sha256": {
+    "fit_diagnostics.csv": "e13edf8ae59634de968c5b3ea864c1ae37b346bec7a8b716c8ed879131051a7c",
+    "unidentified_weights.csv": "82250aee3a73b7caeb35f363a6ac0fd080c3a3b7420dc88bbc65836b199f9b2b",
+    "parameter_summary.csv": "13eec9578136f8efb4f31c90fe9d48664dff47d5ea2f1171554f02ba5482ef3c",
+    "figure8_marker_comparison.csv": "f212cc65b902317a249fa07a9b3fee1bb53352df140c1230e6f0de322e692492",
+    "table4_comparison.csv": "c5d9b92b5081054ae008ea5e5343660d771ab3d0631ad0cc1bf300513274f064",
+    "figure8_comparison.csv": "7a8eba8f35963e63498a7396a5086ae6d2067d4d59be0594f3f96027cb7659ed",
+    "member_parameter_changes.csv": "7887bb75ac8ac7fa1664d006ea898f685821db0bb5899a5bbd39c6e847c31a06"
+  },
+  "retained_estimation_logs": [
+    "estimate_zero_tremble.log",
+    "postfit_polish.log"
+  ],
+  "active_folder_bytes_before": 57805063,
+  "active_folder_bytes_after": 29587206
+}
