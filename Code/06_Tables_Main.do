@@ -348,7 +348,7 @@ file write t2_file "& `bs'multicolumn{2}{c}{Randomization Test} & `bs'multicolum
 file write t2_file "`bs'cmidrule(lr){2-3}`bs'cmidrule(lr){4-7}" _n
 file write t2_file "& & & `bs'multicolumn{2}{c}{Sample} & & `bs'`bs' `bs'cmidrule(lr){4-5}" _n
 file write t2_file "& `bs'ensuremath{`bs'beta} & `bs'ensuremath{p}-value & Baseline & Analysis & Diff. & `bs'ensuremath{p}-value `bs'`bs' `bs'midrule" _n
-file write t2_file "`bs'multicolumn{7}{l}{`bs'textbf{`bs'textit{Panel A: Experimental Measures}}} `bs'`bs'" _n
+file write t2_file "`bs'multicolumn{7}{l}{`bs'textit{Panel A: Experimental Measures}} `bs'`bs'" _n
 
 local t2_k = 0
 foreach v of local t2_vars {
@@ -356,7 +356,7 @@ foreach v of local t2_vars {
     local t2_label : word `t2_k' of `t2_labels'
     if `t2_k' == 3 {
         file write t2_file "`bs'addlinespace" _n
-        file write t2_file "`bs'multicolumn{7}{l}{`bs'textbf{`bs'textit{Panel B: Survey Measures}}} `bs'`bs'" _n
+        file write t2_file "`bs'multicolumn{7}{l}{`bs'textit{Panel B: Survey Measures}} `bs'`bs'" _n
     }
     if `t2_k' == 4 {
         file write t2_file "`t2_label' & " %6.3f (`t2_random_beta_`t2_k'') " & " %6.3f (`t2_random_p_`t2_k'') " & " %6.1f (`t2_base_mean_`t2_k'') " & " %6.1f (`t2_analysis_mean_`t2_k'') " & " %6.3f (`t2_diff_`t2_k'') " & " %6.3f (`t2_attrition_p_`t2_k'') " `bs'`bs'" _n

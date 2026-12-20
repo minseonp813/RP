@@ -65,11 +65,27 @@ def main():
         validation[parameter] = {"denominator": len(data), "reported": len(values),
                                  "histogram_count": int(counts.sum()),
                                  "histogram_percent_sum": float(percentages.sum())}
-    figure.legend([plt.Line2D([0], [0], color="#a84032", linestyle="--", linewidth=1.3)],
-                  ["Estimation bounds"], loc="lower center", frameon=False, fontsize=13)
+    legend = figure.legend([plt.Line2D([0], [0], color="#a84032", linestyle="--", linewidth=1.3)],
+                           ["Estimation bounds"], loc="lower center", frameon=False, fontsize=13)
     figure.subplots_adjust(left=.065, right=.99, bottom=.28, top=.83, wspace=.38)
     figure.savefig(output / "parameter_distributions.pdf", bbox_inches="tight")
     figure.savefig(output / "parameter_distributions.png", dpi=200, bbox_inches="tight")
+
+    # Use one bounding box for all three LaTeX subfigures so their axes align.
+    legend.set_visible(False)
+    for axis in axes:
+        axis.set_title("")
+        axis.set_position(axes[0].get_position())
+    figure.canvas.draw()
+    bounds = figure.get_tightbbox(figure.canvas.get_renderer()).padded(.05)
+    for axis in axes:
+        axis.set_visible(False)
+    for axis, (parameter, _, _) in zip(axes, specifications):
+        axis.set_visible(True)
+        figure.savefig(output / f"parameter_distributions_{parameter}.pdf", bbox_inches=bounds)
+        axis.set_visible(False)
+    legend.set_visible(True)
+    figure.savefig(output / "parameter_distributions_legend.pdf", bbox_inches="tight", pad_inches=0)
     plt.close(figure)
 
     labels = {"rho": r"Taste $\widehat\rho$", "r": r"Precision $\widehat r$",

@@ -22,8 +22,8 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
   ymax <- ceiling(max(d$total_r2) / .1) * .1
   centres <- c(1.00, 3.55, 6.10, 8.65)
 
-  draw_panel <- function(specification, title) {
-    par(mar = c(3.6, 4.3, 2.3, .5), family = "sans")
+  draw_panel <- function(specification, title = NULL) {
+    par(mar = c(3.6, 4.3, if (is.null(title)) 0 else 2.3, .5), family = "sans")
     plot.new()
     plot.window(xlim = c(0, 10.4), ylim = c(0, ymax + .025), xaxs = "i", yaxs = "i")
     ticks <- seq(0, ymax, .1)
@@ -33,7 +33,7 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
     axis(1, at = centres, labels = outcome_labels, tick = FALSE, line = .1,
          col.axis = "black", cex.axis = .95)
     mtext(expression(R^2 ~ "Contribution"), side = 2, line = 2.8, cex = .95)
-    title(main = title, cex.main = 1.1, font.main = 1, line = .8)
+    if (!is.null(title)) title(main = title, cex.main = 1.1, font.main = 1, line = .8)
     for (outcome in 1:4) {
       bar <- d[d$specification == specification & d$outcome == outcome, ]
       bar <- bar[match(rev(blocks), bar$block), ]
@@ -83,9 +83,11 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
     par(oma = c(0, 0, if (show_title) 1.8 else 0, 0))
     layout(matrix(c(1, 2, 3), ncol = 1), heights = c(1, 1, .17))
     for (panel in seq_along(specifications)) draw_panel(specifications[panel], titles[panel])
+    panel_height <- par("fin")[2] - par("mai")[3]
     draw_legend()
     if (show_title) mtext("Explained Variation in Joint Collective Outcomes", outer = TRUE,
                           side = 3, line = .3, cex = 1.2)
+    c(setNames(rep(panel_height, length(specifications)), specifications), legend = par("fin")[2])
   }
   files <- character()
   if (!is.null(preview_file)) {
@@ -99,9 +101,20 @@ plot_joint_outcome_shapley <- function(code_dir, preview_file = NULL, export_pdf
     # LaTeX supplies the overall caption.
     manuscript_file <- file.path(output_dir, "joint_outcome_shapley.pdf")
     pdf(manuscript_file, width = 13, height = 9.5, pointsize = 20, useDingbats = FALSE)
-    draw_figure()
+    heights <- draw_figure()
+    text_scale <- par("cex")
     dev.off()
     files <- c(files, manuscript_file)
+
+    # Preserve the combined plot's dimensions and let LaTeX supply the panel titles.
+    for (part in names(heights)) {
+      path <- file.path(output_dir, paste0("joint_outcome_shapley_", part, ".pdf"))
+      pdf(path, width = 13, height = heights[[part]], pointsize = 20, useDingbats = FALSE)
+      par(cex = text_scale)
+      if (part == "legend") draw_legend() else draw_panel(part)
+      dev.off()
+      files <- c(files, path)
+    }
   }
   invisible(files)
 }

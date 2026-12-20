@@ -57,6 +57,10 @@ def main():
         JOINT / "table4/appendix/parameter_summary.tex":
             args.manuscript / "tables_2025/section7/parameter_summary_joint.tex",
     }
+    for panel in ("rho", "r", "phi", "legend"):
+        mapping[JOINT / f"table4/appendix/parameter_distributions_{panel}.pdf"] = (
+            args.manuscript / f"figures_2025/section7/parameter_distributions_joint_{panel}.pdf"
+        )
     copied = []
     for source, target in mapping.items():
         assert source.is_file() and target.parent.is_dir()
