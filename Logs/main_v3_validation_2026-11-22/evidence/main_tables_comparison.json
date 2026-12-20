@@ -1,0 +1,27 @@
+[
+  {
+    "table": "table_ccei_summary_IminusM",
+    "exact": true,
+    "whitespace_normalized_equal": true,
+    "numeric_tokens_equal": true,
+    "baseline_sha256": "3c44bb99ca09e19a8b684160bbf707d6d7e2fca3f5097c2e04ae5f419f624840",
+    "fresh_sha256": "3c44bb99ca09e19a8b684160bbf707d6d7e2fca3f5097c2e04ae5f419f624840"
+  },
+  {
+    "table": "table_attrition_balance",
+    "exact": false,
+    "whitespace_normalized_equal": false,
+    "numeric_tokens_equal": false,
+    "baseline_sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "fresh_sha256": "61f86bc05fc65df5cd2926f54e40564ca7acb5e0c8ce24a8a9eec15e96db240f",
+    "diff": "--- current_draft\n+++ fresh_code\n@@ -10,7 +10,7 @@\n \\multicolumn{7}{l}{\\textbf{\\textit{Panel B: Survey Measures}}} \\\\\n Male &  0.048 &  0.521 &  0.608 &  0.608 & -0.000 &  0.999 \\\\\n Height & -0.011 &  0.807 &  163.5 &  163.5 &  0.009 &  0.920 \\\\\n-Math score & -0.066 &  0.085 &  2.640 &  2.657 &  0.017 &  0.375 \\\\\n+Math score & -0.067 &  0.080 &  2.640 &  2.657 &  0.017 &  0.395 \\\\\n Out-degree & -0.030 &  0.498 &  4.685 &  4.630 & -0.056 &  0.241 \\\\\n In-degree &  0.003 &  0.961 &  4.608 &  4.623 &  0.015 &  0.713 \\\\\n Agreeableness &  0.058 &  0.249 &  3.353 &  3.348 & -0.005 &  0.583 \\\\\n@@ -19,6 +19,6 @@\n Outgoingness &  0.020 &  0.667 &  3.548 &  3.570 &  0.021 &  0.059 \\\\\n Openness &  0.002 &  0.972 &  3.567 &  3.568 &  0.001 &  0.894 \\\\\n \\midrule\n-Joint test: & \\multicolumn{2}{l}{\\ensuremath{\\chi^{2}( 12) =  11.66}, \\ensuremath{p =  0.473}} & \\multicolumn{4}{l}{\\ensuremath{F( 12,    62) =   1.11}, \\ensuremath{p =  0.368}} \\\\\n+Joint test: & \\multicolumn{2}{l}{\\ensuremath{\\chi^{2}( 12) =  11.77}, \\ensuremath{p =  0.464}} & \\multicolumn{4}{l}{\\ensuremath{F( 12,    62) =   1.11}, \\ensuremath{p =  0.369}} \\\\\n N & \\multicolumn{2}{c}{652} & 1,572 & 1,304 & & \\\\\n \\bottomrule"
+  },
+  {
+    "table": "table_bargainingCCEI_M",
+    "exact": true,
+    "whitespace_normalized_equal": true,
+    "numeric_tokens_equal": true,
+    "baseline_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+    "fresh_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16"
+  }
+]

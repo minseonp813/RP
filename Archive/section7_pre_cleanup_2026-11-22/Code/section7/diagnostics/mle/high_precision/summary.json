@@ -1,0 +1,23 @@
+{
+  "definition": "r >= 9990, within 0.1% of the upper bound 10000",
+  "high_member_waves": 507,
+  "high_people": 397,
+  "high_both_waves_people": 110,
+  "high_with_fosd_member_waves": 302,
+  "high_with_fosd_people": 272,
+  "high_without_fosd_member_waves": 205,
+  "high_individual_choices": 9126,
+  "raw_fosd_choices": 1054,
+  "model_grid_fosd_choices": 1070,
+  "raw_fosd_median_payoff_gap_krw": 25.0,
+  "raw_fosd_median_swap_saving_pct": 0.40142308637204915,
+  "raw_fosd_tremble_posterior_gt_half_n": 300,
+  "raw_fosd_also_dominated_on_model_grid_n": 561,
+  "source_sha256": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+  "audit_source_sha256": "43562e287618ba4fd21e21b559e5dd838ebedf5e53777125055c2b53a16fda65",
+  "data_sha256": {
+    "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  }
+}

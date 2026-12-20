@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "checked_input_count": 54,
+  "staged_paths": [
+    "compile.sh",
+    "figures_2025/section7/alpha_alignment_joint.pdf",
+    "figures_2025/section7/parameter_distributions_joint.pdf",
+    "intro_v2.tex",
+    "main_v3.tex",
+    "main_v4.tex",
+    "section7_v2.tex",
+    "section7_v2_appendix.tex",
+    "tables_2025/section7/parameter_summary_joint.tex",
+    "tables_2025/section7/tab_precision_table3_joint_compact.tex",
+    "tables_2025/table_attrition_balance.tex"
+  ],
+  "source_unchanged_by_rename": true
+}

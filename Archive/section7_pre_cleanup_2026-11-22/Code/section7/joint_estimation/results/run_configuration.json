@@ -1,0 +1,126 @@
+{
+  "rho_bounds": [
+    0.005,
+    10.0
+  ],
+  "r_bounds": [
+    0.001,
+    10000.0
+  ],
+  "phi_bounds": [
+    0,
+    1
+  ],
+  "boundary_relative_tolerance": 0.001,
+  "phi_boundary_tolerance": 1e-06,
+  "tremble": 0.02,
+  "quadrature_nodes": 48,
+  "grid_alternatives": 101,
+  "group_noise": "Model-implied from jointly estimated individual precisions and phi; no free group noise",
+  "optimizer": "L-BFGS-B; every unique MM/MLE x phi(0,.5,1,conditional estimate) starting point optimized",
+  "maxiter_per_start": 500,
+  "optimizer_ftol": 1e-13,
+  "optimizer_gtol": 1e-07,
+  "utility_log_rho_derivative_step": 1e-05,
+  "gradient": "Analytic Gaussian probability score and chain rule; central difference only for normalized-utility taste derivative",
+  "conditional_phi_slice_grid_points": 101,
+  "conditional_phi_flat_range_tolerance": 1e-08,
+  "phi_slice_refinement": "If a better fixed-nuisance phi point is found, restart all five parameters; at most six combined phi/stationarity rounds",
+  "phi_slice_refinement_gain_tolerance": 1e-06,
+  "stationarity_refinement_projected_gradient_tolerance": 0.001,
+  "joint_refinement_max_rounds": 6,
+  "sources": {
+    "members_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv",
+      "sha256": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc"
+    },
+    "members_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv",
+      "sha256": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914"
+    },
+    "conditional_phi_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+      "sha256": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15"
+    },
+    "conditional_phi_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+      "sha256": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3"
+    }
+  },
+  "data_sha256": {
+    "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "source_sha256": {
+    "estimate_joint.py": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+    "estimate_model.py": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+    "estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1"
+  },
+  "refinement_source": {
+    "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pre_continuation/results",
+    "configuration": {
+      "rho_bounds": [
+        0.005,
+        10.0
+      ],
+      "r_bounds": [
+        0.001,
+        10000.0
+      ],
+      "phi_bounds": [
+        0,
+        1
+      ],
+      "boundary_relative_tolerance": 0.001,
+      "phi_boundary_tolerance": 1e-06,
+      "tremble": 0.02,
+      "quadrature_nodes": 48,
+      "grid_alternatives": 101,
+      "group_noise": "Model-implied from jointly estimated individual precisions and phi; no free group noise",
+      "optimizer": "L-BFGS-B; every unique MM/MLE x phi(0,.5,1,conditional estimate) starting point optimized",
+      "maxiter_per_start": 500,
+      "optimizer_ftol": 1e-10,
+      "optimizer_gtol": 1e-05,
+      "utility_log_rho_derivative_step": 1e-05,
+      "gradient": "Analytic Gaussian probability score and chain rule; central difference only for normalized-utility taste derivative",
+      "conditional_phi_slice_grid_points": 101,
+      "conditional_phi_flat_range_tolerance": 1e-08,
+      "phi_slice_refinement": "If a better fixed-nuisance phi point is found, restart all five parameters; up to six rounds",
+      "phi_slice_refinement_gain_tolerance": 1e-06,
+      "sources": {
+        "members_mm": {
+          "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv",
+          "sha256": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc"
+        },
+        "members_mle": {
+          "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv",
+          "sha256": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914"
+        },
+        "conditional_phi_mm": {
+          "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+          "sha256": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15"
+        },
+        "conditional_phi_mle": {
+          "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+          "sha256": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3"
+        }
+      },
+      "data_sha256": {
+        "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+        "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+        "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+      },
+      "source_sha256": {
+        "estimate_joint.py": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+        "estimate_model.py": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+        "estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1"
+      }
+    },
+    "sha256": {
+      "run_configuration.json": "59b3d0ee6efde763c09856546e4983a0c91603356b6ce6b7c749651618109d87",
+      "fit_metadata.json": "c4c7dc0786ee927dfc75387d152699d68dbbf074098b763ed7629e77f8660fb0",
+      "checkpoint.jsonl": "bcec6c6fe8a1f3b99bef157a34b64597120fada42fb228b10b10c3bf4c544564"
+    }
+  }
+}

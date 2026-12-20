@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,float,caption}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{1em}
+
+\begin{document}
+\section*{Section 7: Working Outline}
+
+\subsection*{1. Estimated precision and preference aggregation}
+
+Table~\ref{tab:joint_precision_distance} uses precision estimates from the
+joint pair-wave model. Each pair-wave's two tastes,
+two precisions, and transparency are estimated together from the members'
+individual choices and their collective choices. The regression sample,
+controls, fixed effects, and clustering match the current draft.
+
+\textbf{Finding.} Higher estimated precision remains associated with a smaller
+revealed-preference distance. The higher-precision indicator has coefficients
+from $-0.118$ to $-0.072$; a one-standard-deviation increase in the log precision
+ratio has coefficients from $-0.053$ to $-0.033$. All six coefficients are
+significant at the 1\% level under the table's normal-reference convention.
+
+\setcounter{table}{3}
+\begin{table}[H]
+\centering
+\caption{Jointly Estimated Precision and Revealed-Preference Distance}
+\label{tab:joint_precision_distance}
+\resizebox{\textwidth}{!}{%
+% BEGIN GENERATED JOINT-ESTIMATION TABLE 4
+\begin{tabular}{lcccccc}
+\toprule \hline
+Dependent variable: $I_{ig}$ & (1) & (2) & (3) & (4) & (5) & (6) \\
+\multicolumn{7}{l}{\hspace{1em} Mean: 0.5, SD: 0.32} \\ \midrule
+Higher $\hat r_i$ & -0.118$^{**}$ & -0.095$^{**}$ & -0.072$^{**}$ &  &  &  \\
+ & (0.016) & (0.016) & (0.026) &  &  &  \\
+$\log(\hat r_i/\hat r_j)$, standardized &  &  &  & -0.053$^{**}$ & -0.041$^{**}$ & -0.033$^{**}$ \\
+ &  &  &  & (0.007) & (0.007) & (0.011) \\
+$M_{ig}$ & 0.936$^{**}$ & 0.964$^{**}$ & 0.956$^{**}$ & 0.913$^{**}$ & 0.953$^{**}$ & 0.946$^{**}$ \\
+ & (0.046) & (0.050) & (0.081) & (0.047) & (0.049) & (0.082) \\
+\midrule
+N & 2560 & 2560 & 2560 & 2560 & 2560 & 2560 \\
+Within R-squared & 0.294 & 0.313 & 0.251 & 0.287 & 0.307 & 0.249 \\
+Fixed effects & Class & Class & Individual & Class & Class & Individual \\
+Individual and friendship controls &  & X & X &  & X & X \\
+Corner/midpoint share controls &  & X & X &  & X & X \\
+\hline \bottomrule
+\end{tabular}
+% END GENERATED JOINT-ESTIMATION TABLE 4
+}
+\vspace{4pt}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: The dependent variable is actual revealed-preference distance
+$I_{ig}$. Precision is from the five-parameter joint maximum-likelihood
+estimator, using individual and collective choices. All specifications use
+2,560 member-waves in 64 classes and control for the placebo benchmark $M_{ig}$.
+Columns (1)--(3) use $\mathbf{1}[\hat r_i\geq\hat r_j]$, assigning both members
+high in a precision tie. Columns (4)--(6) use $\log(\hat r_i/\hat r_j)$ divided
+by its sample SD across all 2,608 member-waves, before excluding undefined
+distances. Columns (2), (3), (5), and (6) include the original individual and
+friendship controls, missing indicators, and exact corner/midpoint share
+controls; their coefficients are omitted. Fixed effects and within-$R^2$ are
+reported below the estimates. Class-clustered standard errors appear in
+parentheses and condition on the estimated precisions. +, *, and ** denote
+$p<0.10$, $p<0.05$, and $p<0.01$ using a normal reference distribution, as in
+the current Table 4.
+\end{minipage}
+\end{table}
+
+\textbf{Interpretation for the outline.} Because collective choices enter the
+joint estimation, this table describes an in-sample association between
+jointly fitted precision and alignment. Independent validation based solely
+on individual behavior relies on the individual-only estimates.
+
+\clearpage
+\subsection*{2. Revealed-preference alignment and collective weights}
+
+Figure~\ref{fig:joint_alpha_alignment} relates the model-implied collective
+weight to observed revealed-preference alignment. The horizontal axis is
+$\widehat\alpha_{ig}=\widehat r_i^{\widehat\phi}/
+(\widehat r_i^{\widehat\phi}+\widehat r_j^{\widehat\phi})$.
+The two panels show raw alignment, $1-I_{ig}$, and placebo-adjusted alignment,
+$\tfrac{1}{2}-I^*_{ig}$, where $I^*_{ig}=I_{ig}-M_{ig}$.
+
+\setcounter{figure}{1}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{joint_estimation/alpha_alignment/alpha_alignment.pdf}
+\caption{Observed Alignment and Jointly Estimated Collective Weights}
+\label{fig:joint_alpha_alignment}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Points show within-bin means of estimated weight and observed
+alignment in 20 quantile bins of $\widehat\alpha_{ig}$; ties remain together.
+Dashed lines are descriptive linear fits to the underlying 1,786 member-wave
+observations from 893 pair-waves, pooling both members and both waves.
+Gray dotted lines mark a weight and alignment of one-half. Hollow and filled
+red diamonds mark higher- and lower-CCEI mean alignment, respectively,
+using all 2,560 member-waves with defined alignment; CCEI ties count as higher.
+Each diamond lies on the fitted line at its group's mean alignment, with
+horizontal coordinate $(\overline A-\widehat a)/\widehat b$ for fitted
+alignment $\widehat a+\widehat b\,\widehat\alpha_{ig}$.
+These coordinates are alignment-matched weights, rather than the groups'
+mean estimated weights.
+The bins and fits exclude 48 member-waves with undefined alignment and 774
+otherwise-defined member-waves with exactly $\widehat\alpha_{ig}=0.5$.
+This also excludes the equal-precision pair-waves whose transparency is
+unreported, since their weights equal one-half for every $\phi$.
+All observed alignment values enter the bin means and fits, including
+placebo-adjusted values outside $[0,1]$; the displayed vertical axes run from
+zero to one. Weights are calculated from the joint estimates, and alignment
+uses actual observed choices. Both use the same collective choices, so
+the figure describes an in-sample relationship.
+\end{minipage}
+\end{figure}
+
+
+The alignment index compresses differences in collective weights. Consequently, the numerically modest alignment differences documented in Section 5 can correspond to substantial asymmetries in preference aggregation.
+
+\clearpage
+\appendix
+\renewcommand{\thetable}{A\arabic{table}}
+\renewcommand{\thefigure}{A\arabic{figure}}
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\section{Distributions of Joint Parameter Estimates}
+
+Figure~\ref{fig:joint_parameter_distributions} shows the pooled distributions
+from the joint estimation in Section 7.1. Taste $\widehat\rho$ and precision
+$\widehat r$ are member-specific: both members and both waves contribute
+2,608 estimates for each parameter. Transparency $\widehat\phi$ is shared
+by the pair and contributes one observation per pair-wave.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{joint_estimation/table4/appendix/parameter_distributions.pdf}
+\caption{Distributions of Jointly Estimated Taste, Precision, and Transparency}
+\label{fig:joint_parameter_distributions}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Histograms retain the full parameter supports; precision uses
+a logarithmic horizontal axis. Percentages use all 2,608 member-waves for
+$\widehat\rho$ and $\widehat r$, and all 1,304 pair-waves for $\widehat\phi$.
+The 60 unreported transparency estimates (4.6\%) are omitted from the bars,
+so the transparency bars sum to 95.4\%. Dashed lines show the estimation
+bounds: $\rho\in[0.005,10]$, $r\in[0.001,10{,}000]$, and $\phi\in[0,1]$.
+\end{minipage}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Summary of Joint Parameter Estimates}
+\label{tab:joint_parameter_summary}
+\small
+\resizebox{\textwidth}{!}{%
+\input{joint_estimation/table4/appendix/parameter_summary.tex}%
+}
+\vspace{4pt}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Means, standard deviations, and medians use reported estimates.
+Lower and upper columns report the percentage of all member-waves or
+pair-waves at or near the respective estimation bound. Classifications use
+the estimator's saved flags: a 0.1\% relative tolerance for $\rho$ and $r$,
+and an absolute tolerance of $10^{-6}$ for $\phi$.
+\end{minipage}
+\end{table}
+
+The unreported $\widehat\phi$ values occur when the members' fitted precisions
+are equal and the likelihood is flat in $\phi$ holding the other fitted
+parameters fixed. The optimizer's arbitrary value is not treated as a
+reported estimate. The substantial mass at the estimation bounds is retained
+in both the figure and the table. These are distributions of fitted point
+estimates, rather than estimates of the latent population distributions.
+
+\end{document}

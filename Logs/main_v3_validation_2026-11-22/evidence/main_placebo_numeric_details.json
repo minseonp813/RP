@@ -1,0 +1,34 @@
+{
+  "baseline_rows": 3000,
+  "fresh_rows": 1000,
+  "baseline_N": [
+    2512
+  ],
+  "fresh_N": [
+    2560
+  ],
+  "per_specification": [
+    {
+      "specification": 2,
+      "draws": 500,
+      "numeric_max_differences": {
+        "coefficient": 0.0091228701904427,
+        "se": 0.0011468007500841995,
+        "coefficient_M": 0.02135245044680434
+      },
+      "baseline_actual": -0.0772964783422077,
+      "fresh_actual": -0.0810814322837988
+    },
+    {
+      "specification": 3,
+      "draws": 500,
+      "numeric_max_differences": {
+        "coefficient": 0.0,
+        "se": 1.356772178998794e-06,
+        "coefficient_M": 0.0
+      },
+      "baseline_actual": -0.0904579228505191,
+      "fresh_actual": -0.0904579228505219
+    }
+  ]
+}

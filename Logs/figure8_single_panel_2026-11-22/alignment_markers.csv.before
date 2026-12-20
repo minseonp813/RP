@@ -1,0 +1,5 @@
+measure,group,n_members,alignment_mean,alignment_matched_weight
+raw_alignment,Higher CCEI,1459,0.6078014725538213,0.7785434921422117
+raw_alignment,Lower CCEI,1101,0.357145914208878,0.1308855994228087
+adjusted_alignment,Higher CCEI,1459,0.5337224230493922,0.6316914678972528
+adjusted_alignment,Lower CCEI,1101,0.45531242940139566,0.3254878731497785

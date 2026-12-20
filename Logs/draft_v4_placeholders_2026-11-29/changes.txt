@@ -1,0 +1,12 @@
+Filled all nine live XXX tokens in main_v4 and section7_v2; additions/replacements are marked blue.
+1. Ten excluded students: five pairs with duplicate participant identifiers in endline choice records. Evidence: legacy 00_Presets_Panel_Final.R lines145-160 and exact five drop_groups in Code/01_calculate_indices.R lines206-210; raw legacy CSV IDs have72 rather than36 choice rows. Duplicate records do not establish repeat participation.
+2. Survey means, same Figure2 sample: MostlyPartner .120832612368389(n300), Both .000265593615342322(n1722), MostlyMine -.098187313524255(n418).
+3. Table3 SD(ccei_i-ccei_j), n2560: .176303016079286; SD(Ihat_ig) .320896847757585; -.214*SDx/SDy=-.117573, rounds-.118.
+4. Heterogeneity method: existing key chernozhukov2018generic (Chernozhukov et al.,2025). Publisher pages corrected to1121-1164; DOI10.3982/ECTA19303. Bibliography entry markedblue.
+5. Corner/midpoint section reference: sec:main_results.
+6. Added app:joint_mle, verified against estimate_joint.py, estimate_model.py and saved fit metadata; distributions reference app:joint_parameter_estimates.
+7. Added fig:precision_ccei_quantiles and reproducible Code/section7/joint_estimation/plot_precision_ccei.py using saved validated joint fits, without refitting.
+8. Corrected stale precision paragraph: lower-bound7.4003%, upper22.3543%, rather than previous individual-estimator figures. Ten target quantiles become8 tie-preserving groups; means .752198,.858938,.877410,.917979,.950009,.965455,.971541,.956291, n261,261,261,260,261,261,260,783. No monotonicity claimed.
+9. Corrected adjacent statement that precision came from individual choices alone: it is jointly estimated from individual and collective choices.
+Comment-only XXX reminders removed; existing TODOs for unavailable verified18-round instructions and classroom survey table retained.
+Validation: compile succeeded; no live/source or rendered XXX remains; new references resolve. Visual QA pages7,13,28,37,42,75,77 passed. Three old unresolved references and one old citation warning remain unrelated to these changes.

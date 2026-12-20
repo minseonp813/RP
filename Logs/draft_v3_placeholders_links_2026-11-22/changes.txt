@@ -1,0 +1,26 @@
+Updated Overleaf/main_v3.tex and Overleaf/bib.bib; existing unrelated edits preserved.
+All added/replacement manuscript wording and equations are wrapped in \textcolor{red}{...}.
+The new bibliography entry is colored red with an entry-specific bibliography hook, keeping the author metadata parseable.
+
+Filled placeholder:
+- Ten students were excluded because their pairs contained duplicate participant identifiers in the endline choice records.
+- Evidence: Code-Old/Archive/Replication Package_BH/00_Presets_Panel_Final.R, lines 144-160, excludes whole groups with identifiers appearing in more than 36 endline choice rows. Five such IDs map exactly to the five additional excluded pairs in Code/01_calculate_indices.R, lines 206-210. The records establish duplicate IDs, not repeated participation by the same child.
+
+Reference and citation repairs:
+- Three references to the former collective-rationalizability section now target the current Pareto-efficiency section.
+- Defined the figure's risk-aversion measure locally instead of linking to a nonexistent subsection.
+- Corrected placebo panel/column descriptions and removed a reference to a nonexistent separate figure for columns already displayed.
+- Replaced two broken full-CLAN-table references with a red note that the current outputs are pending.
+- Added Rockafellar (1970), Convex Analysis, using publisher metadata: https://press.princeton.edu/books/ebook/9781400873173/convex-analysis-pdf . The citation and bibliography entry render red.
+- Replaced an appendix proof written for an older model with a direct proof of the current Proposition 4. Qualified collective-precision monotonicity to full transparency, where it follows from r_g = r_i + r_j. Removed an unsupported expected-CCEI monotonicity claim tied to the obsolete appendix. Restricted the noiseless Pareto statement to the stated finite feasible set.
+
+User-directed unresolved items:
+- Keep the experimental tasks at 18 rounds.
+- Link to the existing instructions appendix, with a red note requesting the corresponding 18-round slides/scripts. The only available English instructions say 20 rounds and were not inserted or modified.
+- Leave the two CLAN extreme-quintile estimates and their figure/table placeholders missing, in red, as requested. Available archived estimates use a different outcome; no values were substituted.
+
+Layout:
+- Added a page break before the appendix parametric-simulation figure after PDF inspection showed the preceding placebo float pushing it off the page. This clipping also existed in the prior build.
+
+Backups: before/main_v3.tex, before/bib.bib, before/main_v3.pdf.
+Exact change diff: changes.patch.

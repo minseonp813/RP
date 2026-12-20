@@ -1,0 +1,59 @@
+{
+  "before_sha256": {
+    "Overleaf/main_v3.tex": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+    "Overleaf/intro_v2.tex": "0e0ad44acf30d8ac60d94806d0f95fc2dc764b06f4e75ed548af5ee3c56c7877",
+    "Overleaf/tables_2025/table_attrition_balance.tex": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+    "Overleaf/figures_2025/section7/fig_main9_mm.pdf": "8a6e6b0933e006771ca346a59335ff521369f8c33058dc5f1687af12f2ff5d7f",
+    "Overleaf/main_v3.pdf": "1627177f85a17beef467334242e117b17acff15b6fc870129eabf2f244d57e45",
+    "Code/section7/analyze_C.py": "b4c5f91de5d4ed8e19ca88cacae598c3486250b63201c4ebdb72eceab7a117e7",
+    "Code/section7/README.md": "5e30a84da82fe5c5ba1b8ccc7fb0e2171499176253b239b61ee3cec1f8881518",
+    "Code/results/tables/table_attrition_balance.tex": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "Code/results/section7/figures/fig8_mm.pdf": "082c4530bea3da2da54d53a1696817949e5a98cc0e8050607e50f08a2873aef2",
+    "Code/results/section7/output/studyC_by_phi_mm.csv": "53b9a1d28c1815c3d40fb7971d9ef787de9b0da2b83898d77b62b395733100d9",
+    "Code/results/section7/output/studyC_identified_mm.csv": "5921e3bfc067b4c27060f3946c7328b6d06a36bbfc5ea30d08516f99184c032f",
+    "Code/results/section7/output/studyC_slopes_mm.csv": "c4b446033568bbbdb30f9181e78d4b8cd64b9b8a52472cf0bccf07e1bd6be45b",
+    "Code/results/section7/output/studyC_analysis_mm.json": "61a99a7d9e680713a8c748eb50c582c73238a5815141ea320e4dabcd0d0333bc",
+    "Code/results/section7/tables/tab_studyC_ident_mm.tex": "63c7e5fd33ffe8a3baeb71498ef452ad7a4053ff14d9abe173ae3cf8665b1b51",
+    "Code/results/section7/tables/tab_studyC_by_phi_mm.tex": "ea1489aefc503c5cb2a5572227daf2b897dee550c397011b92e03a406cf780a5",
+    "Code/results/section7/figures/fig_C_weight_mm.pdf": "2effbb387cc8828ff5c106f9a82161a17f2e191a1e4a44400a4c6359a10577fe",
+    "Code/results/section7/figures/fig_C_weight_adj_mm.pdf": "8bd638238e1af9359634b87d7dc0df020f012b6daefbb73098035a83378f5c75",
+    "Code/results/section7/figures/fig_C_main_mm.pdf": "c88b6236470400c620d3410762f682bda3d551701a7365eef6b6be40174a983d"
+  },
+  "external_before_sha256": {
+    "main_v3.tex": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+    "intro_v2.tex": "0e0ad44acf30d8ac60d94806d0f95fc2dc764b06f4e75ed548af5ee3c56c7877",
+    "tables_2025/table_attrition_balance.tex": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "tables_2025/section7/tab_precision_table3_mm_compact.tex": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+    "figures_2025/section7/fig_main9_mm.pdf": "8a6e6b0933e006771ca346a59335ff521369f8c33058dc5f1687af12f2ff5d7f",
+    "main_v3.pdf": "1627177f85a17beef467334242e117b17acff15b6fc870129eabf2f244d57e45"
+  },
+  "external_unrelated_sha256": {
+    "notes/260612_note_minseon.md": "aa9a2335a0caa25e380d4bb5e81752168c1a47dd7a4aa2ff2ef2bfb927fad809",
+    "figures_2025/ccei_bargaining_had_individual_low_RA_diff.png": "0485025b8c730b368759ca422b23428b12a44fba17ec49b02ed018962047988e",
+    "figures_2025/ccei_bargaining_whose_suggestion_high_RA_diff.png": "f29bcd5c60b0793ede208de4cbb4c00f956f25ccc5e830ff51db0103bb75f1a1",
+    "figures_2025/ccei_bargaining_whose_suggestion_low_RA_diff.png": "3823bfc93aa58165afe5dc97f685f651f655478d5fa52628932560310f2c4547",
+    "image.png": "f297f14c95eb2c6219cc1ac29c6af7a093eb3046ba18818e58dec526af7c102b",
+    "tables_2025/table_attrition_balance_diagnostics.csv": "ec1c89facd887d2b80307b801f88398b042a369f4b0eadbb53b7b2fbb2a830d2"
+  },
+  "external": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision",
+  "record": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/main_v3_update_2026-11-22",
+  "external_pdf_immediately_before_sync_sha256": "28fcf2fb1bdc5c064298ebda6e4c05e430412425d0b5a108b5558b3365700374",
+  "synced_files": [
+    "main_v3.tex",
+    "intro_v2.tex",
+    "tables_2025/table_attrition_balance.tex",
+    "tables_2025/section7/tab_precision_table3_mm_compact.tex",
+    "figures_2025/section7/fig_main9_mm.pdf",
+    "main_v3.pdf"
+  ],
+  "after_sha256": {
+    "main_v3.tex": "28a64c984f79274e0b89d281ce2d0801be395a5bd493b23a255e930489ba7295",
+    "intro_v2.tex": "30db1a0395263fcb8223975fe97d246bdbad5151bc5ac6e64484c915b8684fd5",
+    "tables_2025/table_attrition_balance.tex": "c6eec9ac591cab729228faf66e631a3ff73afab49e8cd1a8ba5eed2f3aad74b9",
+    "tables_2025/section7/tab_precision_table3_mm_compact.tex": "3cac04b75595c4f7593e6002aad9c4a7fb9cdc1c77809593dfee39ce7affec4d",
+    "figures_2025/section7/fig_main9_mm.pdf": "c826a4a3bd954e53800b2ceea6f833e13868ceff62032067cdaf5bbd93062df4",
+    "main_v3.pdf": "d6977d3901a5d8299f60cd95aff0923adc097358ad8def71148a40cf986d3436"
+  },
+  "external_sync_verified": true
+}

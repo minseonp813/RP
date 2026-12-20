@@ -1,0 +1,514 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{itemsep=3pt,topsep=5pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\argmax}{\operatorname*{arg\,max}}
+\newcommand{\argmin}{\operatorname*{arg\,min}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\title{Estimating Individual Tastes, Individual Precision,\\
+and Deliberation Transparency}
+\author{Section 7: estimation procedure and implementation status}
+\date{22 November 2026}
+
+\begin{document}
+\maketitle
+
+\textbf{The estimation sequence.}
+For each individual and wave, the current estimator uses the 18
+individual choices in two steps: nonlinear least squares (NLLS)
+estimates the taste parameter $\rho$, and simulated moment matching
+(MM) estimates precision $r$, conditional on that taste estimate.
+Thus, NLLS and MM are successive parts of the current procedure.
+An alternative script estimates both parameters jointly by maximum
+likelihood (MLE); those are different individual estimates.
+
+With the individual estimates fixed, the 18 observed collective
+choices can be used to estimate transparency $\phi$. Under the full
+deliberation model, $\phi$ determines both the preference weight and
+the collective implementation noise. There is no additional free
+group-noise parameter. This note makes that restricted model the main
+second-stage specification. Allowing group noise to vary freely is
+an optional relaxation for checking the weight mechanism.
+
+\section{Data, parameters, and units}
+
+Let $i$ index individuals, $g=\{i,j\}$ pairs, $w\in\{0,1\}$ waves,
+and $t=1,\ldots,K$ rounds, where $K=18$. The parameters
+$(\rho_{iw},r_{iw})$ are estimated separately for every individual
+and wave and are constant across that individual-wave's 18 rounds.
+Using those estimates to explain collective choices assumes that the
+same individual tastes and precisions apply in the collective environment.
+
+On a budget with positive intercepts $(a_{iwt,x},a_{iwt,y})$, write
+\begin{equation}
+ x_{iwt}=a_{iwt,x}s_{iwt},\qquad
+ y_{iwt}=a_{iwt,y}(1-s_{iwt}),\qquad s_{iwt}\in[0,1].
+ \label{eq:budget}
+\end{equation}
+The share $s$ is expenditure on the $x$-security as a fraction of the
+budget; it is not the payoff share $x/(x+y)$. The code converts
+intercepts and payoffs from KRW to thousand KRW and records the
+observed share as $\operatorname{clip}(x/a_x,0,1)$.
+
+The empirical inputs, relative to \code{Code/}, are
+\path{data/base_raw.dta}, \path{data/end_raw.dta}, and
+\path{data/panel_individual.dta}. The panel selects the analysis
+sample and supplies pair identities and empirical outcomes. It has
+2,608 individual-waves and 1,304 pair-waves. Each pair-wave has 18
+distinct collective choices. Collective records occur once for each
+member in the raw files, so estimation must deduplicate by pair, wave,
+and round; the two copies are not independent choices.
+
+Throughout, $r$ is \emph{precision}. The utility-error variance is
+$1/r$ and its standard deviation is $r^{-1/2}$. A larger $r$ therefore
+means less noise. The dispersion of observed expenditure shares,
+used below, is a different quantity.
+
+\section{Individual estimation: NLLS taste followed by simulated MM}
+
+\subsection{Step 1: estimate taste from the pattern across budgets}
+
+For equally likely states and unshifted CRRA expected utility, the
+noiseless optimal share on a budget is
+\begin{equation}
+ s^0(\rho;a_x,a_y)
+   =\frac{1}{1+(a_x/a_y)^{\,1-1/\rho}}.
+ \label{eq:ideal}
+\end{equation}
+One taste parameter is fitted to all 18 choices:
+\begin{align}
+ \widehat\rho_{iw}
+ &=\argmin_{\rho\in[0.005,10]}
+     \sum_{t=1}^{K}
+     [s_{iwt}-s^0(\rho;a_{iwt,x},a_{iwt,y})]^2,
+     \label{eq:nlls}\\
+ \operatorname{SSR}_{iw}
+ &=\sum_{t=1}^{K}
+     [s_{iwt}-s^0(\widehat\rho_{iw};a_{iwt,x},a_{iwt,y})]^2.
+\end{align}
+The implementation searches on the log-$\rho$ scale, refines local
+minima, and checks both bounds. It uses observed shares without
+snapping them to a grid.
+
+The residual-dispersion target for the next step is
+\begin{equation}
+ \widehat v_{iw}
+   =\frac{\operatorname{SSR}_{iw}}{K-1}
+   =\frac{\operatorname{SSR}_{iw}}{17}.
+ \label{eq:target}
+\end{equation}
+This is the implemented degrees-of-freedom convention, not a general
+claim of unbiasedness. The ideal share is not generally the conditional
+mean of noisy choices. NLLS here is a specified taste-fitting criterion,
+not a joint likelihood fit of $(\rho,r)$.
+
+\subsection{Step 2: estimate precision from the remaining dispersion}
+
+For precision estimation, each of the member's own observed budgets
+has $J=101$ alternatives:
+\begin{equation}
+ z_{iwt,k}=
+ \left(a_{iwt,x}\frac{k}{100},
+       a_{iwt,y}\left(1-\frac{k}{100}\right)\right),
+ \qquad k=0,\ldots,100.
+ \label{eq:grid}
+\end{equation}
+At candidate precision $r$, simulated choice $b$ selects
+\begin{equation}
+ k^{(b)}_{iwt}(r)=
+ \argmax_k\left\{
+    \widetilde u(z_{iwt,k};\widehat\rho_{iw})
+               +r^{-1/2}\varepsilon^{(b)}_{iwt,k}\right\},
+ \qquad
+ \varepsilon^{(b)}_{iwt,k}\overset{\mathrm{iid}}{\sim}N(0,1).
+ \label{eq:individualru}
+\end{equation}
+Its share is $s^{(b)}_{iwt}(r)=k^{(b)}_{iwt}(r)/100$. Using $B=120$
+replications, the simulated moment is
+\begin{equation}
+ \widehat m_{iw}(r)=\frac{1}{BK}
+   \sum_{b=1}^{B}\sum_{t=1}^{K}
+   \left[s^{(b)}_{iwt}(r)
+         -s^0(\widehat\rho_{iw};a_{iwt,x},a_{iwt,y})\right]^2.
+ \label{eq:moment}
+\end{equation}
+The budgets and $\widehat\rho_{iw}$ are fixed; $\rho$ is not refitted
+within the simulations. The same normal draws are reused across
+candidate $r$ values within an individual-wave.
+
+The program evaluates this moment at 29 log-spaced precisions from
+$10^{-3}$ to $10^4$. It applies a nonincreasing isotonic projection
+to the simulated curve and solves
+\begin{equation}
+ \widehat m^{\,\mathrm{iso}}_{iw}(\widehat r_{iw})
+     =\widehat v_{iw}
+ \label{eq:mm}
+\end{equation}
+by interpolation in log precision. Targets above the moment at the
+lower bound receive $\widehat r=10^{-3}$; targets below the moment at
+the upper bound receive $\widehat r=10^4$. An interior flat block uses
+its low-precision endpoint. The monotonic projection and interpolation
+rule are explicit numerical choices.
+
+The residual share dispersion cannot simply be inverted to get $r$:
+the mapping depends on tastes, budgets, utility normalization, and
+discrete choice. The simulation supplies this mapping. The resulting
+pair $(\widehat\rho,\widehat r)$ uses the same 18 observations sequentially.
+
+\subsection{Utility conventions and what the moment actually measures}
+
+The simulation and likelihood use shifted, normalized CRRA utility:
+\begin{align}
+ f_W(z;\rho)&=\frac12\sum_{h=1}^{2}
+ \begin{cases}
+ (z_h+W)^{1-\rho}/(1-\rho),&\rho\ne1,\\
+ \log(z_h+W),&\rho=1,
+ \end{cases}
+ \qquad W=0.03,\\
+ \widetilde u(z;\rho)&=
+ \frac{f_W(z;\rho)-f_W((0.3,0.3);\rho)}
+      {f_W((3,3);\rho)-f_W((0.3,0.3);\rho)}.
+ \label{eq:utility}
+\end{align}
+The shift makes corner utilities finite. The normalization fixes
+$\widetilde u((0.3,0.3);\rho)=0$ and
+$\widetilde u((3,3);\rho)=1$, setting the scale of precision and of
+the utilities pooled across members. Under a change $u'=a u+b$,
+$a>0$, equivalent individual choice probabilities require
+$r'=r/a^2$.
+
+The current implementation combines an \emph{unshifted} NLLS ideal
+share with \emph{shifted} utility in the simulated choices. Therefore
+\eqref{eq:moment} includes shift and grid discrepancies as well as
+random-choice dispersion; it need not vanish in the noiseless limit.
+Also, the observed target is $\operatorname{SSR}/17$, while the
+simulated moment is an average over $BK$ choices. These describe the
+actual implementation, not two identical sample-variance estimators.
+
+The individual MM simulation has no uniform tremble component.
+The alternative member MLE, the collective likelihood below, and the
+collective simulation for Figure 8 include a 2\% uniform tremble.
+These conventions should be recorded and their sensitivity assessed.
+The current MM implementation reconstructs the written design;
+the original MM estimation source was not supplied.
+
+\section{Full-model collective noise is determined, not freely estimated}
+
+Suppress the wave and round indices for this derivation.
+Member $m\in\{i,j\}$ communicates an evaluation
+\begin{equation}
+ v_m(z)=\widetilde u(z;\rho_m)+\eta_m(z),\qquad
+ \eta_m(z)=r_m^{-1/2}\varepsilon_m(z).
+\end{equation}
+The pair pools evaluations with weights $\omega_m=r_m^\phi$.
+Dividing the pooled evaluation by $\omega_i+\omega_j$, which does
+not change its maximizer, gives
+\begin{equation}
+ \alpha(\phi)\widetilde u(z;\rho_i)
+   +[1-\alpha(\phi)]\widetilde u(z;\rho_j)+\eta_g(z),
+ \qquad
+ \alpha(\phi)=\frac{r_i^\phi}{r_i^\phi+r_j^\phi},
+ \label{eq:weight}
+\end{equation}
+where the collective error is
+\begin{equation}
+ \eta_g(z)=\alpha(\phi)\eta_i(z)
+              +[1-\alpha(\phi)]\eta_j(z).
+ \label{eq:error}
+\end{equation}
+Thus, the \emph{error itself} is a convex combination of individual
+errors. With independent, unit-variance individual disturbances,
+\begin{equation}
+ \operatorname{Var}(\eta_g)
+   =\frac{\alpha(\phi)^2}{r_i}
+      +\frac{[1-\alpha(\phi)]^2}{r_j}
+   =\frac{1}{r_g(\phi)}.
+ \label{eq:variance}
+\end{equation}
+The variance uses \emph{squared} weights. It is not the convex
+combination $\alpha/r_i+(1-\alpha)/r_j$, and the standard deviation
+is not $\alpha/\sqrt{r_i}+(1-\alpha)/\sqrt{r_j}$.
+Substitution yields
+\begin{equation}
+ r_g(\phi)=
+ \frac{(r_i^\phi+r_j^\phi)^2}
+      {r_i^{2\phi-1}+r_j^{2\phi-1}}.
+ \label{eq:structuralprecision}
+\end{equation}
+With independent normal individual disturbances,
+$\eta_g=r_g(\phi)^{-1/2}\varepsilon_g$ with
+$\varepsilon_g\sim N(0,1)$. Independence across alternatives and
+rounds is retained. Correlated individual errors or extra group
+implementation noise would change \eqref{eq:variance}; they are
+additional assumptions, not part of this baseline.
+
+At $\phi=0$, $\alpha=1/2$ and
+$r_g=4r_ir_j/(r_i+r_j)$. At $\phi=1$,
+$\alpha=r_i/(r_i+r_j)$ and $r_g=r_i+r_j$.
+Hence, once $(\widehat\rho_i,\widehat r_i,
+\widehat\rho_j,\widehat r_j)$ are fixed, \textbf{only $\phi$ remains
+to be fitted from the collective choices in the full model}.
+Different pairs still have different collective noise because
+their individual precisions differ.
+
+\section{Estimate transparency from observed collective choices}
+
+\subsection{Conditional choice probabilities and likelihood}
+
+On each observed collective budget, construct the same 101-point
+grid $z_{gwt,k}$ and set
+\begin{align}
+ U_{gwt,k}(\phi)
+ &=\alpha_{gw}(\phi)\widetilde u(z_{gwt,k};\widehat\rho_{iw})
+   +[1-\alpha_{gw}(\phi)]
+                   \widetilde u(z_{gwt,k};\widehat\rho_{jw}),\\
+ \alpha_{gw}(\phi)
+ &=\frac{\widehat r_{iw}^{\,\phi}}
+         {\widehat r_{iw}^{\,\phi}+\widehat r_{jw}^{\,\phi}},\\
+ R_{gw}(\phi)
+ &=\frac{(\widehat r_{iw}^{\,\phi}+\widehat r_{jw}^{\,\phi})^2}
+         {\widehat r_{iw}^{\,2\phi-1}
+                       +\widehat r_{jw}^{\,2\phi-1}}.
+\end{align}
+Here $R_{gw}(\phi)$ is the fitted model's collective precision,
+not an extra parameter. For a chosen grid index $k$, the independent
+normal random-utility probability is
+\begin{equation}
+ p^{\mathrm{RU}}_{gwt,k}(\phi)=
+ \int_{-\infty}^{\infty}
+ \varphi(z)\prod_{\ell\ne k}
+ \Phi\!\left(z+\sqrt{R_{gw}(\phi)}
+          [U_{gwt,k}(\phi)-U_{gwt,\ell}(\phi)]\right)\,dz,
+ \label{eq:prob}
+\end{equation}
+where $\varphi$ and $\Phi$ are the standard normal density and
+distribution function. Existing likelihood code uses 48-node
+Gauss--Hermite quadrature and maps each observed collective share
+to its nearest grid index.
+
+For the fixed tremble probability $\tau=0.02$ used by that code,
+\begin{equation}
+ p_{gwt,k}(\phi)
+   =(1-\tau)p^{\mathrm{RU}}_{gwt,k}(\phi)+\frac{\tau}{101}.
+ \label{eq:tremble}
+\end{equation}
+The convex-combination derivation describes the Gaussian evaluation
+error. The uniform tremble is a separate choice-probability mixture;
+it is not obtained by aggregating the individual errors.
+Setting $\tau=0$ gives the strictly Gaussian baseline; $\tau=0.02$
+retains the existing likelihood convention as a robustness addition.
+Conditional on estimated individual parameters and observed budgets,
+\begin{equation}
+ \ell_{gw}(\phi)=
+       \sum_{t=1}^{18}\log p_{gwt,k_{gwt}}(\phi).
+ \label{eq:ll}
+\end{equation}
+This uses the actual collective choices. The individual parameters
+are not re-estimated using those choices.
+
+\subsection{Why likelihood remains available with NLLS/MM inputs}
+
+The collective likelihood follows from the assumed evaluation errors,
+not from the method used to estimate the individual parameters.
+Both MLE and NLLS/MM individual estimates can therefore be held fixed
+in \eqref{eq:prob}--\eqref{eq:ll}.
+An alternative NLLS criterion could minimize
+\begin{equation}
+ \sum_{t=1}^{18}
+ \left[s^{\mathrm{obs}}_{gwt}
+       -\sum_{k=0}^{100}\frac{k}{100}p_{gwt,k}(\phi)\right]^2.
+\end{equation}
+This fits the model's \emph{expected} collective share, incorporating
+its noise. It still requires choice probabilities or simulation and
+uses less distributional information than the likelihood.
+Fitting only the noiseless preferred share would drop the collective
+noise channel, even though that channel also varies with $\phi$.
+The implemented pair-wave estimator uses conditional likelihood.
+
+\subsection{Common or group-specific transparency}
+
+Three specifications are possible:
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*]
+\item \textbf{Common $\phi$ across pairs and waves:}
+\begin{equation}
+ \widehat\phi=\argmax_{\phi\in[0,1]}
+                     \sum_{g,w}\ell_{gw}(\phi).
+ \label{eq:common}
+\end{equation}
+One parameter fits all 1,304 pair-waves. Both the weight and collective
+noise vary across pairs through the individual estimates.
+A common $\phi$ can instead be estimated separately for each wave.
+
+\item \textbf{Separate $\phi_{gw}$ for each pair-wave:}
+\begin{equation}
+ \widehat\phi_{gw}=\argmax_{\phi\in[0,1]}\ell_{gw}(\phi).
+ \label{eq:separate}
+\end{equation}
+Each pair-wave's 18 collective choices fit one additional parameter.
+For each candidate $\phi$, recompute \emph{both} $\alpha_{gw}(\phi)$
+and $R_{gw}(\phi)$; holding collective noise fixed would fit another
+specification.
+
+\item \textbf{Stable pair-specific $\phi_g$ across both waves:}
+\begin{equation}
+ \widehat\phi_g=\argmax_{\phi\in[0,1]}
+                         \sum_{w=0}^{1}\ell_{gw}(\phi).
+ \label{eq:twowave}
+\end{equation}
+This combines 36 collective choices for the same pair and assumes
+its transparency is stable across waves. Individual tastes and
+precisions can still vary by wave, so the fitted weight and collective
+precision need not be stable.
+\end{enumerate}
+
+A numerical implementation should evaluate the entire one-dimensional
+likelihood profile, refine candidate local maxima, and check the
+boundaries. A pooled common-$\phi$ estimate is not generally the
+average of heterogeneous group-specific estimates.
+
+\subsection{Identification and uncertainty}
+
+The weight restriction implies
+\begin{equation}
+ \log\frac{\alpha_{gw}(\phi)}{1-\alpha_{gw}(\phi)}
+   =\phi\log\frac{\widehat r_{iw}}{\widehat r_{jw}}.
+ \label{eq:odds}
+\end{equation}
+If $\widehat r_{iw}=\widehat r_{jw}=r$, then $\alpha=1/2$ and
+$R_{gw}=2r$ for every $\phi$. The full likelihood is flat in $\phi$,
+regardless of taste differences. Such pairs do not identify
+transparency. Similar precisions weaken identification.
+
+Equal tastes require a different qualification. If the normalized
+utilities coincide, their weighted average does not depend on
+$\alpha$. However, when the individual precisions differ,
+$R_{gw}(\phi)$ can still identify $\phi$ through collective noise
+under the full model. This is information from the imposed
+noise-aggregation mechanism, not from whose tastes the group follows.
+If collective precision is left free, equal tastes instead make
+$\phi$ unidentified.
+
+With only 18 collective choices, profiles can be broad, multimodal,
+or maximized at a boundary. Report profiles, all maximizers when
+necessary, boundary and flat-profile flags, implied weights, and
+implied collective precisions. A flat profile's first grid point
+must not be interpreted as an estimate of zero transparency.
+Direct likelihood estimation is preferable to mechanically dividing
+a freely estimated log weight ratio by
+$\log(\widehat r_i/\widehat r_j)$, which is unstable near equal
+precisions and ignores \eqref{eq:structuralprecision}.
+
+Inference conditional on the individual estimates omits first-stage
+uncertainty. For the complete two-step estimator, a bootstrap should
+refit $(\rho,r)$ as well as $\phi$ and preserve repeated waves and
+the relevant dependence structure, including class-level dependence
+when following the paper's clustering. Conditional parametric
+bootstrap and simulation-based coverage checks are useful for
+the short pair-wave fits. Standard likelihood-ratio approximations
+require care at boundaries and under weak identification.
+
+\section{Optional diagnostic: allow collective noise to be free}
+
+To examine the weight restriction separately, replace
+$R_{gw}(\phi)$ in \eqref{eq:prob} with a free pair-wave precision
+$q_{gw}>0$. Write the resulting log-likelihood as
+$\ell_{gw}(\phi,q)$ and profile it:
+\begin{equation}
+ h_{gw}(\phi)=\max_{q\in\mathcal Q}\ell_{gw}(\phi,q),
+ \qquad \mathcal Q=[10^{-3},10^4].
+\end{equation}
+The historical numerical bounds $\mathcal Q$ are implementation
+choices, not theoretical limits on group precision. For example,
+the full model permits $R_{gw}(1)=\widehat r_i+\widehat r_j$,
+which can exceed $10^4$.
+
+A common transparency then maximizes $\sum_{g,w}h_{gw}(\phi)$;
+a separate pair-wave transparency maximizes $h_{gw}(\phi)$.
+In the latter case 18 choices fit two parameters, $(\phi_{gw},q_{gw})$,
+instead of one. Optimizing $q$ at each $\phi$ is the meaning of
+profile likelihood here.
+
+This is a relaxation of the baseline. It keeps
+\eqref{eq:weight} but drops \eqref{eq:structuralprecision}, removing
+the latter as an identifying restriction. It can reveal whether
+a fit relies on the model's noise mechanism, but is not necessary
+when imposing the full model. Free noise for every short pair-wave
+can also introduce finite-sample nuisance-parameter bias.
+
+\clearpage
+\section{Implementation status and relation to Table 4 and Figure 8}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.28\textwidth}
+                               >{\raggedright\arraybackslash}X@{}}
+\toprule
+File & Role\\
+\midrule
+\path{Code/section7/estimate_mm_reconstructed.py}
+ & Current NLLS taste and simulated-MM precision estimator. Writes
+   \path{Code/results/section7/estimation/member_estimates_mm.csv}.\\[5pt]
+\path{Code/section7/estimate_model.py}
+ & Alternative joint individual MLE; then a pooled collective-choice
+   $\phi$ with model-implied noise, and free pair-wave $(\alpha,r_g)$ fits.\\[5pt]
+\path{Code/section7/estimate_pair_phi.py}
+ & Direct pair-wave conditional MLE of $\phi\in[0,1]$, separately
+   using current MM and refined individual MLE inputs. Both collective
+   weights and noise are model-implied.\\[5pt]
+\path{section7_simulation_code/estimate_phi_profile.py}
+ & Historical common-$\phi$, free-noise profile estimator using
+   MLE individual estimates. It is outside the current helper folder
+   and is not a stage of the current launcher.\\[5pt]
+\path{Code/10_Section7.py}
+ & Launcher. \code{estimate-mle --individual-only} fits individual
+   parameters; \code{estimate-pair-phi} fits collective transparency
+   from either member-estimate file.\\
+\bottomrule
+\end{tabularx}
+\caption{Implementation map. Paths are relative to the RP project root.}
+\end{table}
+
+The historical direct-likelihood outputs in
+\path{section7_simulation_code/estimation/} use the older individual
+MLE estimates and search over $[0,2]$, rather than the manuscript's
+$[0,1]$. Both full-sample pooled variants select 2, the upper search bound.
+These results were not used as the paper's current transparency
+estimate. Boundary results diagnose a particular specification and
+search domain; they do not establish an unbounded likelihood or
+make estimation of transparency impossible.
+
+The current Figure 8(a) calibrates a common transparency by matching
+simulated and empirical mean revealed-preference alignment. The
+completed MM-based simulation gives $\phi\simeq0.294$ and a mean
+weight of about $0.644$ on the higher-CCEI member. This is a
+simulation moment calibration, not the collective-choice MLE in
+\eqref{eq:common} and not a distribution of fitted $\phi_g$.
+Table 4 uses the individual precision estimates in regressions
+and does not require $\phi$.
+
+The new pair-wave estimator loads each member file, joins both
+members to the 18 distinct observed collective choices, and fits
+\eqref{eq:separate} for all 1,304 pair-waves. It evaluates 201 values
+on $[0,1]$, refines the grid's local maxima, and retains the grid
+and endpoints as candidates. It exports fitted weights, collective
+precisions, full sampled likelihood profiles, conditional LR support
+components, and identification flags. Flat profiles have a missing
+$\widehat\phi$, not an arbitrary zero. Support components are detected
+at the grid resolution and refined crossings; this is not a proof
+that no narrower unsampled feature exists.
+
+Results are stored under \path{Code/results/section7/pair_phi/},
+separately for \code{mm} and \code{mle}; plots and summary statistics
+are under \path{Code/section7/diagnostics/pair_phi/}.
+Individual parameters and the manuscript's existing simulation
+calibration are not changed by this conditional estimation.
+
+\end{document}

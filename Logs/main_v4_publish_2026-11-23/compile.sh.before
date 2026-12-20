@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+rp_source_dir="$PWD"
+rp_build_dir="$(mktemp -d /private/tmp/rp-draft.XXXXXX)"
+trap 'rm -rf "$rp_build_dir"' EXIT
+
+# Keep partial auxiliary files and PDFs away from the editor's working files.
+for rp_input in "$rp_source_dir"/*; do
+  case "$rp_input" in "$rp_source_dir"/main_v3.*) continue ;; esac
+  ln -s "$rp_input" "$rp_build_dir/"
+done
+cp main_v3.tex "$rp_build_dir/"
+
+# The installed universal Biber fails to extract its native executable.
+lipo "$(command -v biber)" -thin "$(uname -m)" -output "$rp_build_dir/biber"
+
+cd -- "$rp_build_dir"
+latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error \
+  -e "\$biber = '\"$rp_build_dir/biber\" %O %S';" main_v3.tex "$@"
+
+# Publish complete files only after every compilation pass succeeds.
+for rp_output in main_v3.{aux,out,bcf,bbl,blg,run.xml,log,pdf}; do
+  cp "$rp_output" "$rp_source_dir/.$rp_output.tmp"
+  mv -f "$rp_source_dir/.$rp_output.tmp" "$rp_source_dir/$rp_output"
+done

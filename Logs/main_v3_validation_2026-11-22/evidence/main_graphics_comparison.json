@@ -1,0 +1,270 @@
+[
+  {
+    "asset": "ccei_IminusM_by_higher_ccei_bar.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": true,
+    "baseline_shape": [
+      1500,
+      1800,
+      3
+    ],
+    "fresh_shape": [
+      1500,
+      1800,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "ccei_IminusM_by_higher_ccei_cdf.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "baseline_shape": [
+      1500,
+      1800,
+      3
+    ],
+    "fresh_shape": [
+      1500,
+      1800,
+      3
+    ],
+    "pixels_different": 7792,
+    "fraction_pixels_different": 0.002885925925925926,
+    "pixel_equal": false,
+    "difference_bbox": [
+      574,
+      22,
+      1601,
+      1284
+    ]
+  },
+  {
+    "asset": "figure4_placebo_col2.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": false,
+    "baseline_pdf_text": "Actual = -0.077\n\n16\n\nPercent\n\n12\n\n8\n\n4\n\n0\n\n-0.08\n\n-0.04\n\n0.00\n\nCoefficient on Higher CCEI\n\n0.04\n\n\f",
+    "fresh_pdf_text": "15\n\nActual = -0.081\n\nPercent\n\n10\n\n5\n\n0\n\n-0.05\n\n0.00\n\nCoefficient on Higher CCEI\n\n0.05\n\n\f",
+    "baseline_shape": [
+      675,
+      900,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      900,
+      3
+    ],
+    "pixels_different": 34791,
+    "fraction_pixels_different": 0.05726913580246914,
+    "pixel_equal": false,
+    "difference_bbox": [
+      60,
+      21,
+      813,
+      607
+    ]
+  },
+  {
+    "asset": "figure4_placebo_col3.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      675,
+      900,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      900,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "ccei_bargaining_whose_suggestion.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": true,
+    "baseline_shape": [
+      1500,
+      2100,
+      3
+    ],
+    "fresh_shape": [
+      1500,
+      2100,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "ccei_bargaining_had_individual_high.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": true,
+    "baseline_shape": [
+      1500,
+      2100,
+      3
+    ],
+    "fresh_shape": [
+      1500,
+      2100,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/joint_outcome_quadrants.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      944,
+      1050,
+      3
+    ],
+    "fresh_shape": [
+      944,
+      1050,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/group_ccei_bar.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      675,
+      750,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      750,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/group_ccei_cdf.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      675,
+      750,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      750,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/group_ceiv_bar.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      675,
+      750,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      750,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/group_ceiv_cdf.pdf",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": false,
+    "pdf_text_equal": true,
+    "baseline_shape": [
+      675,
+      750,
+      3
+    ],
+    "fresh_shape": [
+      675,
+      750,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/figure8_lpm_ame_maximum.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": true,
+    "baseline_shape": [
+      1050,
+      1650,
+      3
+    ],
+    "fresh_shape": [
+      1050,
+      1650,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  },
+  {
+    "asset": "collective_rationality/figure8_lpm_ame_minimum.png",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "byte_equal": true,
+    "baseline_shape": [
+      1050,
+      1650,
+      3
+    ],
+    "fresh_shape": [
+      1050,
+      1650,
+      3
+    ],
+    "pixels_different": 0,
+    "fraction_pixels_different": 0.0,
+    "pixel_equal": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "n_members": 2608,
+  "n_individual_choices": 46944,
+  "converged": 2608,
+  "same_member_wave_keys_as_mm": true,
+  "mm_source_unchanged": true,
+  "n_initial_fits_beaten_by_mm_point": 26,
+  "n_improved_over_initial_by_more_than_001": 65,
+  "min_loglik_gain_over_initial": 0.0,
+  "min_loglik_gain_over_mm_point": -8.44124770082999e-10,
+  "spearman_rho_mm_mle": 0.8045075833571836,
+  "spearman_r_mm_mle": 0.7568742879419765,
+  "quadrature_check_n": 9,
+  "quadrature_check_max_abs_loglik_change_48_to_192": 0.007704223343267813,
+  "quadrature_check_note": "Selected reevaluations at fitted parameters, not refits or full-sample validation at higher node counts."
+}

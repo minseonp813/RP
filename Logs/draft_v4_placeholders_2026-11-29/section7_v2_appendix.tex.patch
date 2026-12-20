@@ -1,0 +1,71 @@
+--- section7_v2_appendix.tex
++++ section7_v2_appendix.tex
+@@ -40,6 +40,41 @@
+ in $A^t$ can weakly raise both members' utilities and strictly raise
+ at least one: it would strictly raise their weighted sum. Thus the
+ noiseless collective choice is Pareto efficient within $A^t$.
++
++\clearpage
++\subsection{\textcolor{blue}{Joint Maximum-Likelihood Estimation}}
++\label{app:joint_mle}
++
++\textcolor{blue}{For each pair and wave, we jointly estimate the five parameters
++$(\rho_i,r_i,\rho_j,r_j,\phi)$ using 54 observed choices: 18 individual
++choices from each member and 18 collective choices. The collective utility
++weight and precision are implied by $(r_i,r_j,\phi)$ as in
++Proposition~\ref{prop:deliberation}; there is no separate collective-noise
++parameter. Each budget line is represented by 101 equally spaced expenditure
++shares, and the observed share is rounded to the nearest grid point.
++Expected utility averages CRRA utility across the two equally likely payoffs.
++Payoffs, measured in thousands of won, are shifted upward by $0.03$ before
++applying CRRA, with logarithmic utility at $\rho=1$. Utility is normalized
++to zero at $(0.3,0.3)$ and one at $(3,3)$.}
++
++\textcolor{blue}{The likelihood uses independent Gaussian utility disturbances
++across alternatives and rounds. Each choice probability mixes the Gaussian
++random-utility probability with a $0.02$ probability of uniform choice over
++the 101 alternatives. The Gaussian probabilities are evaluated by 48-node
++Gauss--Hermite quadrature. We sum the log probabilities of all 54 choices
++and impose $\rho_m\in[0.005,10]$, $r_m\in[0.001,10{,}000]$, and
++$\phi\in[0,1]$.}
++
++\textcolor{blue}{Optimization uses L-BFGS-B, with taste and precision parameters
++in logarithms. Multiple starts combine the moment-matching and
++individual-choice maximum-likelihood estimates with transparency values
++$0$, $0.5$, $1$, and the corresponding conditional estimates; we retain the
++best candidate found. At the fitted member parameters, a 101-point
++fixed-nuisance check over $\phi$ can trigger further joint optimization.
++This check does not reoptimize nuisance parameters at every transparency
++value and is not a profile likelihood. When fitted member precisions are
++equal, this likelihood is flat in $\phi$; those transparency values are
++unreported, while their implied collective weights remain one-half.}
+ 
+ \clearpage
+ \subsection{Distributions of Joint Parameter Estimates}
+@@ -96,3 +131,26 @@
+ are reported; the fixed-nuisance likelihood check is not a profile
+ likelihood that reoptimizes the remaining parameters.
+ \clearpage
++
++\subsection{\textcolor{blue}{Estimated Precision and Individual CCEI}}
++\label{app:precision_ccei}
++
++\begin{figure}[H]
++\centering
++\singlespacing
++\caption{\textcolor{blue}{Estimated Precision and Individual CCEI}}
++\label{fig:precision_ccei_quantiles}
++\includegraphics[width=0.85\textwidth]{figures_2025/section7/precision_ccei_quantiles_joint.pdf}
++\begin{minipage}{\textwidth}
++\footnotesize
++\textcolor{blue}{\emph{Notes}: The figure pools 2,608 member-wave observations
++and reports mean individual CCEI by empirical quantile group of jointly
++estimated precision. Cutpoints target ten equally sized groups, keeping
++identical precision values together. Ties at the upper bound combine the
++top three deciles into one group, leaving eight groups. The horizontal
++labels give the percentile ranges. Precision uses individual and collective
++choices in the joint likelihood; CCEI uses individual choices. The comparison
++is descriptive.}
++\end{minipage}
++\end{figure}
++\clearpage

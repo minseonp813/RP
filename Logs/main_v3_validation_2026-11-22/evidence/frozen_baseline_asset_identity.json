@@ -1,0 +1,37 @@
+[
+  {
+    "relative": "main_v3.tex",
+    "baseline_exists": true,
+    "baseline_sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+    "production_sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+    "identical": true
+  },
+  {
+    "relative": "tables_2025/table_attrition_balance.tex",
+    "baseline_exists": true,
+    "baseline_sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "production_sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+    "identical": true
+  },
+  {
+    "relative": "tables_2025/table_bargainingCCEI_M.tex",
+    "baseline_exists": true,
+    "baseline_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+    "production_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+    "identical": true
+  },
+  {
+    "relative": "tables_2025/section7/tab_precision_table3_mm_compact.tex",
+    "baseline_exists": true,
+    "baseline_sha256": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+    "production_sha256": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+    "identical": true
+  },
+  {
+    "relative": "figures_2025/Ihat_rho0.3and0.7_gi30_gj30_gg30_L200_n50_B100.png",
+    "baseline_exists": true,
+    "baseline_sha256": "f254ee8f46c42195dd46c77a569bca1e07731a37114c0b9da481705a481c1869",
+    "production_sha256": "f254ee8f46c42195dd46c77a569bca1e07731a37114c0b9da481705a481c1869",
+    "identical": true
+  }
+]

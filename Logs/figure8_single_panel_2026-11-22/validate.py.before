@@ -1,0 +1,328 @@
+"""Audit saved joint fits and current paper outputs without re-estimation."""
+
+from datetime import datetime, timezone
+import hashlib
+import json
+from pathlib import Path
+import sys
+import time
+import traceback
+
+import numpy as np
+import pandas as pd
+from scipy.special import expit, log_ndtr, logsumexp
+
+from plot_diagnostics import load_results, read_csv, summarize_parameters
+import estimate_joint as joint
+
+
+DIRECTORY = Path(__file__).resolve().parent
+CODE = DIRECTORY.parents[1]
+BASELINE = CODE.parent / "Logs/section7_cleanup_2026-11-22/baseline.json"
+REPORT = DIRECTORY / "validation/validation.json"
+TOLERANCES = {"likelihood_absolute": 1e-7, "numeric_absolute": 1e-10,
+              "numeric_relative": 1e-10, "gradient_absolute": 1e-6,
+              "projected_stationarity": 1e-3, "candidate_equivalence": 1e-8}
+
+
+def sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def close(actual, expected, atol=1e-10):
+    return bool(np.allclose(np.asarray(actual, dtype=float),
+                           np.asarray(expected, dtype=float),
+                           rtol=1e-10, atol=atol, equal_nan=True))
+
+
+def audit(report):
+    def check(name, passed):
+        report["checks"][name] = bool(passed)
+
+    pairs, members, metadata = load_results()
+    baseline = json.loads(BASELINE.read_text())
+    report["baseline_sha256"] = sha256(BASELINE)
+    report["source_sha256"] = {
+        str(path.relative_to(CODE)): sha256(path) for path in
+        (Path(__file__), DIRECTORY / "estimate_joint.py", CODE / "section7/estimate_model.py",
+         CODE / "section7/estimate_pair_phi.py", DIRECTORY / "plot_diagnostics.py",
+         DIRECTORY / "plot_alpha_alignment.py", DIRECTORY / "table4/build_parameter_appendix.py")}
+    for name, expected in metadata["source_sha256"].items():
+        path = DIRECTORY / name if name == "estimate_joint.py" else DIRECTORY.parent / name
+        check("recorded_numerical_source:" + name, sha256(path) == expected)
+    for name, expected in metadata["data_sha256"].items():
+        check("canonical_data:" + name, sha256(CODE / "data" / name) == expected)
+    for item in baseline["files"]["canonical_data"]:
+        path = CODE / "data" / Path(item["path"]).name
+        check("frozen_canonical_data:" + path.name, sha256(path) == item["sha256"])
+    for name, expected in metadata["output_sha256"].items():
+        check("fit_output:" + name, sha256(DIRECTORY / "results" / name) == expected)
+
+    raw, canonical = joint.em.load_data()
+    panel = pd.read_stata(CODE / "data/panel_individual.dta", convert_categoricals=False)
+    panel["id"], panel["t"] = panel.id.astype(str), panel.post
+    matched = members.merge(canonical, on=["id", "t"], how="outer",
+                            suffixes=("", "_canonical"), indicator=True,
+                            validate="one_to_one")
+    check("canonical_member_coverage", len(matched) == 2608 and matched._merge.eq("both").all())
+    for column in ("I_ccei", "M_ccei", "Istar_ccei", "ccei_i", "ccei_j"):
+        check("canonical_member:" + column, close(matched[column], matched[column + "_canonical"]))
+    for column in ("group_id", "partner_id"):
+        check("canonical_member:" + column,
+              matched[column].astype(str).eq(matched[column + "_canonical"].astype(str)).all())
+    collective = raw.loc[raw.game_type == 2]
+    keys = ["group_id", "t", "round_number"]
+    check("collective_copies_agree", collective.groupby(keys).size().eq(2).all()
+          and collective.groupby(keys)[["coord_x", "coord_y", "intercept_x", "intercept_y", "idx"]]
+          .nunique().eq(1).all().all())
+    individual = {(row_id, wave): frame.sort_values("round_number")
+                  for (row_id, wave), frame in raw.loc[raw.game_type == 1].groupby(["id", "t"])}
+    groups = {(group_id, wave): frame.sort_values("round_number")
+              for (group_id, wave), frame in collective.drop_duplicates(keys).groupby(["group_id", "t"])}
+    check("choice_coverage", len(individual) == 2608 and len(groups) == 1304
+          and all(len(frame) == frame.round_number.nunique() == 18
+                  for frame in [*individual.values(), *groups.values()]))
+
+    nodes, weights = np.polynomial.hermite.hermgauss(metadata["quadrature_nodes"])
+    shares = np.linspace(0, 1, metadata["grid_alternatives"])
+
+    def likelihood(utility, chosen, precision):
+        gaps = utility[np.arange(len(chosen)), chosen, None] - utility
+        z = np.sqrt(2) * nodes[None, :, None] + np.sqrt(precision) * gaps[:, None, :]
+        integrand = log_ndtr(z)
+        integrand[np.arange(len(chosen)), :, chosen] = 0
+        probabilities = logsumexp(integrand.sum(axis=2)
+                                  + np.log(weights / np.sqrt(np.pi))[None, :], axis=1)
+        return np.logaddexp(np.log1p(-metadata["tremble"]) + probabilities,
+                            np.log(metadata["tremble"] / len(shares))).sum()
+
+    def array(frame):
+        budgets = frame[["ax", "ay"]].to_numpy()
+        payoffs = np.stack([budgets[:, 0, None] * shares,
+                            budgets[:, 1, None] * (1 - shares)], axis=-1)
+        return budgets, frame.idx.to_numpy(), payoffs
+
+    errors = {"likelihood_components": 0., "likelihood_total": 0., "projected_gradient": 0.}
+    projected = []
+    for row in pairs.itertuples(index=False):
+        bi, ii, xi = array(individual[(row.id_i, row.t)])
+        bj, ij, xj = array(individual[(row.id_j, row.t)])
+        bg, ig, xg = array(groups[(row.group_id, row.t)])
+        alpha = expit(row.phi_optimizer * np.log(row.r_i / row.r_j))
+        precision = 1 / (alpha**2 / row.r_i + (1 - alpha)**2 / row.r_j)
+        # The independent probability integral shares only the documented utility.
+        ug = alpha * joint.em.utility(xg, row.rho_i) + (1 - alpha) * joint.em.utility(xg, row.rho_j)
+        components = np.array([likelihood(joint.em.utility(xi, row.rho_i), ii, row.r_i),
+                               likelihood(joint.em.utility(xj, row.rho_j), ij, row.r_j),
+                               likelihood(ug, ig, precision)])
+        errors["likelihood_components"] = max(errors["likelihood_components"],
+            float(np.abs(components - [row.loglik_i, row.loglik_j, row.loglik_group]).max()))
+        errors["likelihood_total"] = max(errors["likelihood_total"], abs(float(components.sum()) - row.loglik_total))
+        model = joint.JointLikelihood({"budgets_i": bi, "indices_i": ii,
+                                       "budgets_j": bj, "indices_j": ij,
+                                       "budgets": bg, "indices": ig})
+        theta = np.r_[np.log([row.rho_i, row.r_i, row.rho_j, row.r_j]), row.phi_optimizer]
+        score = model.value_gradient(theta)[1]
+        score[(theta <= joint.LOWER + 1e-7) & (score > 0)] = 0
+        score[(theta >= joint.UPPER - 1e-7) & (score < 0)] = 0
+        projected.append(float(np.abs(score).max()))
+        errors["projected_gradient"] = max(errors["projected_gradient"], abs(projected[-1] - row.projected_gradient_max))
+    check("all_1304_54_choice_likelihoods", errors["likelihood_components"] < 1e-7 and errors["likelihood_total"] < 1e-7)
+    check("all_projected_gradients_reproduce", errors["projected_gradient"] < 1e-6)
+    check("all_selected_fits_stationary", max(projected) <= 1e-3 and pairs.converged.all()
+          and not pairs.phi_polish_exhausted.any() and not pairs.stationarity_polish_exhausted.any())
+    alpha = expit(pairs.phi_optimizer * np.log(pairs.r_i / pairs.r_j))
+    precision = 1 / (alpha**2 / pairs.r_i + (1-alpha)**2 / pairs.r_j)
+    check("derived_optimizer_weights_precision", close(alpha, pairs.alpha_i_optimizer)
+          and close(precision, pairs.rg_optimizer))
+    flat = pairs.phi_conditionally_flat.astype(bool)
+    check("flat_phi_reporting", pairs.phi_hat.isna().equals(flat)
+          and flat.equals(pairs.conditional_phi_loglik_range.le(metadata["conditional_phi_flat_range_tolerance"]))
+          and pairs.exact_equal_precision.astype(bool).equals(pairs.r_i.eq(pairs.r_j)))
+    reportable = ~flat | pairs.exact_equal_precision
+    check("derived_reported_weights_precision", close(pairs.alpha_i_hat, alpha.where(reportable))
+          and close(pairs.rg_hat, precision.where(reportable)))
+    for parameter, frame in (("rho", members), ("r", members), ("phi", pairs)):
+        lo, hi = metadata[parameter + "_bounds"]
+        values = frame[parameter + "_hat"]
+        tolerance = metadata["phi_boundary_tolerance"] if parameter == "phi" else metadata["boundary_relative_tolerance"]
+        lower = values.le(lo + tolerance if parameter == "phi" else lo * (1+tolerance))
+        upper = values.ge(hi - tolerance if parameter == "phi" else hi * (1-tolerance))
+        check(parameter + "_bound_flags", lower.equals(frame[parameter + "_lower_bound"].astype(bool))
+              and upper.equals(frame[parameter + "_upper_bound"].astype(bool)))
+
+    starts = read_csv(DIRECTORY / "results/optimizer_starts.csv", ["converged", "inherited"])
+    use_final = np.isfinite(starts.final_loglik) & starts.final_loglik.ge(starts.initial_loglik - 1e-9)
+    check("all_candidate_likelihood_retention", close(starts.retained_loglik, starts.final_loglik.where(use_final, starts.initial_loglik)))
+    start_groups = starts.groupby(["group_id", "t"])
+    check("candidate_coverage", set(start_groups.groups) == set(zip(pairs.group_id, pairs.t)))
+    candidate_errors = []
+    for row in pairs.itertuples(index=False):
+        candidates = start_groups.get_group((row.group_id, row.t))
+        selected = candidates.loc[candidates.start.eq(row.selected_start)]
+        check_name = f"candidate_selection:{row.group_id}:{row.t:g}"
+        retained = selected.iloc[0]
+        prefix = "final" if use_final.loc[retained.name] else "initial"
+        selected_parameters = [retained[prefix + "_" + name] for name in ("rho_i", "r_i", "rho_j", "r_j", "phi")]
+        valid = len(selected) == 1 and row.n_starts == len(candidates) and row.n_successful_starts == candidates.converged.sum()
+        valid &= close(selected_parameters, [row.rho_i, row.r_i, row.rho_j, row.r_j, row.phi_optimizer])
+        valid &= abs(retained.retained_loglik - row.loglik_total) <= 1e-7 and row.loglik_total >= candidates.retained_loglik.max() - 1e-8
+        valid &= row.converged == retained.converged
+        valid &= row.n_likelihood_equivalent_starts == candidates.retained_loglik.ge(candidates.retained_loglik.max()-1e-8).sum()
+        for family in ("mm", "mle"):
+            initial = candidates.loc[candidates.family.eq(family), "initial_loglik"].max()
+            valid &= abs(initial - getattr(row, "loglik_start_" + family)) < 1e-7
+        if not valid:
+            candidate_errors.append(check_name)
+    check("all_candidate_selections_and_family_benchmarks", not candidate_errors)
+    report["candidate_failures"] = candidate_errors
+
+    table = read_csv(DIRECTORY / "table4/estimation/table4_coefficients_joint.csv").sort_values("col")
+    frozen = pd.DataFrame(baseline["key_statistics"]["table4_coefficients"]).sort_values("col")
+    columns = ["col", "b", "se", "M_b", "M_se", "N", "r2_within"]
+    check("all_Table4_coefficients_SE_baseline", close(table[columns], frozen[columns]) and table.x.equals(frozen.x))
+    reference = read_csv(DIRECTORY / "table4/independent_r_check.csv").sort_values("col").rename(
+        columns={"se_python_correction": "se", "M_se_python_correction": "M_se", "n": "N"})
+    check("all_Table4_coefficients_SE_independent_R", close(table[columns], reference[columns])
+          and reference.clusters.eq(64).all() and table.N.eq(2560).all() and table.x.equals(reference.x))
+    table_metadata = json.loads((DIRECTORY / "table4/estimation/table4_metadata_joint.json").read_text())
+    log_ratio = np.log(pairs.r_i / pairs.r_j)
+    ratio_sd = np.std(np.r_[log_ratio, -log_ratio], ddof=1)
+    check("Table4_precision_standardization", close(ratio_sd, table_metadata["precision_standardization_sd"])
+          and table_metadata["precision_standardization_n"] == 2608
+          and table_metadata["precision_uses_collective_choices"])
+
+    scatter = DIRECTORY / "alpha_alignment"
+    bar_stats_path = CODE / "results/figures/ccei_IminusM_by_higher_ccei_stats.csv"
+    provenance = json.loads((scatter / "metadata.json").read_text())
+    current_sources = {path.name: path for path in
+                       [DIRECTORY / "results" / name for name in ("pair_estimates.csv", "member_estimates.csv", "fit_metadata.json")]
+                       + [CODE / "data/panel_individual.dta", DIRECTORY / "plot_alpha_alignment.py",
+                          DIRECTORY / "plot_diagnostics.py", bar_stats_path]}
+    for path, expected in provenance["inputs_and_code_sha256"].items():
+        check("scatter_input:" + Path(path).name, sha256(current_sources[Path(path).name]) == expected)
+    for name, expected in provenance["outputs_sha256"].items():
+        check("scatter_output:" + name, sha256(scatter / name) == expected)
+    weights = read_csv(scatter / "member_weights.csv", ["alignment_defined", "exact_half_weight", "in_plot_sample", "higher_ccei"])
+    joined = weights.merge(panel[["id", "t", "HighCCEI_both_high", "I_ccei", "Istar_ccei"]],
+                           on=["id", "t"], validate="one_to_one", suffixes=("", "_canonical"))
+    check("scatter_canonical_outcomes_and_higher_flag", len(joined) == 2608
+          and close(joined.raw_alignment, 1-joined.I_ccei_canonical)
+          and close(joined.adjusted_alignment, .5-joined.Istar_ccei_canonical)
+          and joined.higher_ccei.eq(joined.HighCCEI_both_high.eq(1)).all())
+    for role in ("i", "j"):
+        joined_role = weights.merge(pairs[["group_id", "t", "id_" + role, "alpha_i_hat"]],
+                                    left_on=["id", "t", "group_id"], right_on=["id_" + role, "t", "group_id"], validate="one_to_one")
+        check("scatter_alpha_" + role, close(joined_role.alpha_hat, joined_role.alpha_i_hat if role == "i" else 1-joined_role.alpha_i_hat))
+    defined = weights[["raw_alignment", "adjusted_alignment", "alpha_hat"]].notna().all(axis=1)
+    check("scatter_sample_flags", weights.alignment_defined.astype(bool).equals(defined)
+          and weights.exact_half_weight.astype(bool).equals(weights.alpha_hat.eq(.5))
+          and weights.in_plot_sample.astype(bool).equals(defined & ~weights.alpha_hat.eq(.5))
+          and defined.sum() == 2560 and weights.in_plot_sample.sum() == 1786)
+    bins = read_csv(scatter / "binned_mapping.csv")
+    fits = read_csv(scatter / "mapping_summary.csv")
+    for sample, wave in (("pooled", None), ("baseline", 0), ("endline", 1)):
+        data = weights.loc[weights.in_plot_sample & (True if wave is None else weights.t.eq(wave))].copy()
+        data["bin"], edges = pd.qcut(data.alpha_hat, 20, labels=False, retbins=True, duplicates="drop")
+        for measure in ("adjusted_alignment",):
+            actual = bins.loc[bins["sample"].eq(sample) & bins.measure.eq(measure)].sort_values("bin")
+            expected = data.groupby("bin").agg(alpha_mean=("alpha_hat", "mean"), alignment_mean=(measure, "mean"), n=("id", "size"),
+                alpha_min=("alpha_hat", "min"), alpha_max=("alpha_hat", "max"), alignment_min=(measure, "min"), alignment_max=(measure, "max")).reset_index()
+            expected["bin_lower"], expected["bin_upper"] = edges[expected.bin.to_numpy()], edges[expected.bin.to_numpy()+1]
+            fit = fits.loc[fits["sample"].eq(sample) & fits.measure.eq(measure)].iloc[0]
+            intercept, slope = np.linalg.lstsq(np.column_stack([np.ones(len(data)), data.alpha_hat]), data[measure], rcond=None)[0]
+            correlation = data.alpha_hat.corr(data[measure])
+            check(sample + ":" + measure + ":bins_fit", len(actual) == 20 and close(actual[expected.columns], expected)
+                  and data.groupby("alpha_hat").bin.nunique().le(1).all()
+                  and close([fit.ols_intercept, fit.ols_slope, fit.correlation], [intercept, slope, correlation])
+                  and fit.n_members == len(data) and fit.n_pair_waves == len(data[["group_id", "t"]].drop_duplicates()))
+    # Reproduce the class-FE means used by class_fe_category_summary.R.
+    reference_data = panel.loc[panel.Istar_ccei.notna()]
+    high = reference_data.HighCCEI_both_high
+    distance = reference_data.Istar_ccei
+    class_high = high.groupby(reference_data["class"]).transform("mean")
+    class_distance = distance.groupby(reference_data["class"]).transform("mean")
+    within_high, within_distance = high-class_high, distance-class_distance
+    coefficient = np.dot(within_high, within_distance) / np.dot(within_high, within_high)
+    average_class_effect = (class_distance-class_high*coefficient).mean()
+    distance_means = {"Higher CCEI": average_class_effect+coefficient,
+                      "Lower CCEI": average_class_effect}
+    bar_stats = read_csv(bar_stats_path).set_index("member")
+    check("class_adjusted_bar_reference", len(reference_data) == 2560
+          and reference_data["class"].nunique() == 64 and len(bar_stats) == 2
+          and all(close(mean, bar_stats.loc[group, "mean"])
+                  and high.eq(group == "Higher CCEI").sum() == bar_stats.loc[group, "n"]
+                  for group, mean in distance_means.items()))
+    markers = read_csv(scatter / "alignment_markers.csv")
+    for row in markers.itertuples(index=False):
+        fit = fits.loc[fits["sample"].eq("pooled") & fits.measure.eq(row.measure)].iloc[0]
+        reference_distance = distance_means[row.group]
+        mean = .5-reference_distance
+        check(row.measure + ":" + row.group + ":marker",
+              high.eq(row.group == "Higher CCEI").sum() == row.n_members
+              and close(reference_distance, row.reference_distance_mean) and close(mean, row.alignment_mean)
+              and close((mean-fit.ols_intercept)/fit.ols_slope, row.alignment_matched_weight))
+    check("two_class_adjusted_markers", len(markers) == 2
+          and markers.measure.eq("adjusted_alignment").all() and markers.group.nunique() == 2
+          and markers.n_members.sum() == 2560)
+
+    appendix = DIRECTORY / "table4/appendix"
+    actual = read_csv(appendix / "parameter_summary.csv").set_index("parameter")
+    expected = summarize_parameters(pairs, members, metadata).query("sample == 'pooled'").set_index("parameter")
+    numeric = expected.select_dtypes(include=np.number).columns
+    check("pooled_parameter_summary", close(actual.loc[expected.index, numeric], expected[numeric]))
+    histograms = {}
+    for parameter, frame in (("rho", members), ("r", members), ("phi", pairs)):
+        lo, hi = metadata[parameter + "_bounds"]
+        values = frame[parameter + "_hat"].dropna()
+        bins = np.geomspace(lo, hi, 36) if parameter == "r" else np.linspace(lo, hi, 21 if parameter == "phi" else 41)
+        counts, _ = np.histogram(values.clip(lo, hi), bins=bins)
+        histograms[parameter] = {"denominator": len(frame), "reported": len(values), "histogram_count": int(counts.sum()),
+                                 "histogram_percent_sum": float(100*counts.sum()/len(frame))}
+        check(parameter + ":histogram_full_support", counts.sum() == len(values) and values.between(lo-1e-10, hi+1e-10).all())
+    saved_histograms = json.loads((appendix / "validation.json").read_text())
+    check("histogram_denominators_recorded", all(close(value, saved_histograms[name][key])
+          for name, values in histograms.items() for key, value in values.items()))
+    report.update({"maximum_reconstruction_errors": errors, "histograms": histograms,
+                   "sample": {"pairs": int(pairs.group_id.nunique()), "pair_waves": len(pairs), "member_waves": len(members),
+                              "unique_choices": 54*len(pairs), "reported_phi": int(pairs.phi_hat.notna().sum()), "flat_phi": int(flat.sum()),
+                              "optimizer_starts": len(starts), "scatter_members": int(weights.in_plot_sample.sum()), "Table4_members": 2560},
+                   "max_projected_gradient": max(projected), "Table4": json.loads(table.to_json(orient="records", double_precision=15)),
+                   "class_adjusted_reference_distance_means": distance_means,
+                   "alignment_markers": json.loads(markers.to_json(orient="records", double_precision=15))})
+    output_paths = [DIRECTORY / "results" / name for name in metadata["output_sha256"]]
+    output_paths += [scatter / name for name in provenance["outputs_sha256"]]
+    output_paths += [DIRECTORY / "table4/estimation/table4_coefficients_joint.csv", DIRECTORY / "table4/tables/tab_precision_table3_joint_compact.tex"]
+    output_paths += [appendix / name for name in ("parameter_summary.csv", "parameter_summary.tex", "parameter_distributions.pdf")]
+    report["current_output_sha256"] = {str(path.relative_to(CODE)): sha256(path) for path in output_paths}
+
+
+def main():
+    started = time.monotonic()
+    report = {"created_utc": datetime.now(timezone.utc).isoformat(), "scope": "Saved-fit numerical and current-output audit; no re-estimation or manuscript changes.",
+              "tolerances": TOLERANCES, "checks": {},
+              "limitations": ["Shared documented utility and raw-to-grid convention; likelihood integral is independently reconstructed.",
+                              "Projected gradients reuse the unchanged production score; archived finite-difference checks remain separate evidence.",
+                              "All candidate retention/selection arithmetic is checked; inherited candidate likelihoods are covered by the frozen numerical audit, not independently re-integrated here.",
+                              "Phi flatness holds four member parameters fixed; it is not a joint profile likelihood or confidence interval.",
+                              "No joint bootstrap or latent-parameter uncertainty is computed; Table4 errors condition on fitted precision.",
+                              "Weights and alignment share observed choices. Marker alignments equal one-half minus the class-adjusted bar distance means; inverse-fit marker weights are descriptive, not group mean estimated weights."]}
+    try:
+        audit(report)
+    except Exception as error:
+        report["error"] = f"{type(error).__name__}: {error}"
+        report["traceback"] = traceback.format_exc()
+    report["failed_checks"] = [name for name, passed in report["checks"].items() if not passed]
+    report["passed"] = not report["failed_checks"] and "error" not in report
+    report["n_checks"] = len(report["checks"])
+    report["elapsed_seconds"] = time.monotonic() - started
+    REPORT.parent.mkdir(exist_ok=True)
+    REPORT.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
+    print(f"Validation {'passed' if report['passed'] else 'FAILED'}: {report['n_checks']} checks; {REPORT}")
+    if report.get("error"):
+        print(report["error"], file=sys.stderr)
+    return 0 if report["passed"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

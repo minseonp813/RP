@@ -1,0 +1,780 @@
+{
+  "audit": "Full final joint-estimation numerical, data, bookkeeping, and provenance audit; no refits or source changes",
+  "created_utc": "2026-11-22T15:35:45.439064+00:00",
+  "results_folder": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results",
+  "elapsed_seconds": 96.03611183166504,
+  "n_checks": 58,
+  "all_checks_passed": false,
+  "material_issues": [
+    "no_fixed_feasible_directional_probe_improves_loglik_by_more_than_1e_6"
+  ],
+  "scope_limits": [
+    "Likelihood reconstruction shares the documented utility function and raw-to-grid convention with the estimator but independently rebuilds probability integrals, group weights, variance, canonical role orientation, and optimizer bookkeeping.",
+    "The reported conditional-max point, an independent nine-point sweep, and an 11-point subset of the stored 101-point phi grid are reevaluated for every final fit; this audit does not rerun scalar optimization or construct a nuisance-profile likelihood.",
+    "The earlier selected numerical check report contains finite-difference, label-swap, higher-quadrature, and independent Nelder-Mead checks."
+  ],
+  "hash_verification": {
+    "source:estimate_joint.py": {
+      "expected": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+      "actual": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+      "matches": true
+    },
+    "source:estimate_model.py": {
+      "expected": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+      "actual": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+      "matches": true
+    },
+    "source:estimate_pair_phi.py": {
+      "expected": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+      "actual": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+      "matches": true
+    },
+    "input:members_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv",
+      "expected": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+      "actual": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+      "matches": true
+    },
+    "input:members_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv",
+      "expected": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+      "actual": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+      "matches": true
+    },
+    "input:conditional_phi_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+      "expected": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+      "actual": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+      "matches": true
+    },
+    "input:conditional_phi_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+      "expected": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+      "actual": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+      "matches": true
+    },
+    "data:base_raw.dta": {
+      "expected": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+      "actual": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+      "matches": true
+    },
+    "data:end_raw.dta": {
+      "expected": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+      "actual": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+      "matches": true
+    },
+    "data:panel_individual.dta": {
+      "expected": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+      "actual": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+      "matches": true
+    },
+    "output:pair_estimates.csv": {
+      "expected": "82297e9a8f6cd89b2afb3bbf2a101c239412ee9f8122112616db95aa2e4162bf",
+      "actual": "82297e9a8f6cd89b2afb3bbf2a101c239412ee9f8122112616db95aa2e4162bf",
+      "matches": true
+    },
+    "output:member_estimates.csv": {
+      "expected": "de05f504a92b13636b186d55b369b1c82e5fbf59e6df98a1885f8ce80cdb552b",
+      "actual": "de05f504a92b13636b186d55b369b1c82e5fbf59e6df98a1885f8ce80cdb552b",
+      "matches": true
+    },
+    "output:optimizer_starts.csv": {
+      "expected": "028e6c328140bb55af47f47c600b269ac73d517739bec4d775c857a991121c0f",
+      "actual": "028e6c328140bb55af47f47c600b269ac73d517739bec4d775c857a991121c0f",
+      "matches": true
+    }
+  },
+  "watched_files_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "82297e9a8f6cd89b2afb3bbf2a101c239412ee9f8122112616db95aa2e4162bf",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "de05f504a92b13636b186d55b369b1c82e5fbf59e6df98a1885f8ce80cdb552b",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/optimizer_starts.csv": "028e6c328140bb55af47f47c600b269ac73d517739bec4d775c857a991121c0f"
+  },
+  "checkpoint_sha256": "bcec6c6fe8a1f3b99bef157a34b64597120fada42fb228b10b10c3bf4c544564",
+  "checks": {
+    "all_declared_source_input_data_output_hashes_match": {
+      "passed": true
+    },
+    "configuration_matches_final_metadata": {
+      "passed": true
+    },
+    "canonical_member_sample_2608_unique": {
+      "passed": true
+    },
+    "canonical_pair_sample_652_twice": {
+      "passed": true
+    },
+    "pair_output_exact_canonical_keys": {
+      "passed": true
+    },
+    "member_output_exact_canonical_keys": {
+      "passed": true
+    },
+    "start_output_exact_canonical_pair_keys": {
+      "passed": true
+    },
+    "checkpoint_exact_canonical_pair_keys": {
+      "passed": true
+    },
+    "raw_collective_exactly_two_identical_copies": {
+      "passed": true
+    },
+    "raw_individual_18_distinct_rounds_per_member": {
+      "passed": true
+    },
+    "raw_collective_18_distinct_rounds_per_pair": {
+      "passed": true
+    },
+    "raw_budgets_choices_finite_positive_valid_grid": {
+      "passed": true
+    },
+    "canonical_reciprocal_sorted_member_role_orientation": {
+      "passed": true
+    },
+    "member_output_matches_pair_role_values": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0
+      }
+    },
+    "member_output_matches_pair_role_flags_and_group": {
+      "passed": true
+    },
+    "member_output_preserves_all_canonical_covariates": {
+      "passed": true
+    },
+    "required_pair_values_finite": {
+      "passed": true
+    },
+    "all_fitted_parameters_within_bounds": {
+      "passed": true
+    },
+    "all_member_boundary_flags_reconstruct": {
+      "passed": true
+    },
+    "exact_equal_precision_flags_reconstruct": {
+      "passed": true
+    },
+    "phi_missing_exactly_on_conditionally_flat_rows": {
+      "passed": true
+    },
+    "alpha_rg_missing_exactly_on_flat_unequal_precision_rows": {
+      "passed": true
+    },
+    "phi_boundary_flags_reconstruct": {
+      "passed": true
+    },
+    "flat_slice_range_flag_reconstruct": {
+      "passed": true
+    },
+    "conditional_phi_max_missing_exactly_when_flat": {
+      "passed": true
+    },
+    "no_exhausted_phi_refinement": {
+      "passed": true,
+      "detail": {
+        "max_reported_potential_gain": 6.556433618243318e-09
+      }
+    },
+    "polish_rounds_in_zero_to_six": {
+      "passed": true
+    },
+    "all_start_families_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_selection_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_counts_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_convergence_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_retention_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_polish_starts_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_derived_quantities_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_flat_nine_point_check_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": [],
+        "additional_eleven_point_subset_failures": []
+      }
+    },
+    "all_conditional_range_lower_bound_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": [],
+        "independent_sweep": "11 points 0,.1,...,1, a subset of the stored 101-point grid",
+        "maximum_positive_range_overshoot": 1.1368683772161603e-13
+      }
+    },
+    "all_stored_selected_status_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "reconstructed_component_reconstruction_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 5.826450433232822e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_total_reconstruction_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 5.684341886080801e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_alpha_optimizer_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 2.7755575615628914e-16,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_rg_optimizer_relative_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 8.90592643536621e-14,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_alpha_hat_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 2.7755575615628914e-16,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_rg_hat_relative_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 8.90592643536621e-14,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_initial_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.105835836933693e-10,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_final_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.536993168992922e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_retained_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.536993168992922e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_baseline_mle_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 5.684341886080801e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_baseline_mm_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.105835836933693e-10,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_gain_vs_mle_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 5.684341886080801e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_gain_vs_mm_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.105835836933693e-10,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_selected_log_parameters_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_reported_conditional_max_gain_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 8.526512829121202e-14,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_projected_gradient_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-07
+      }
+    },
+    "all_selected_fits_converged": {
+      "passed": true
+    },
+    "likelihood_not_below_best_start_family": {
+      "passed": true
+    },
+    "final_counts_match_metadata": {
+      "passed": true
+    },
+    "source_inputs_outputs_unchanged_during_audit": {
+      "passed": true
+    },
+    "no_fixed_feasible_directional_probe_improves_loglik_by_more_than_1e_6": {
+      "passed": false,
+      "detail": {
+        "pairs_with_improvements": [
+          {
+            "group_id": "23102172310205",
+            "t": 1.0,
+            "gain": 3.705843056422964e-05
+          },
+          {
+            "group_id": "22104222210412",
+            "t": 0.0,
+            "gain": 0.0035197058217590893
+          }
+        ]
+      }
+    }
+  },
+  "maximum_reconstruction_errors": {
+    "component_reconstruction": 5.826450433232822e-13,
+    "total_reconstruction": 5.684341886080801e-13,
+    "alpha_optimizer": 2.7755575615628914e-16,
+    "rg_optimizer_relative": 8.90592643536621e-14,
+    "alpha_hat": 2.7755575615628914e-16,
+    "rg_hat_relative": 8.90592643536621e-14,
+    "initial_start_ll": 6.105835836933693e-10,
+    "final_start_ll": 6.536993168992922e-13,
+    "retained_start_ll": 6.536993168992922e-13,
+    "baseline_mle_ll": 5.684341886080801e-13,
+    "baseline_mm_ll": 6.105835836933693e-10,
+    "gain_vs_mle": 5.684341886080801e-13,
+    "gain_vs_mm": 6.105835836933693e-10,
+    "selected_log_parameters": 0.0,
+    "reported_conditional_max_gain": 8.526512829121202e-14,
+    "projected_gradient": 0.0
+  },
+  "pooled_summary": {
+    "n_pairs": 652,
+    "n_pair_waves": 1304,
+    "n_member_waves": 2608,
+    "n_unique_choices": 70416,
+    "n_converged": 1304,
+    "phi_stats": [
+      {
+        "sample": "all",
+        "n_pair_waves": 1304,
+        "phi_missing_conditionally_flat": 60,
+        "exact_equal_precision": 60,
+        "phi_lower_bound": 345,
+        "phi_upper_bound": 581,
+        "phi_interior": 318,
+        "defined_phi_distribution": {
+          "n": 1244,
+          "mean": 0.5666603201912486,
+          "median": 0.8172535275490078,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "sample": "baseline",
+        "n_pair_waves": 652,
+        "phi_missing_conditionally_flat": 23,
+        "exact_equal_precision": 23,
+        "phi_lower_bound": 187,
+        "phi_upper_bound": 275,
+        "phi_interior": 167,
+        "defined_phi_distribution": {
+          "n": 629,
+          "mean": 0.5371271755059223,
+          "median": 0.5080254251048949,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "sample": "endline",
+        "n_pair_waves": 652,
+        "phi_missing_conditionally_flat": 37,
+        "exact_equal_precision": 37,
+        "phi_lower_bound": 158,
+        "phi_upper_bound": 306,
+        "phi_interior": 151,
+        "defined_phi_distribution": {
+          "n": 615,
+          "mean": 0.5968657641051839,
+          "median": 0.9999951430173875,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    ],
+    "rho_distribution": {
+      "n": 2608,
+      "mean": 1.0170324851321055,
+      "median": 0.30245777909290505,
+      "q25": 0.005000000000000002,
+      "q75": 1.2604614761237039,
+      "min": 0.005000000000000002,
+      "max": 10.0
+    },
+    "r_distribution": {
+      "n": 2608,
+      "mean": 2541.792582967636,
+      "median": 84.97139266641864,
+      "q25": 8.3609358376183,
+      "q75": 3087.90873536459,
+      "min": 0.0010000000000000002,
+      "max": 10000.0
+    },
+    "rho_lower_bound_count": 972,
+    "rho_upper_bound_count": 23,
+    "r_lower_bound_count": 196,
+    "r_upper_bound_count": 583,
+    "n_optimizer_starts": 8524,
+    "n_successful_optimizer_starts": 8524,
+    "start_count_distribution": {
+      "6": 798,
+      "7": 313,
+      "8": 192,
+      "9": 1
+    },
+    "polish_round_count_distribution": {
+      "0": 1299,
+      "1": 5
+    },
+    "n_phi_polish_exhausted": 0,
+    "max_final_conditional_phi_gain": 6.556433618243318e-09,
+    "max_reported_projected_gradient": 3.997605677242495,
+    "pooled_loglik_components_independent": [
+      -90277.35466002962,
+      -92232.93344912167,
+      -91774.31116601985
+    ],
+    "pooled_loglik_total_independent": -274284.5992751712,
+    "pooled_initial_family_best_loglik": {
+      "mle": -285821.89690947294,
+      "mm": -298054.1989497123
+    },
+    "pooled_gain_vs_initial_family": {
+      "mle": 11537.297634301765,
+      "mm": 23769.599674541154
+    },
+    "member_estimate_comparisons": {
+      "members_mm": {
+        "rho_spearman": 0.7467461305717795,
+        "r_spearman": 0.6780516732711043,
+        "rho_individual_median": 0.7289132194105545,
+        "r_individual_median": 31.45975824925111
+      },
+      "members_mle": {
+        "rho_spearman": 0.9131716788674363,
+        "r_spearman": 0.8292923523232243,
+        "rho_individual_median": 0.3838132828449259,
+        "r_individual_median": 121.60357476035563
+      }
+    }
+  },
+  "directional_probe_follow_up": {
+    "purpose": "Direct fixed-point reevaluation at two largest projected-gradient fits; no fit or production modification",
+    "probes": [
+      {
+        "group_id": "23102172310205",
+        "t": 1.0,
+        "reported_projected_gradient_max": 3.997605677242495,
+        "negative_loglik_gradient": [
+          0.6250161020607149,
+          -3.997605677242495,
+          0.0016237151318288599,
+          4.196187524421052e-06,
+          -4.142500685588857e-06
+        ],
+        "max_gain_at_fixed_feasible_probe": 3.705843056422964e-05,
+        "evaluations": [
+          {
+            "step_in_log_coordinate_direction": 0.0001,
+            "full_loglik": -215.61022394763827,
+            "gain_vs_reported": 3.705757083594108e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000002649613482,
+              0.044512320264626606,
+              0.26786201981267865
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.001,
+            "full_loglik": -215.61022394705208,
+            "gain_vs_reported": 3.705815703369808e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000843777588,
+              0.04451232022308021,
+              0.26786202073410553
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.003,
+            "full_loglik": -215.61022394677855,
+            "gain_vs_reported": 3.705843056422964e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.04451232013075487,
+              0.26786202278172083
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.01,
+            "full_loglik": -215.61022394678025,
+            "gain_vs_reported": 3.705842885892707e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.0445123198076162,
+              0.2678620299483743
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.03,
+            "full_loglik": -215.61022394678548,
+            "gain_vs_reported": 3.705842362933254e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.044512318884362856,
+              0.26786205042452715
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.1,
+            "full_loglik": -215.61022394680782,
+            "gain_vs_reported": 3.7058401289868925e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.04451231565297633,
+              0.26786212209106214
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.3,
+            "full_loglik": -215.61022394690656,
+            "gain_vs_reported": 3.7058302552850364e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.04451230642044469,
+              0.26786232685259065
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 1.0,
+            "full_loglik": -215.61022394765826,
+            "gain_vs_reported": 3.705755085547935e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.005000000000000002,
+              0.04451227410659899,
+              0.2678630435179404
+            ]
+          }
+        ]
+      },
+      {
+        "group_id": "22104222210412",
+        "t": 0.0,
+        "reported_projected_gradient_max": 0.3436731000445883,
+        "negative_loglik_gradient": [
+          0.4794799761708707,
+          -3.3564407952787856,
+          -0.3436731000445883,
+          -0.19287266056855956,
+          11.977699281304087
+        ],
+        "max_gain_at_fixed_feasible_probe": 0.0035197058217590893,
+        "evaluations": [
+          {
+            "step_in_log_coordinate_direction": 0.0001,
+            "full_loglik": -232.61311487912005,
+            "gain_vs_reported": 3.932318301735904e-05,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.9627689469751828,
+              0.848331914323739,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.001,
+            "full_loglik": -232.6127687583304,
+            "gain_vs_reported": 0.00038544397267514796,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.9635248731217124,
+              0.8487056576442785,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.003,
+            "full_loglik": -232.6120501215327,
+            "gain_vs_reported": 0.0011040807703750488,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.9652068346371686,
+              0.8495367879763067,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.01,
+            "full_loglik": -232.61009571757302,
+            "gain_vs_reported": 0.0030584847300474394,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.9711168552972009,
+              0.8524521589828935,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.03,
+            "full_loglik": -232.6096344964813,
+            "gain_vs_reported": 0.0035197058217590893,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              0.9882027854865707,
+              0.8608370357469253,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.1,
+            "full_loglik": -232.68196427166822,
+            "gain_vs_reported": -0.06881006936515632,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              1.0504057960657474,
+              0.8908389400115587,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 0.3,
+            "full_loglik": -234.06627165229835,
+            "gain_vs_reported": -1.4531174499952897,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              1.2505553715583906,
+              0.9824455180972775,
+              0.0
+            ]
+          },
+          {
+            "step_in_log_coordinate_direction": 1.0,
+            "full_loglik": -234.5908269202354,
+            "gain_vs_reported": -1.977672717932336,
+            "parameters": [
+              0.005000000000000002,
+              10000.0,
+              2.302572342295024,
+              1.3838562105176784,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "elapsed_seconds": 18.278446912765503
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "scope": "Read-only production; fresh outputs under isolated SECTION7_RESULTS. No full simulations or 250-split ML training rerun in this audit.",
+  "fresh_run": {
+    "started_utc": "2026-11-22T13:29:40Z",
+    "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code",
+    "results": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7",
+    "steps": [
+      {
+        "stage": "check",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "check"
+        ],
+        "exit_code": 0,
+        "seconds": 20.790076971054077,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/check.log"
+      },
+      {
+        "stage": "estimate_mm",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "estimate-mm-reconstructed",
+          "--workers",
+          "2"
+        ],
+        "exit_code": 0,
+        "seconds": 10.081443071365356,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/estimate_mm.log"
+      },
+      {
+        "stage": "table4",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "table4",
+          "--estimator",
+          "mm"
+        ],
+        "exit_code": 0,
+        "seconds": 1.3249459266662598,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/table4.log"
+      },
+      {
+        "stage": "validate",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "validate"
+        ],
+        "exit_code": 0,
+        "seconds": 0.42539477348327637,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/validate.log"
+      }
+    ],
+    "source_and_input_hashes_before": {
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py": "6858701e86da88e716e4edbdfc76f6680f6939e2fbb01f2b092f84133b6224c2",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/analyze_C.py": "b4c5f91de5d4ed8e19ca88cacae598c3486250b63201c4ebdb72eceab7a117e7",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/common.py": "38644d1ccd75aaeb696c43278f994df9a080d907f36a8df7a92165ca77af21e1",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/config.py": "838ac0dc7adcf8d7df655537ca7c2dbc09358af5f888f7fe73222cbdb3f99f49",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/dgp.py": "6a0742a9dc84870ea298976c32e73456284501861808213cbc584544d7baeae8",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_mm_reconstructed.py": "a3dc0d63ffc8a4bfb345eb88561b494a53645af941afa22d432c1f55a515bb04",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py": "bf7b93314d0a612934ea7daaacc2c9a69481107f342b57c3c5ddbb7e98e5b956",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/figure_main9.py": "6037fae4de4877b26c05cd757ddc0985a1d6ad951eb07d5bb4cfde4f2c2b5fc5",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/figure_weight_comparison.py": "677bc98d52bb07813d83a887baf7aee2dd33f988fefbde5afc03deade11ad4c9",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/rpd_core.py": "0fa1d12cdc926bf0d4f41104f843dc58ee85a66a4668cd791d3d5de6c1b3dada",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/study_B_matching.py": "747ba54307a8d466488516441c0ca8bb4600caa5922fe5816859e2424df3eefb",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/study_C_data_based.py": "58bbbd2998b74886ef07f95944e0c788ba1eae2258f92ff1de54a176a59ea7dd",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/table_precision_distance.py": "61ab68426a71ea0d31559757d80c7aef63a080f75f6d03f35f8eaa75e999a6c1",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/validate_results.py": "b4d8d3cdb249ae3a47c3cd6e583fa5e8a67fc4b3b067ca98e7c3bb6c253072c9",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+    },
+    "production_files_unchanged": true
+  },
+  "fresh_table4_comparison": [
+    {
+      "x": "higher_r",
+      "col": "1",
+      "b": -0.1184215216978194,
+      "se": 0.018049613622891786,
+      "M_b": "0.890029189167475",
+      "M_se": "0.05029871994785609",
+      "N": 2560,
+      "r2_within": "0.2913292634554908",
+      "b_draft": -0.119,
+      "b_difference": 0.0005784783021805934,
+      "b_matches_draft_rounding": false,
+      "se_draft": 0.017,
+      "se_difference": 0.0010496136228917846,
+      "se_matches_draft_rounding": false
+    },
+    {
+      "x": "higher_r",
+      "col": "2",
+      "b": -0.10232323968000252,
+      "se": 0.018180955477436943,
+      "M_b": "0.923582838527206",
+      "M_se": "0.05501424141902518",
+      "N": 2560,
+      "r2_within": "0.31563147611518005",
+      "b_draft": -0.102,
+      "b_difference": -0.00032323968000252945,
+      "b_matches_draft_rounding": true,
+      "se_draft": 0.017,
+      "se_difference": 0.0011809554774369416,
+      "se_matches_draft_rounding": false
+    },
+    {
+      "x": "higher_r",
+      "col": "3",
+      "b": -0.10246737918241026,
+      "se": 0.023741809719480884,
+      "M_b": "0.8932350242062336",
+      "M_se": "0.08513760807913794",
+      "N": 2560,
+      "r2_within": "0.26200600091744364",
+      "b_draft": -0.1,
+      "b_difference": -0.0024673791824102592,
+      "b_matches_draft_rounding": false,
+      "se_draft": 0.024,
+      "se_difference": -0.00025819028051911677,
+      "se_matches_draft_rounding": true
+    },
+    {
+      "x": "log_ratio_r_sd",
+      "col": "4",
+      "b": -0.06747034267865608,
+      "se": 0.0093337346971477,
+      "M_b": "0.8005427329362426",
+      "M_se": "0.05447038267856683",
+      "N": 2560,
+      "r2_within": "0.29286253152899344",
+      "b_draft": -0.067,
+      "b_difference": -0.0004703426786560744,
+      "b_matches_draft_rounding": true,
+      "se_draft": 0.009,
+      "se_difference": 0.00033373469714770114,
+      "se_matches_draft_rounding": true
+    },
+    {
+      "x": "log_ratio_r_sd",
+      "col": "5",
+      "b": -0.059151602387120805,
+      "se": 0.008934949252025832,
+      "M_b": "0.8433585465220377",
+      "M_se": "0.05821086645995747",
+      "N": 2560,
+      "r2_within": "0.3176459007834591",
+      "b_draft": -0.058,
+      "b_difference": -0.0011516023871208023,
+      "b_matches_draft_rounding": false,
+      "se_draft": 0.009,
+      "se_difference": -6.50507479741675e-05,
+      "se_matches_draft_rounding": true
+    },
+    {
+      "x": "log_ratio_r_sd",
+      "col": "6",
+      "b": -0.060679439565142025,
+      "se": 0.013440875648560127,
+      "M_b": "0.8282768687681938",
+      "M_se": "0.08968821511080219",
+      "N": 2560,
+      "r2_within": "0.26298491131885193",
+      "b_draft": -0.058,
+      "b_difference": -0.002679439565142022,
+      "b_matches_draft_rounding": false,
+      "se_draft": 0.014,
+      "se_difference": -0.0005591243514398731,
+      "se_matches_draft_rounding": false
+    }
+  ],
+  "fresh_mm_matches_prior_completed_estimate_csv": true,
+  "fresh_table4_matches_prior_completed_coefficients_csv": true,
+  "frozen_summary_figure_check": {
+    "source": "frozen supplied summaries; not a fresh simulation",
+    "inputs": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/reference/studyC_by_phi_mm.csv",
+        "sha256": "65e659f66766e9fc3638917596d3f9020e4477daaa916be3317ae3cd35c48c8c"
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/reference/weight_mapping_bins_mm.csv",
+        "sha256": "150571720b6c18ed10cabf9ebf950fd8682d3ac6e508852c323c8b64a4ab5997"
+      }
+    ],
+    "phi": 0.310412532774,
+    "weight_higher_ccei": 0.6402883983959612,
+    "empirical_alignment": 0.534,
+    "interpolation": "PCHIP with a unique bracketed crossing; no extrapolation"
+  },
+  "prior_complete_simulation_evidence": {
+    "label": "Prior November 21 completed fresh simulation, not rerun in this audit",
+    "run_manifest": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/run_manifest.json",
+    "all_six_simulation_source_hashes_unchanged": true,
+    "simulation_source_checks": {
+      "study_C_data_based.py": true,
+      "estimate_model.py": true,
+      "rpd_core.py": true,
+      "dgp.py": true,
+      "config.py": true,
+      "estimate_mm_reconstructed.py": true
+    },
+    "all_three_empirical_input_hashes_unchanged": true,
+    "data_checks": {
+      "base_raw.dta": true,
+      "end_raw.dta": true,
+      "panel_individual.dta": true
+    },
+    "summary_csv_hashes_match_prior_manifest": {
+      "studyC_by_phi_mm.csv": true,
+      "weight_mapping_bins_B.csv": true
+    },
+    "figure_regenerated_now_from_prior_summaries": {
+      "source": "new simulation summaries",
+      "inputs": [
+        {
+          "path": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/prior_summary_regeneration/output/studyC_by_phi_mm.csv",
+          "sha256": "53b9a1d28c1815c3d40fb7971d9ef787de9b0da2b83898d77b62b395733100d9"
+        },
+        {
+          "path": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/prior_summary_regeneration/output/weight_mapping_bins_B.csv",
+          "sha256": "64c80f2f5b585e6da24b03919ed2fbf1afea48cd2bd0ba13d8b97b7a3600cdf2"
+        }
+      ],
+      "phi": 0.294258709834,
+      "weight_higher_ccei": 0.6436184718554818,
+      "empirical_alignment": 0.534,
+      "interpolation": "PCHIP with a unique bracketed crossing; no extrapolation"
+    },
+    "regeneration_command": [
+      "/private/tmp/rp_section7_review/venv/bin/python",
+      "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+      "figure8"
+    ],
+    "exit_code": 0
+  },
+  "manuscript_output_paths": {
+    "active_table4": "Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex",
+    "generated_table4": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/tables/tab_precision_table3_mm_compact.tex",
+    "active_simulation_figure": "Overleaf/figures_2025/section7/fig_main9_mm.pdf",
+    "generated_simulation_figure": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/prior_summary_regeneration/figures/fig8_mm.pdf",
+    "copy_to_overleaf_implemented": false,
+    "active_figure_annotation": "Figure 3",
+    "generator_annotation": "Figure 4"
+  },
+  "ml": {
+    "preprocessing": {
+      "status": "Preprocessing only; no model training",
+      "source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/11_1_ml_analysis_v2.R",
+      "n_rows": 2608,
+      "n_controls": 56,
+      "n_clan_variables": 46,
+      "outcome": "Ihat_ig",
+      "treatment": "HighCCEI_both_high",
+      "n_missing_outcome": 48,
+      "n_classes": 64,
+      "controls": [
+        "mathscore_i",
+        "mathscore_diff",
+        "outgoing_i",
+        "outgoing_diff",
+        "opened_i",
+        "opened_diff",
+        "agreeable_i",
+        "agreeable_diff",
+        "conscientious_i",
+        "conscientious_diff",
+        "stable_i",
+        "stable_diff",
+        "height_i",
+        "height_diff",
+        "inclass_n_friends_i",
+        "inclass_n_diff",
+        "inclass_popularity_i",
+        "inclass_popularity_diff",
+        "post",
+        "pblclass_horizontal_i",
+        "pblclass_horizontal_diff",
+        "teacher_induce_i",
+        "teacher_induce_diff",
+        "peer_sociable_i",
+        "peer_sociable_diff",
+        "peer_fair_i",
+        "peer_fair_diff",
+        "peer_helpful_i",
+        "peer_helpful_diff",
+        "peer_selfish_i",
+        "peer_selfish_diff",
+        "peer_reciprocal_i",
+        "peer_reciprocal_diff",
+        "class_sociable_i",
+        "class_sociable_diff",
+        "class_belonged_i",
+        "class_belonged_diff",
+        "class_outcast_i",
+        "class_outcast_diff",
+        "class_harass_i",
+        "class_harass_diff",
+        "ccei_i",
+        "ccei_diff",
+        "RA_i",
+        "RA_diff",
+        "malepair_01",
+        "malepair_10",
+        "malepair_11",
+        "friendship_oneway",
+        "friendship_mutual",
+        "mathscore_i_missing",
+        "mathscore_diff_missing",
+        "outgoing_i_missing",
+        "outgoing_diff_missing",
+        "pblclass_horizontal_i_missing",
+        "pblclass_horizontal_diff_missing"
+      ],
+      "clan_variables": [
+        "mathscore_i",
+        "mathscore_diff",
+        "outgoing_i",
+        "outgoing_diff",
+        "opened_i",
+        "opened_diff",
+        "agreeable_i",
+        "agreeable_diff",
+        "conscientious_i",
+        "conscientious_diff",
+        "stable_i",
+        "stable_diff",
+        "height_i",
+        "height_diff",
+        "inclass_n_friends_i",
+        "inclass_n_diff",
+        "inclass_popularity_i",
+        "inclass_popularity_diff",
+        "malepair_01",
+        "malepair_10",
+        "malepair_11",
+        "friendship_oneway",
+        "friendship_mutual",
+        "post",
+        "pblclass_horizontal_i",
+        "pblclass_horizontal_diff",
+        "teacher_induce_i",
+        "teacher_induce_diff",
+        "peer_sociable_i",
+        "peer_sociable_diff",
+        "peer_fair_i",
+        "peer_fair_diff",
+        "peer_helpful_i",
+        "peer_helpful_diff",
+        "peer_selfish_i",
+        "peer_selfish_diff",
+        "peer_reciprocal_i",
+        "peer_reciprocal_diff",
+        "class_sociable_i",
+        "class_sociable_diff",
+        "class_belonged_i",
+        "class_belonged_diff",
+        "class_outcast_i",
+        "class_outcast_diff",
+        "class_harass_i",
+        "class_harass_diff"
+      ],
+      "intended_splits": 250,
+      "intended_learners": [
+        "glmnet",
+        "gbm",
+        "pcaNNet",
+        "rf"
+      ]
+    },
+    "full_250_split_training_run": false,
+    "plot_attempt": {
+      "stage": "ml_plot_attempt",
+      "command": [
+        "/usr/local/bin/Rscript",
+        "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/ml_stage/11_2_ml_plot.R"
+      ],
+      "exit_code": 1,
+      "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/ml_plot_attempt.log"
+    },
+    "plot_failure": "Missing results/tables/ML/Table5.txt",
+    "production_table5_exists": false,
+    "production_saved_models_exist": {
+      "datas.RData": false,
+      "data_with_het_score.RData": false
+    },
+    "plot_definition_mismatches": [
+      "Draft demographics uses own math score, height and outgoingness plus two gender rows; current plotter selects differences plus three gender rows.",
+      "Draft classroom has five own-characteristic rows; current plotter selects nine own/difference rows.",
+      "Current plotter reverses Table5 differences and adds p-value text labels, unlike the existing draft panels.",
+      "Appendix RF CLAN tables are hardcoded in main_v3.tex; no automatic insertion/copy of generated ML tables is implemented."
+    ],
+    "draft_effects_still_XXX": true
+  },
+  "source_caveat": "Original estimate_nlls.py, estimate_mm.py, make_mm_tables.py and original member_estimates_mm.csv are unavailable; reconstructed estimates are explicitly not original historical estimates.",
+  "fresh_simulation_smoke": {
+    "status": "Execution/structure check only; tiny sample is not evidence of matching manuscript moments",
+    "steps": [
+      {
+        "stage": "study_c_smoke",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "simulate-c",
+          "--estimator",
+          "mm",
+          "--rematchings",
+          "1",
+          "--phis",
+          "0,.25,1",
+          "--max-pairs",
+          "3",
+          "--workers",
+          "2"
+        ],
+        "exit_code": 0,
+        "seconds": 10.014795064926147,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/study_c_smoke.log"
+      },
+      {
+        "stage": "analyze_c_smoke",
+        "command": [
+          "/private/tmp/rp_section7_review/venv/bin/python",
+          "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/10_Section7.py",
+          "analyze-c",
+          "--estimator",
+          "mm",
+          "--smoke"
+        ],
+        "exit_code": 0,
+        "seconds": 1.805412769317627,
+        "log": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/logs/analyze_c_smoke.log"
+      }
+    ],
+    "rows": 36,
+    "expected_rows": 36,
+    "max_distance_complement_error": 0.0,
+    "max_benchmark_complement_error": 0.0,
+    "metadata": {
+      "status": "fresh simulation; historical MM implementation unavailable",
+      "arguments": {
+        "estimator": "mm",
+        "rematchings": 1,
+        "phis": "0,.25,1",
+        "workers": 2,
+        "seed": 7103,
+        "mode": "base",
+        "tremble": 0.02,
+        "max_pairs": 3
+      },
+      "phis": [
+        0.0,
+        0.25,
+        1.0
+      ],
+      "n_member_waves": 2608,
+      "n_pairs": 36,
+      "estimates": "/private/tmp/rp-draft-validation-20261122-j6vh27io/section7/estimation/member_estimates_mm.csv",
+      "estimates_sha256": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+      "data": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data",
+      "observed_choices": "raw coord_x/coord_y in thousand KRW, no grid snapping",
+      "observed_prices": "normalized by observed own expenditure, matching the main R revealed-preference comparisons",
+      "max_raw_budget_residual": 0.0017905926372396852,
+      "max_observed_budget_residual": 2.220446049250313e-16,
+      "common_random_numbers": "matchings, budgets, member disturbances, trembles, donor assignments fixed across phi",
+      "schedule_sha256": "6919930664ef6130502e6538a396321e44dab451232266e4d538807b92a916b5",
+      "elapsed_seconds": 9.301659107208252
+    }
+  },
+  "production_files_still_unchanged_after_smoke": true
+}

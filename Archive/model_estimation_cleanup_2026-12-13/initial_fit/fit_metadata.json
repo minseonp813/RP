@@ -1,0 +1,78 @@
+{
+  "rho_bounds": [
+    0.005,
+    10.0
+  ],
+  "r_bounds": [
+    0.001,
+    10000.0
+  ],
+  "phi_bounds": [
+    0,
+    1
+  ],
+  "boundary_relative_tolerance": 0.001,
+  "phi_boundary_tolerance": 1e-06,
+  "tremble": 0.0,
+  "quadrature_nodes": 48,
+  "grid_alternatives": 101,
+  "group_noise": "Model-implied from jointly estimated individual precisions and phi; no free group noise",
+  "optimizer": "L-BFGS-B; original MM/MLE multistarts plus original joint estimate reevaluated under zero tremble",
+  "maxiter_per_start": 500,
+  "optimizer_ftol": 1e-13,
+  "optimizer_gtol": 1e-07,
+  "utility_log_rho_derivative_step": 1e-05,
+  "gradient": "Analytic Gaussian probability score and chain rule; central difference only for normalized-utility taste derivative",
+  "conditional_phi_slice_grid_points": 101,
+  "conditional_phi_flat_range_tolerance": 1e-08,
+  "phi_slice_refinement": "If a better fixed-nuisance phi point is found, restart all five parameters; at most six combined phi/stationarity rounds",
+  "phi_slice_refinement_gain_tolerance": 1e-06,
+  "stationarity_refinement_projected_gradient_tolerance": 0.001,
+  "joint_refinement_max_rounds": 6,
+  "sources": {
+    "members_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble/results/section7/estimation/member_estimates_mm.csv",
+      "sha256": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc"
+    },
+    "members_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble/results/section7/mle_individual/estimation/member_estimates.csv",
+      "sha256": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914"
+    },
+    "conditional_phi_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+      "sha256": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15"
+    },
+    "conditional_phi_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7_no_tremble/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+      "sha256": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3"
+    }
+  },
+  "data_sha256": {
+    "base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "source_sha256": {
+    "estimate_joint.py": "d25474bdf9889e8309cd4cf9c29b6edebe2f9364713982ff98e373a7d88f6924",
+    "estimate_model.py": "48d5e548b50fec6dcf78cf9a11eaace45a78c2f136c56872a2ad7791eb5f57f0",
+    "estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1"
+  },
+  "estimator": "Joint five-parameter pair-wave maximum likelihood",
+  "n_pairs": 652,
+  "n_pair_waves": 1304,
+  "n_members": 2608,
+  "n_individual_choices": 46944,
+  "n_group_choices": 23472,
+  "n_unique_choices": 70416,
+  "n_converged": 1303,
+  "phi_conditionally_flat_count": 18,
+  "input_uncertainty": "All five parameters are jointly estimated; no bootstrap intervals computed",
+  "phi_missing_interpretation": "Fixed-nuisance phi slice flat at the fitted four member parameters; not a nuisance-profile confidence interval",
+  "elapsed_seconds_current_invocation": 686.0222189426422,
+  "resumed_pair_waves": 0,
+  "output_sha256": {
+    "pair_estimates.csv": "fe206c832a7cc9fdd221836fb03149cd7264f45017122b40282b0a3be9fd8ec1",
+    "member_estimates.csv": "9575bb6c504e7973faa09ca8c4bf7ee938a2b6427da5120a8d58f2d0f37086b7",
+    "optimizer_starts.csv": "1aee938fdec71fa71fbbf89f4c422fcb318a97a6d18b2cb3e72d5b22d55ce16f"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "all_passed": true,
+  "independent_regression_columns": 6,
+  "numeric_tolerance": 1e-10,
+  "n": 2560,
+  "clusters": 64,
+  "inline_table_matches_generator": true,
+  "draft_files_unchanged": true,
+  "draft_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Overleaf/main_v3.tex": "f24e412aeb12dc113ba3680866ca5978e64a4664ffaa683971185c16f5d323d9",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Overleaf/main_v3.pdf": "1aa253d94ca6d1d5589d910be7c859ef35279fb12087cc34cb53c10e716d32fe",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex": "3cac04b75595c4f7593e6002aad9c4a7fb9cdc1c77809593dfee39ce7affec4d"
+  },
+  "outline_sha256": "f1fd85a74baeba5a6277f1f726d89776f726d1da1cf18c36d36f09a90ccab524",
+  "appendix_histograms": {
+    "rho": {
+      "denominator": 2608,
+      "reported": 2608,
+      "histogram_count": 2608,
+      "histogram_percent_sum": 100.0
+    },
+    "r": {
+      "denominator": 2608,
+      "reported": 2608,
+      "histogram_count": 2608,
+      "histogram_percent_sum": 100.0
+    },
+    "phi": {
+      "denominator": 1304,
+      "reported": 1244,
+      "histogram_count": 1244,
+      "histogram_percent_sum": 95.39877300613497
+    }
+  },
+  "appendix_independent_summary_check": true,
+  "compiled_pages": 3,
+  "tex_warnings": 0,
+  "scatter_figure": {
+    "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+    "sha256": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee",
+    "source_hashes_verified": true,
+    "figure_number": 2,
+    "n_member_waves": 1786,
+    "n_pair_waves": 893,
+    "visual_review_passed": true,
+    "reference_lines": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "alignment_markers": {
+      "sample": "All 2,560 defined-alignment member-waves, including exact alpha=.5",
+      "classification": "Higher CCEI if ccei_i>=ccei_j; ties both higher",
+      "higher_marker": "hollow red diamond",
+      "lower_marker": "filled red diamond",
+      "coordinates": "y=group mean alignment; x=(y-pooled OLS intercept)/pooled OLS slope",
+      "interpretation": "Alignment-matched weights, not group mean estimated weights"
+    },
+    "fit_line_color": "black"
+  }
+}

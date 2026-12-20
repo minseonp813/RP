@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "checks": 1257,
+  "failed": [],
+  "outcome": "Joint fitted phi_hat",
+  "reported_pair_waves": 1244,
+  "candidates": 46,
+  "code_review": "Manual source review confirmed inner training-fold imputation/scaling and no outer holdout outcomes in tuning or baselines; fresh fold and outer-fit predictions independently reproduced.",
+  "completed_utc": "2026-11-22 17:24:19 UTC"
+}

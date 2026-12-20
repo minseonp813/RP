@@ -1,0 +1,1410 @@
+{
+  "source": {
+    "path": "Overleaf/main_v3.tex",
+    "exists": true,
+    "size": 248714,
+    "sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c"
+  },
+  "method": "Masked comment environments and unescaped percent comments; followed input/include and csname @@input recursively; inventoried active float environments and brace-balanced captions; numbered in document order with appendix reset. Independently checked AUX numbering. The frozen baseline source and checked assets match production by SHA-256. No production changes.",
+  "counts": {
+    "main": {
+      "figure": 9,
+      "table": 4
+    },
+    "appendix": {
+      "figure": 12,
+      "table": 7
+    }
+  },
+  "asset_occurrences": 50,
+  "missing_assets": [],
+  "recursive_source_files": [
+    {
+      "path": "Overleaf/main_v3.tex",
+      "exists": true,
+      "size": 248714,
+      "sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c"
+    },
+    {
+      "path": "Overleaf/style.tex",
+      "exists": true,
+      "size": 3970,
+      "sha256": "ff6b5aac68db9b88d3d1b033c2141cfe104f802a7f65ff73f38d7f354f39ac74"
+    },
+    {
+      "path": "Overleaf/intro_v2.tex",
+      "exists": true,
+      "size": 41955,
+      "sha256": "0e0ad44acf30d8ac60d94806d0f95fc2dc764b06f4e75ed548af5ee3c56c7877"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_ccei_summary_IminusM.tex",
+      "exists": true,
+      "size": 1331,
+      "sha256": "3c44bb99ca09e19a8b684160bbf707d6d7e2fca3f5097c2e04ae5f419f624840"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_attrition_balance.tex",
+      "exists": true,
+      "size": 1564,
+      "sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_bargainingCCEI_M.tex",
+      "exists": true,
+      "size": 3009,
+      "sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16"
+    },
+    {
+      "path": "Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex",
+      "exists": true,
+      "size": 945,
+      "sha256": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_bargainingCCEI_buffers_M.tex",
+      "exists": true,
+      "size": 2482,
+      "sha256": "0b1608a40593e4a5b64c777d92dd3c12d2fc098b73918a31735710cc78059d07"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_correlation_IminusM.tex",
+      "exists": true,
+      "size": 1053,
+      "sha256": "067294ef3b2c055c49764c9c9d4ac7a69815ffc2422fa4fde36be6e8b14becc5"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_bargainingCCEI_mover_M.tex",
+      "exists": true,
+      "size": 3869,
+      "sha256": "88dbe7c3c8b2df228dff4ff401eff38b328702f0eb66f5efcefde833ea15470b"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_individual_ccei_change.tex",
+      "exists": true,
+      "size": 1622,
+      "sha256": "b36d9505140fd2d38792ebfffaaa8fa8a8bba7f42c7b5e2b8efd0e5150eebd13"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_bargaining_alternatives_M.tex",
+      "exists": true,
+      "size": 4234,
+      "sha256": "efa8f94680454fe447449f3cff2ce8f6035559dad8802145c9714b6329667f09"
+    },
+    {
+      "path": "Overleaf/tables_2025/table_bargainingCCEI_bothlow_M.tex",
+      "exists": true,
+      "size": 715,
+      "sha256": "3c6d2e74116a1fdee58fc7cd7f18d886eae0ae16168ae8d2c12c3b955fe015a7"
+    },
+    {
+      "path": "Overleaf/tables_2025/collective_ccei_ceiv_categories.tex",
+      "exists": true,
+      "size": 1146,
+      "sha256": "67469ad6491f1dac79b426dff83ecd6d4552ff121f29d5b3fed6c7d9e287776d"
+    }
+  ],
+  "include_edges": [
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "style",
+      "resolved": "Overleaf/style.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "intro_v2.tex",
+      "resolved": "Overleaf/intro_v2.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_ccei_summary_IminusM",
+      "resolved": "Overleaf/tables_2025/table_ccei_summary_IminusM.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_attrition_balance",
+      "resolved": "Overleaf/tables_2025/table_attrition_balance.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_bargainingCCEI_M",
+      "resolved": "Overleaf/tables_2025/table_bargainingCCEI_M.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/section7/tab_precision_table3_mm_compact",
+      "resolved": "Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_bargainingCCEI_buffers_M.tex",
+      "resolved": "Overleaf/tables_2025/table_bargainingCCEI_buffers_M.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_correlation_IminusM",
+      "resolved": "Overleaf/tables_2025/table_correlation_IminusM.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_bargainingCCEI_mover_M.tex",
+      "resolved": "Overleaf/tables_2025/table_bargainingCCEI_mover_M.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_individual_ccei_change",
+      "resolved": "Overleaf/tables_2025/table_individual_ccei_change.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_bargaining_alternatives_M.tex",
+      "resolved": "Overleaf/tables_2025/table_bargaining_alternatives_M.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/table_bargainingCCEI_bothlow_M.tex",
+      "resolved": "Overleaf/tables_2025/table_bargainingCCEI_bothlow_M.tex",
+      "exists": true
+    },
+    {
+      "from": "Overleaf/main_v3.tex",
+      "input": "tables_2025/collective_ccei_ceiv_categories.tex",
+      "resolved": "Overleaf/tables_2025/collective_ccei_ceiv_categories.tex",
+      "exists": true
+    }
+  ],
+  "floats": [
+    {
+      "kind": "figure",
+      "number": "1",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 274,
+      "caption": "Two rationalizable datasets that are not jointly rationalizable",
+      "label": "fig:rp_example_v8",
+      "all_labels": [
+        "fig:rp_example_v8"
+      ],
+      "assets": [],
+      "likely_generators": [
+        "Overleaf/main_v3.tex (TikZ drawing)"
+      ],
+      "provenance_status": "inline_TeX",
+      "notes_tex": "\\emph{Notes}: Solid budget lines and filled circles denote $\\mathcal D^A$. Dashed budget lines and open circles denote $\\mathcal D^B$. The dotted diagonal is the certainty line. Each dataset satisfies GARP. Panel (C) combines observations $k \\in \\mathcal D^A$ and $l \\in \\mathcal D^B$ on the same scale as Panels (A) and (B). Each choice is strictly inside the other's budget as $p^k \\cdot x^l < 1$ and $p^l \\cdot x^k < 1$. Thus, $x^k \\mathrel{P^0} x^l$ and $x^l \\mathrel{P^0} x^k$, which implies a WARP violation.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "2",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 419,
+      "caption": "\\textcolor{red}{Self-Reported Alignment and Revealed-Preference Distance}",
+      "label": "fig:validation",
+      "all_labels": [
+        "fig:validation"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/ccei_bargaining_whose_suggestion.png",
+          "exists": true,
+          "size": 130957,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/ccei_bargaining_had_individual_high.png",
+          "exists": true,
+          "size": 139100,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R"
+      ],
+      "provenance_status": "main_prepared_data_workflow; code_comments_use_older_figure_numbers",
+      "notes_tex": "\\emph{Notes}: Bars report the mean\nplacebo-adjusted revealed-preference distance index $I^*_{ig}=I_{ig}-M_{ig}$, with 95\\% confidence\nintervals. Since larger values of $I^*_{ig}$ indicate that individual\n$i$'s choices are farther from the group choices relative to the placebo benchmark, lower values\ncorrespond to \\textcolor{red}{closer alignment between individual and collective choices}.\nPanel (a) uses the survey question: ``During the collective choice\nexperiment, whose suggestions were most reflected in the final\nchoices?'' Panel (b) uses the survey question: ``If you had\nindividually made decisions under the same choice environments as\nin the group experiment, how similar do you think those decisions\nwould have been?'' Panel (b) restricts the sample to pairs with high\npreference disagreement, defined as $|RA_i-RA_j|$ at or above the\npooled-sample median, where $RA$ is the individual risk-aversion\nmeasure.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "3",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 510,
+      "caption": "Individual Preferences and a Collective Choice",
+      "label": "fig:collv2_mrs",
+      "all_labels": [
+        "fig:collv2_mrs"
+      ],
+      "assets": [],
+      "likely_generators": [
+        "Overleaf/main_v3.tex (TikZ drawing)"
+      ],
+      "provenance_status": "inline_TeX",
+      "notes_tex": "\\emph{Notes}: Both panels show the same indifference curves through an interior choice $x^t$ for differentiable, concave, and strictly increasing utilities $u_i$ (dashed) and $u_j$ (dotted). The solid line is the original group budget. In Panel (A), its slope lies between the two indifference-curve slopes at $x^t$. In Panel (B), $y$ is on the budget line and is strictly preferred to $x^t$ by both members.\\par}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "1",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 618,
+      "caption": "Summary Statistics Of Experimental Measures",
+      "label": "tab:ccei_summary",
+      "all_labels": [
+        "tab:ccei_summary"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_ccei_summary_IminusM.tex",
+          "exists": true,
+          "size": 1331,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do"
+      ],
+      "provenance_status": "main_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: Individual measures are reported at the student-wave level; group measures are reported at the pair-wave level. Risk aversion is the average demand share of the more expensive Arrow security. CCEI is the Critical Cost Efficiency Index, described in \\autoref{subsec:rationality}. CEIV is the varying-weight collective rationalizability index, described in \\autoref{subsec:collective_rationalizability}; its supplied values are reported to three decimal places. The placebo-adjusted distance is $I^*_{ig}=I_{ig}-M_{ig}$, where $M_{ig}$ is the mean placebo benchmark in \\autoref{eq:placebo}, averaging distances to all 651 non-own pairs in the same wave and assigning undefined donor distances one half. Its number of observations is smaller because actual distance $I_{ig}$ is undefined when the denominator in \\autoref{eqn:I_ig} is zero.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "2",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 698,
+      "caption": "Randomization Test and Sample Attrition",
+      "label": "tab:attrition_balance",
+      "all_labels": [
+        "tab:attrition_balance"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_attrition_balance.tex",
+          "exists": true,
+          "size": 1564,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do"
+      ],
+      "provenance_status": "main_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: Columns (1) and (2) report the coefficient and $p$-value from regressions of one randomly selected pair member's baseline characteristic on the partner's corresponding baseline characteristic, controlling for class fixed effects, with standard errors clustered at the class level. The randomization-test joint statistic is a class-clustered Wald test that all twelve partner-characteristic coefficients are jointly zero. Columns (3) and (4) report baseline means for all students who participated in the baseline decision-making experiment and for students in the analysis sample, respectively. Column (5) reports the analysis-sample mean minus the baseline mean. $p$-values in column (6) come from regressions of each characteristic on an analysis-sample indicator in the stacked baseline and analysis samples, with standard errors clustered at the class level to account for within-class dependence and the overlap between samples. For math score and Big Five personality measures, means and attrition $p$-values are computed among students with nonmissing valid values (baseline $N=1,546$; analysis-sample $N=1,286$); height uses the nonmissing observations (baseline $N=1,444$; analysis-sample $N=1,304$), and all other rows use the full samples reported in the $N$ row. The same valid-value restriction is used for the corresponding randomization-test regressions. The joint test for sample attrition regresses an indicator for inclusion in the analysis sample on all listed characteristics and tests that all coefficients are jointly zero, with standard errors clustered at the class level. Math score and Big Five regressions use 63 classes; the other regressions use 64. The joint attrition test uses 1,422 complete observations from 63 classes.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "4",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 723,
+      "caption": "Revealed Preference Distance By Members' CCEI",
+      "label": "fig:cdf_rp_distance",
+      "all_labels": [
+        "fig:cdf_rp_distance"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/ccei_IminusM_by_higher_ccei_bar.png",
+          "exists": true,
+          "size": 118341,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/ccei_IminusM_by_higher_ccei_cdf.png",
+          "exists": true,
+          "size": 172094,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R"
+      ],
+      "provenance_status": "main_prepared_data_workflow; code_comments_use_older_figure_numbers",
+      "notes_tex": "\\emph{Notes}: Both panels use 2,560 student-wave observations. Both panels use class-adjusted placebo-adjusted revealed preference distance ($I-M$), obtained by subtracting each observation’s estimated class effect and adding back the average class effect across all observations. Class effects are estimated by regressing $I-M$ on class fixed effects and the higher-CCEI indicator. Both members are classified as higher CCEI when their individual CCEIs are equal. Panel (a) reports means and 95\\% confidence intervals for lower- and higher-CCEI members. Statistical significance of the difference in means uses class-clustered standard errors from the regression from which class effects are obtained. Panel (b) reports empirical CDFs of the class-adjusted placebo-adjusted distances. The Kolmogorov–Smirnov test results are presented. +, *, and ** denote $p<0.10$, $p<0.05$, and $p<0.01$, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "3",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 744,
+      "caption": "Individual Rationality and Revealed-Preference Distance",
+      "label": "tab:pref_agg_ccei",
+      "all_labels": [
+        "tab:pref_agg_ccei"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_bargainingCCEI_M.tex",
+          "exists": true,
+          "size": 3009,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do"
+      ],
+      "provenance_status": "main_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The table reports results from estimating \\autoref{eqn:individual_distance}. In Columns (1)--(3), the higher-CCEI indicator equals one if an individual's CCEI is greater than or equal to her partner's. Columns (4)--(6) replace this indicator with $CCEI_i-CCEI_j$. All columns include 1,256 students whose pairs have valid observations in both waves and 48 students with an observation in only one wave. Columns (2), (3), (5), and (6) include individual controls—math score, height, and the Big Five personality traits—together with their within-pair differences and missing-value indicators. Friendship controls include friendship-network out-degree and in-degree, together with their within-pair differences. Gender-composition controls are included in Columns (2) and (5), with same-sex pairs as the omitted category, and are absorbed by individual fixed effects in Columns (3) and (6). Corner and midpoint share controls include each member's shares of choices at exact corners and equal allocations, together with their within-pair differences. Standard errors are clustered at the class level and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "5",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 815,
+      "caption": "Joint Collective Outcomes",
+      "label": "fig:collective_joint_outcomes",
+      "all_labels": [
+        "fig:collective_joint_outcomes"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/joint_outcome_quadrants.pdf",
+          "exists": true,
+          "size": 36100,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R"
+      ],
+      "provenance_status": "main_prepared_data_workflow; code_comments_use_older_figure_numbers",
+      "notes_tex": "\\emph{Notes}: Points plot group CCEI and CEIV. Observations at identical coordinates within each outcome are combined, with marker size indicating the number of pair-waves. The solid diagonal marks CEIV$=$CCEI; dashed lines mark an index of one. The legend reports category counts and percentages of all 1,304 pair-waves from 652 pairs.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "6",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 830,
+      "caption": "Collective CCEI and CEIV by Members' Individual CCEI Category",
+      "label": "fig:ccei_ceiv",
+      "all_labels": [
+        "fig:ccei_ceiv"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/group_ccei_bar.pdf",
+          "exists": true,
+          "size": 5406,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/group_ccei_cdf.pdf",
+          "exists": true,
+          "size": 10594,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/group_ceiv_bar.pdf",
+          "exists": true,
+          "size": 5407,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/group_ceiv_cdf.pdf",
+          "exists": true,
+          "size": 9426,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R"
+      ],
+      "provenance_status": "main_prepared_data_workflow; code_comments_use_older_figure_numbers",
+      "notes_tex": "\\emph{Notes}: All panels use 1,304 pair-wave observations from 652 pairs. The top panels use class-adjusted group CCEI, obtained by subtracting each observation's estimated class effect and adding back the average class effect across all observations. Class effects are estimated by regressing group CCEI on class fixed effects and the pair-category indicators. Each member is High if her individual CCEI exceeds the median and Low otherwise. Low--Low, Low--High, and High--High contain 348, 608, and 348 pair-waves, respectively. Panel (a) reports means and 95\\% confidence intervals for each pair category. Statistical significance of differences in means is obtained using class-clustered standard errors from the same regression. Panel (b) reports empirical CDFs of the class-adjusted group CCEI. Panels (c) and (d) repeat the same procedure using group CEIV. The Kolmogorov--Smirnov test results are presented in the CDF panels. +, *, and ** denote $p<0.10$, $p<0.05$, and $p<0.01$, respectively.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "7",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 868,
+      "caption": "Individual Rationality and Joint Collective Outcomes",
+      "label": "fig:cei_ame_members",
+      "all_labels": [
+        "fig:cei_ame_members"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/figure8_lpm_ame_maximum.png",
+          "exists": true,
+          "size": 102131,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/figure8_lpm_ame_minimum.png",
+          "exists": true,
+          "size": 102932,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R"
+      ],
+      "provenance_status": "main_prepared_data_workflow; code_comments_use_older_figure_numbers",
+      "notes_tex": "\\emph{Notes}: The figure reports results from estimating \\autoref{eqn:CCEI_reg}. Points are marginal effects in percentage points for a one-standard-deviation increase in the indicated member's CCEI, where the standard deviations are 0.0582 for the higher CCEI and 0.1513 for the lower CCEI. From top to bottom within each outcome, triangles show class fixed effects (Class FE), hollow circles show class fixed effects with controls (Class FE + controls), and squares show pair fixed effects with controls (Pair FE + controls). Controls include a\nmixed-gender indicator; pair maxima and absolute within-pair differences\nin height, math scores, Big Five traits, friendship-network measures,\nand individual exact corner and midpoint choice shares; a friendship-link\nindicator; and missing-value indicators for math scores and Big Five traits. All three specifications use 1,304 pair-waves from 652 pairs in 64 classes. Horizontal bars are 95\\% confidence intervals based on class-clustered standard errors. Effects sum to zero across the four outcomes for each member and specification. \n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "4",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 944,
+      "caption": "Estimated Precision and Revealed-Preference Distance",
+      "label": "tab:precision_distance",
+      "all_labels": [
+        "tab:precision_distance"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/section7/tab_precision_table3_mm_compact.tex",
+          "exists": true,
+          "size": 945,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/10_Section7.py table4 --estimator mm",
+        "Code/section7/table_precision_distance.py",
+        "Code/section7/estimate_mm_reconstructed.py"
+      ],
+      "provenance_status": "missing_historical_MM_estimator_and_member_estimates; reconstruction_available",
+      "notes_tex": "\\emph{Notes}: Specifications, sample (2,560 member-waves), controls, fixed effects, and class-clustered standard errors as in \\autoref{tab:pref_agg_ccei}. The regressor is an indicator for $\\hat r_i \\geq \\hat r_j$ in Columns (1) to (3) and $\\log(\\hat r_i/\\hat r_j)$, standardized, in Columns (4) to (6). Control coefficients omitted. +, *, ** denote significance at the 10\\%, 5\\%, 1\\% levels.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "8",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 959,
+      "caption": "Revealed-Preference Alignment and the Collective Weight",
+      "label": "fig:simulation_matching",
+      "all_labels": [
+        "fig:simulation_matching"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/section7/fig_main9_mm.pdf",
+          "exists": true,
+          "size": 27915,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/10_Section7.py figure8",
+        "Code/section7/figure_main9.py"
+      ],
+      "provenance_status": "frozen_reference_and_fresh_reconstruction_distinct; default_output_name_differs_from_draft_asset",
+      "notes_tex": "\\emph{Notes}: Panel (a): 13,040 simulated pairs per $\\phi$ (ten re-matchings of the 1,304 member-waves within each wave), with observed individual choices and collective choices generated by \\autoref{eqn:pooled}; each point is a value of $\\phi$, plotted at the mean placebo-adjusted alignment $\\tfrac{1}{2} - I^{*}_{ig}$ of the higher-CCEI member (ties to both) and her mean collective weight $\\bar\\alpha_H$. The open diamond marks the empirical mean alignment of the higher-CCEI member in \\autoref{fig:cdf_rp_distance}, $0.534$, which the simulation reaches at $\\phi = 0.31$ with a weight of $0.64$. Panel (b): $10{,}000$ pairs drawn from the population of Online Appendix \\autoref{subsec:app_supplementary}, calibrated to the empirical distribution of individual CCEIs, with individual and collective choices simulated at $\\phi = 0.5$, near the transparency identified for that population; bin means of raw and placebo-adjusted alignment over ten bins of the model-implied weight $\\alpha_{ig}$. The dash-dotted line is the 45-degree line.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "9",
+      "scope": "main",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 989,
+      "caption": "Predictors of Alignment with the More Rational Member",
+      "label": "fig:clan_selected_boosting",
+      "all_labels": [
+        "fig:clan_selected_boosting"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/Figure_clan_selected_boosting_demographics.pdf",
+          "exists": true,
+          "size": 21316,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/Figure_clan_selected_boosting_network.pdf",
+          "exists": true,
+          "size": 19287,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/Figure_clan_selected_boosting_classroom.pdf",
+          "exists": true,
+          "size": 24740,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/11_1_ml_analysis_v2.R",
+        "Code/11_2_ml_plot.R"
+      ],
+      "provenance_status": "model_outputs_missing_and_current_plot_variable_selection_differs",
+      "notes_tex": "\\emph{Notes}: The figure reports selected results from the boosting specification of the Classification Analysis. The machine-learning model estimates how the effect of higher individual rationality on revealed preference distance varies across observations. We partition the estimated heterogeneity score into five quantile groups and compare the two extreme groups, corresponding to the bottom and top 20 percent of the score distribution. For each characteristic, points show the difference between its mean in the group with the less negative estimated coefficient on higher CCEI and its mean in the group with the more negative coefficient, divided by the full-sample standard deviation of that characteristic. Negative values indicate that larger values of the characteristic are associated with a smaller revealed preference distance index for the more rational individual, meaning that collective choices align more closely with the more rational individual's choices. Horizontal bars show 95\\% confidence intervals. Blue triangles indicate differences with adjusted $p<0.05$; open circles indicate otherwise.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A1",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1107,
+      "caption": "Photograph From The Fieldwork",
+      "label": "fig:photoshoot",
+      "all_labels": [
+        "fig:photoshoot"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/pblrealshot.jpeg",
+          "exists": true,
+          "size": 113943,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Existing fieldwork photograph/screenshot; not analysis-generated"
+      ],
+      "provenance_status": "static_input",
+      "notes_tex": "\\emph{Notes}: This photo was taken from the fieldwork. We rented laptops and set them up in participating classrooms. All sessions were computerized through oTree \\citep{Chenetal:2015:JBEF} on these laptops connected to a classroom Wi-Fi router. Four trained experimenters concurrently conducted sessions across participating classes in a school.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A2",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1117,
+      "caption": "Illustration Of The Experimental Design ",
+      "label": "fig:decition_problem_example",
+      "all_labels": [
+        "fig:decition_problem_example"
+      ],
+      "assets": [],
+      "likely_generators": [
+        "Overleaf/main_v3.tex (TikZ drawing)"
+      ],
+      "provenance_status": "inline_TeX",
+      "notes_tex": "\\emph{Notes}: This figure illustrates the decision environment faced by the subjects. The horizontal axis represents the values of $x_r$, and the vertical axis denotes the values of $x_b$. Points $A$, $B$, and $C$ represent possible portfolio choices on a common linear budget set corresponding to a given price pair $(p_r, p_b)$ with $p_r < p_b$. Portfolio $A$ lies on the $45^\\circ$ line (dashed), yielding a constant return regardless of the realized state. Portfolio $B$ corresponds to the case where all wealth is allocated to the cheaper security associated with state $r$. Portfolio $C$ represents an intermediate allocation between $A$ and $B$. The figure also illustrates the risk-aversion measure $ra^k$ introduced in \\autoref{subsec:risk_aversion}. Since $p_r < p_b$, $x_b$ is the more expensive asset and $ra^k = x_b^k / (x_r^k + x_b^k)$ for any choice $x^k$ on this budget. Portfolio $A$ on the $45^\\circ$ line yields $ra^A = 1/2$, the maximum value of the measure, reflecting extreme risk aversion. Portfolio $B$ at the corner where all wealth is on the cheaper asset yields $ra^B = 0$, the minimum, reflecting risk neutrality or risk seeking. Portfolio $C$ lies between the two and yields $ra^C = 1/4$. The measure thus takes values in $[0, 1/2]$, with larger values indicating greater risk aversion.\n\nBecause the two states are equally likely, a choice with $ra^k > 1/2$ is first-order stochastically dominated by any choice on the same budget with $ra^k < 1/2$. In our data, 22.89\\% of individual decisions (6,477 out of 28,294) and 21.12\\% of group decisions (2,988 out of 14,148) fall in this dominated region; relaxing the cutoff to $0.6$ to allow for trembling around the $45^\\circ$ line reduces these counts to 2,276 and 812, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A3",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1146,
+      "caption": "Illustration of the Experiment",
+      "label": "fig:screenshot",
+      "all_labels": [
+        "fig:screenshot"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/expshot.png",
+          "exists": true,
+          "size": 111757,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Existing fieldwork photograph/screenshot; not analysis-generated"
+      ],
+      "provenance_status": "static_input",
+      "notes_tex": "\\emph{Notes}:\nGiven the budget line (i.e., determined by the prices of two Arrow securities), the students select a point along the line. Each axis is measured in Korean Won, where 1,000 KRW corresponds to 0.72 USD.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A4",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1159,
+      "caption": "CDF Of Individual And Group CCEIs",
+      "label": "fig:cdf_ind_group_ccei",
+      "all_labels": [
+        "fig:cdf_ind_group_ccei"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/figure_individual_ccei_cdf_baseline_endline.png",
+          "exists": true,
+          "size": 81738,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_group_ccei_cdf_baseline_endline.png",
+          "exists": true,
+          "size": 81068,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: This figure presents the cumulative distribution functions of individual- and group-level rationality, measured by the Critical Cost Efficiency Index (CCEI), at baseline and endline experiments.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A5",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1179,
+      "caption": "CDF Of Individual And Group Risk Aversion",
+      "label": "fig:cdf_ind_group_ra",
+      "all_labels": [
+        "fig:cdf_ind_group_ra"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/figure_individual_ra_cdf_baseline_endline.png",
+          "exists": true,
+          "size": 93474,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_group_ra_cdf_baseline_endline.png",
+          "exists": true,
+          "size": 94703,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: This figure presents the cumulative distribution functions of individual- and group-level risk aversion at baseline and endline experiments. Risk aversion is measured as the average share allocated to the relatively more expensive asset across the 18 relevant allocation decisions.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A6",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1200,
+      "caption": "Histogram of Placebo-Adjusted Revealed-Preference Distance",
+      "label": "fig:hist_bargaining_index",
+      "all_labels": [
+        "fig:hist_bargaining_index"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/hist_IminusM_ig.png",
+          "exists": true,
+          "size": 129146,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The histogram plots $I^*_{ig}=I_{ig}-M_{ig}$, pooling 2,560 student-wave observations with defined actual distance across baseline and endline. Distributions are shown separately for higher- and lower-CCEI members; both members are classified as higher CCEI in a tie. Each distribution uses bins of width 0.05, with percentages normalized within the corresponding member category. The benchmark $M_{ig}$ averages distances to all 651 non-own pairs in the same wave, assigning undefined donor distances one half. Negative values indicate that the member's own group choices are closer to her individual choices than the placebo benchmark predicts.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A7",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1213,
+      "caption": "Explained Variation in Revealed-Preference Distance in \\autoref{tab:pref_agg_ccei}",
+      "label": "fig:shapley_I_ig",
+      "all_labels": [
+        "fig:shapley_I_ig"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/figure_A7/table3_col2.pdf",
+          "exists": true,
+          "size": 5197,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_A7/table3_col3.pdf",
+          "exists": true,
+          "size": 5196,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_A7/table3_col5.pdf",
+          "exists": true,
+          "size": 5196,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_A7/table3_col6.pdf",
+          "exists": true,
+          "size": 5188,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure_A7/legend.pdf",
+          "exists": true,
+          "size": 4730,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The panels decompose the overall regression $R^2$ from the specifications in Columns (2), (3), (5), and (6) of \\autoref{tab:pref_agg_ccei}, respectively.  Each segment reports its $R^2$ contribution and, in parentheses, its share of total explained variation. The exact Shorrocks--Shapley decomposition averages each block's incremental contribution over all orders of including variables in each block, treating fixed effects as one block. The individual-CCEI block contains the higher-CCEI indicator in Panels (a)--(b) and the signed within-pair CCEI difference in Panels (c)--(d). The remaining blocks contain individual and friendship characteristics including missing-value indicators, corner/midpoint choice shares, the placebo benchmark $M_{ig}$, and class or individual fixed effects.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A8",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1248,
+      "caption": "Placebo Test for \\autoref{tab:pref_agg_ccei}",
+      "label": "fig:placebo_reassignment_bothhigh",
+      "all_labels": [
+        "fig:placebo_reassignment_bothhigh",
+        "fig:placebo_higher_class",
+        "fig:placebo_higher_individual",
+        "fig:placebo_difference_class",
+        "fig:placebo_difference_individual"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/figure4_placebo_col2.pdf",
+          "exists": true,
+          "size": 15404,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure4_placebo_col3.pdf",
+          "exists": true,
+          "size": 15462,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure4_placebo_col5.pdf",
+          "exists": true,
+          "size": 15014,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/figure4_placebo_col6.pdf",
+          "exists": true,
+          "size": 15263,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/06_Tables_Main.do",
+        "Code/07_Figures_Main.R (columns2/3)",
+        "Code/09_Figures_Appendix.R (columns5/6)",
+        "Code/programs/estimate_table3_placebo.R",
+        "Code/programs/plot_table3_placebo.R"
+      ],
+      "provenance_status": "both_main_and_appendix_figure_scripts_needed; two_current_reference_lines_stale",
+      "notes_tex": "\\emph{Notes}: Panels (a), (b), (c), and (d) report 500 placebo coefficients on the higher-CCEI indicator from Columns (2), (3), (4) and (5) of \\autoref{tab:pref_agg_ccei}, respectively. In each placebo sample, a pair is randomly matched with another pair from the same wave excluding itself. We re-calculate the revealed preference distance measure by combining individual choices with choices of the placebo pair. Individual CCEIs, covariates, and the full-donor benchmark $M_{ig}$ remain fixed from \\autoref{tab:pref_agg_ccei}. Columns (5) and (6) appear in Appendix \\autoref{fig:placebo_reassignment_cceidiff}. Red lines mark the actual-choice coefficients under the identical specification and sample.\n}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A9",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1287,
+      "caption": "Parametric Simulation Benchmark for Revealed-Preference Distance",
+      "label": "fig:simulation_V1",
+      "all_labels": [
+        "fig:simulation_V1"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/Ihat_rho0.3and0.7_gi30_gj30_gg30_L200_n50_B100.png",
+          "exists": true,
+          "size": 283348,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Historical fixed-CRRA generator not found",
+        "Code/99_17_alpha_i_minus_m.py explicitly reconstructs supplied figure scenario; not exact original draw"
+      ],
+      "provenance_status": "exact_original_executable_choice_arrays_and_seed_missing",
+      "notes_tex": "\\emph{Notes}: This figure reports a Monte Carlo benchmark connecting the nonparametric revealed-preference distance to a parametric collective model. For each true preference weight $\\alpha \\in \\{0,0.1,\\ldots,1\\}$, we generate $B=100$ independent datasets. In each dataset, two individuals face 50 randomly drawn budget sets; on each budget line, choices are made from a 200-point grid of feasible portfolio allocations. Individual utilities are CRRA, with risk-aversion parameters $\\rho_1=0.3$ and $\\rho_2=0.7$, following the portfolio-choice setting of \\citet{Choietal:2007:AER}. Individual choices are drawn from a logit rule over the grid with precision $\\gamma=30$, so choices are close to utility maximization and individual CCEIs are high. Group choices are drawn from the same logit rule using the collective utility $U_g=\\alpha U_1+(1-\\alpha)U_2$, where $\\alpha$ is individual 1's true parametric preference weight. For each simulated dataset, we compute the CCEIs for the group dataset, the group dataset combined with individual 1's dataset, the group dataset combined with individual 2's dataset, and the combined dataset containing both individuals and the group; we then calculate $I_{1g}$ using \\autoref{eqn:I_ig}. The vertical axis plots $1-I_{1g}$, so larger values indicate closer alignment of collective choices with individual 1's preferences and can be compared directly with $\\alpha$. Blue dots denote the Monte Carlo mean of $1-I_{1g}$ across simulations. Shaded bands show the 10--90\\% and 5--95\\% quantile ranges. The red dashed line is the 45-degree benchmark $y=\\alpha$. Red annotations under the x-axis report the share of simulations in which the index is undefined because the denominator in \\autoref{eqn:I_ig} is zero.}\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A10",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1298,
+      "caption": "Explained Variation in Joint Collective Outcomes",
+      "label": "fig:shapley_joint_outcomes",
+      "all_labels": [
+        "fig:shapley_joint_outcomes"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/joint_outcome_shapley.pdf",
+          "exists": true,
+          "size": 8408,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: Each bar decomposes the overall regression $R^2$ for one of the four joint-outcome indicators in \\autoref{fig:cei_ame_members}. Panel (a) uses class fixed effects and controls; Panel (b) uses pair fixed effects and controls. The exact Shorrocks--Shapley decomposition averages each block's incremental contribution over all orders of inclusion, using all 32 coalitions of five blocks on the same sample. The blocks contain both individual CCEIs; student characteristics including missing-value indicators; friendship measures; corner/midpoint choice shares; and fixed effects. Each segment reports its $R^2$ contribution and, in parentheses, its share of total explained variation.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A11",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1311,
+      "caption": "Individual Rationality and Joint Collective Outcomes",
+      "label": "fig:cei_ame_members_mlogit",
+      "all_labels": [
+        "fig:cei_ame_members_mlogit"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/figure6_a_ame_maximum.png",
+          "exists": true,
+          "size": 99262,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/figure6_a_ame_minimum.png",
+          "exists": true,
+          "size": 100307,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The figure reports results from a pooled four-category multinomial-logit model, as an alternative to the four separate linear probability models in \\autoref{fig:cei_ame_members}. Class fixed effects and controls follow the first two specifications in \\autoref{tab:collective_ccei_ceiv_categories}. Pair-fixed-effects results are omitted because the multinomial-logit model with pair dummies did not converge with only two observations per pair. Horizontal bars are 95\\% normal confidence intervals based on class-clustered standard errors. Effects sum to zero across the four outcomes for each member and specification.\n\\end{minipage}"
+    },
+    {
+      "kind": "figure",
+      "number": "A12",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1333,
+      "caption": "Alternative Rationality Measures and Joint Collective Outcomes",
+      "label": "fig:joint_outcomes_alternative_rationality",
+      "all_labels": [
+        "fig:joint_outcomes_alternative_rationality"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/alternative_HM_lpm_ame_maximum.png",
+          "exists": true,
+          "size": 111278,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/alternative_HM_lpm_ame_minimum.png",
+          "exists": true,
+          "size": 112838,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_maximum.png",
+          "exists": true,
+          "size": 118190,
+          "type": "figure_asset"
+        },
+        {
+          "path": "Overleaf/figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_minimum.png",
+          "exists": true,
+          "size": 119286,
+          "type": "figure_asset"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do",
+        "Code/09_Figures_Appendix.R"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The figure repeats the three linear probability specifications in \\autoref{fig:cei_ame_members}, replacing individual CCEIs with the HM index, $1-HM/18$, in the top row and RevMaxMPI, $1-MaxMPI$, in the bottom row. Both indices are oriented so that higher values indicate greater rationality. All other specification details follow those in \\autoref{fig:cei_ame_members}. The pooled-sample standard deviations for the higher and lower individual indices are 0.0466 and 0.0857 for HM, and 0.0860 and 0.1779 for RevMaxMPI, respectively. Horizontal bars are 95\\% confidence intervals based on standard errors clustered at the class level. Effects sum to zero across categories for each member, measure, and specification.\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A1",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1513,
+      "caption": "Sensitivity to Buffers around Corner and Equal-Allocation Choices",
+      "label": "tab:pref_agg_ccei_buffers",
+      "all_labels": [
+        "tab:pref_agg_ccei_buffers"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_bargainingCCEI_buffers_M.tex",
+          "exists": true,
+          "size": 2482,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The table reports results from estimating specifications in \\autoref{tab:pref_agg_ccei} using different threshold to construct the corner and mid point choice shares. For payoff share $q=x/(x+y)$ and buffer $b$, a corner satisfies $q\\leq b$ or $q\\geq1-b$, and an equal allocation satisfies $|q-0.5|\\leq b$. Panels A, B, and C use $b=0$, $0.025$, and $0.05$, respectively. Panel A reproduces Columns (2), (3), (5), and (6) of \\autoref{tab:pref_agg_ccei}. Standard errors are clustered at the class level and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively. For more details about control variables, see the notes in \\autoref{tab:pref_agg_ccei}.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A2",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1527,
+      "caption": "Correlation Table",
+      "label": "tab:corr_ihat",
+      "all_labels": [
+        "tab:corr_ihat"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_correlation_IminusM.tex",
+          "exists": true,
+          "size": 1053,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: This table reports pairwise correlations among baseline\nindividual characteristics. The preference distance column uses the placebo-adjusted index $I^*_{ig}=I_{ig}-M_{ig}$. +, *, and ** denote significance at the 10\\%, 5\\%, and\n1\\% levels, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A3",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1540,
+      "caption": "Individual Rationality and Revealed-Preference Distance by Mover Status",
+      "label": "tab:bargaining_ccei_ihat_mover",
+      "all_labels": [
+        "tab:bargaining_ccei_ihat_mover"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_bargainingCCEI_mover_M.tex",
+          "exists": true,
+          "size": 3869,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The table reports results from estimating \\autoref{eqn:individual_distance}, adding mover status and its interaction with the rationality measure to each specification in \\autoref{tab:pref_agg_ccei}. $Mover_i$ equals one if the individual was assigned to move seats for the collective-choice rounds. Standard errors are clustered at the class level and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively. For more details about control variables, see the notes in \\autoref{tab:pref_agg_ccei}.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A4",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1555,
+      "caption": "Individual Characteristics and Changes in CCEI",
+      "label": "tab:individual_ccei_change",
+      "all_labels": [
+        "tab:individual_ccei_change"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_individual_ccei_change.tex",
+          "exists": true,
+          "size": 1622,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The dependent variable is the change in individual CCEI from baseline to endline. Each column reports an individual-level OLS regression using the 1,256 students observed in both waves, with one observation per student. Column (1) includes baseline gender, height, math score, the five personality measures, and friendship-network out-degree and in-degree. Column (2) additionally includes changes in math score, out-degree, and in-degree. Missing baseline math and personality values are set to zero, with corresponding missing-value indicators included; their coefficients and the constant are omitted from the exposition. Standard errors are clustered across 64 classes and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A5",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1570,
+      "caption": "Alternative Measures of Rationality and Preference Distance",
+      "label": "tab:pref_agg_alternatives",
+      "all_labels": [
+        "tab:pref_agg_alternatives"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_bargaining_alternatives_M.tex",
+          "exists": true,
+          "size": 4234,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The table reports results from estimating \\autoref{eqn:individual_distance} using alternative measures of individual rationality and preference distance. Panel A measures individual rationality as $FGARP_i=1-HM_i/18$, where $HM_i$ counts the observations removed to restore GARP; the continuous regressor for the rationality difference is $HM_j-HM_i=18(FGARP_i-FGARP_j)$. Panel B uses $RevMaxMPI_i=1-MaxMPI_i$, and Panel C uses CCEI. Panels A and B use HM- and MaxMPI-based revealed-preference distances, respectively; Panel C uses the normalized risk-aversion distance defined in Equation \\eqref{eqn:simple_measure}. Every column controls for the corresponding placebo benchmark $M_{ig}$ and uses the corresponding measures of higher rationality and rationality differences. The rest of the specifications and controls follow those in \\autoref{tab:pref_agg_ccei}. Standard errors are clustered at the class level and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A6",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1587,
+      "caption": "Individual Rationality and Revealed-Preference Distance: Strictly Higher CCEI",
+      "label": "tab:pref_agg_ccei_bothlow",
+      "all_labels": [
+        "tab:pref_agg_ccei_bothlow"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/table_bargainingCCEI_bothlow_M.tex",
+          "exists": true,
+          "size": 715,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: The table repeats Columns (1)--(3) of \\autoref{tab:pref_agg_ccei}, defining $Higher\\ CCEI_i$ as one only when individual $i$'s CCEI is strictly greater than her partner's. The rest of the specifications and controls follow those in \\autoref{tab:pref_agg_ccei}. Standard errors are clustered at the class level and reported in parentheses. +, *, and ** denote significance at the 10\\%, 5\\%, and 1\\% levels, respectively.}\n\\end{minipage}"
+    },
+    {
+      "kind": "table",
+      "number": "A7",
+      "scope": "appendix",
+      "source": "Overleaf/main_v3.tex",
+      "source_line": 1603,
+      "caption": "Individual Rationality and Collective Outcomes",
+      "label": "tab:collective_ccei_ceiv_categories",
+      "all_labels": [
+        "tab:collective_ccei_ceiv_categories"
+      ],
+      "assets": [
+        {
+          "path": "Overleaf/tables_2025/collective_ccei_ceiv_categories.tex",
+          "exists": true,
+          "size": 1146,
+          "type": "table_fragment"
+        }
+      ],
+      "likely_generators": [
+        "Code/08_Tables_Appendix.do"
+      ],
+      "provenance_status": "appendix_prepared_data_workflow",
+      "notes_tex": "\\emph{Notes}: OLS regression coefficients have class-clustered standard errors in parentheses. All columns\nuse 1,304 pair-waves from 652 pairs in 64 classes. Low--High is omitted. Coefficients directly compare Low--Low and High--High pairs with Low--High pairs. High means individual CCEI exceeds\nthe pooled median across both waves (0.9806594), and Low otherwise, as in \\autoref{fig:ccei_ceiv}. Column (1) includes\nclass fixed effects; Column (2) adds full controls with class fixed effects; Column (3) uses full controls\nwith pair fixed effects.\n\nFull controls comprise pair maxima and absolute differences in math score, height, Big Five traits,\nnetwork degree, popularity, and exact corner/equal-allocation shares, with mixed-gender, friendship,\nand missing-value indicators. Risk-aversion controls and wave fixed effects are excluded.\nEstimates and category comparisons describe conditional associations. +, *, and ** denote significance\nat the 10\\%, 5\\%, and 1\\% levels.}\n\\end{minipage}"
+    }
+  ],
+  "preparation": {
+    "required_raw_inputs_and_helpers": [
+      {
+        "path": "Code/data/riskpreference_pre.dta",
+        "exists": true,
+        "size": 29160899
+      },
+      {
+        "path": "Code/data/riskpreference_post.dta",
+        "exists": true,
+        "size": 26390238
+      },
+      {
+        "path": "Code/data/NonCognitive_raw_pre.xlsx",
+        "exists": true,
+        "size": 551211
+      },
+      {
+        "path": "Code/data/NonCognitive_raw_post.xlsx",
+        "exists": true,
+        "size": 450860
+      },
+      {
+        "path": "Code/data/Cognitive_raw_pre_full.xlsx",
+        "exists": true,
+        "size": 151046
+      },
+      {
+        "path": "Code/data/Cognitive_raw_post.xlsx",
+        "exists": true,
+        "size": 210456
+      },
+      {
+        "path": "Code/data/Risk_Survey_raw_pre_full.xlsx",
+        "exists": true,
+        "size": 124432
+      },
+      {
+        "path": "Code/data/Risk_Survey_raw_post.xlsx",
+        "exists": true,
+        "size": 116962
+      },
+      {
+        "path": "Code/data/RAT_raw_pre.xlsx",
+        "exists": true,
+        "size": 263407
+      },
+      {
+        "path": "Code/data/RAT_raw_post.xlsx",
+        "exists": true,
+        "size": 257303
+      },
+      {
+        "path": "Code/data/network_survey.dta",
+        "exists": true,
+        "size": 2431627
+      },
+      {
+        "path": "Code/data/male.dta",
+        "exists": true,
+        "size": 16474
+      },
+      {
+        "path": "Code/programs/calculate_rp_indices.R",
+        "exists": true,
+        "size": 44754
+      },
+      {
+        "path": "Code/programs/build_placebo_donor_matrices.R",
+        "exists": true,
+        "size": 27042
+      },
+      {
+        "path": "Code/programs/rp_donor_costs.cpp",
+        "exists": true,
+        "size": 15530
+      },
+      {
+        "path": "Code/programs/calculate_cei.py",
+        "exists": true,
+        "size": 3591
+      },
+      {
+        "path": "Code/programs/CEI-files/cei.py",
+        "exists": true,
+        "size": 21570
+      }
+    ],
+    "optional_height": {
+      "path": "Code/data/height.dta",
+      "exists": true,
+      "size": 26486
+    },
+    "observed_R_version": "4.6.2",
+    "R_packages_missing_at_audit": [
+      "readxl",
+      "tidyverse"
+    ],
+    "R_packages_present_at_audit": [
+      "dplyr",
+      "haven",
+      "stringr",
+      "igraph",
+      "Rcpp",
+      "highs"
+    ],
+    "default_measure_set": [
+      "ccei",
+      "hm",
+      "maxmpi",
+      "ra"
+    ],
+    "existing_benchmark_directories": [
+      "hm",
+      "maxmpi",
+      "retained_ra"
+    ],
+    "retained_CCEI_source": "Code/results/placebo_normalized/placebo_donor_matrix.csv",
+    "retained_RA_source": "Code/results/benchmarks/retained_ra/ra_placebo_member_wave.dta",
+    "cache_compatibility": {
+      "saved_hm_and_maxmpi_manifest_version": 2,
+      "current_builder_manifest_version": 3,
+      "saved_numerical_code_md5": "8f5667ae21286792ef37883d0598bff1",
+      "current_numerical_code_md5": "8f5667ae21286792ef37883d0598bff1",
+      "saved_native_md5": "45d4cdbc0feb5f275d5e52243a7fc068",
+      "current_native_md5": "e0e7ba1f376838eb7e5b0fb6c763015a",
+      "saved_builder_md5": "050d7210ecb2cf0a87dc4da63f1d2d04",
+      "current_builder_md5": "6fc005886adb48dd4529cc2922f416c1",
+      "consequence": "Current 01 section 7 refuses reuse of the saved HM/MaxMPI caches. The absent CCEI/RA default directories would trigger new computations. Expensive benchmarks were not run."
+    },
+    "CEIV_external_input": {
+      "requested": {
+        "path": "TalkFile_ceiv_fresh_3dp.csv",
+        "exists": false,
+        "size": null
+      },
+      "available": {
+        "path": "TalkFile_ceiv_fresh_3dp.csv.csv",
+        "exists": true,
+        "size": 59206
+      },
+      "caller": "Code/programs/build_collective_analysis_sample.do:5",
+      "consequence": "Unmodified 06 fails at its first CEIV import. Scripts 01–05 calculate CEI, not this externally supplied CEIV solver output."
+    },
+    "performed": "Source, file metadata, environment availability, and small RDS manifest audit only; no preparation or donor computation."
+  },
+  "findings": [
+    {
+      "id": "current_numbering",
+      "text": "Main figures are 1–9. The former main Figure 4 placebo test is now Appendix A8 with all four panels. Current Figure 4 contains RP-distance means/CDFs. Code comments retain older figure numbers."
+    },
+    {
+      "id": "table2",
+      "draft_math_row": [
+        -0.066,
+        0.085,
+        2.64,
+        2.657,
+        0.017,
+        0.375
+      ],
+      "draft_joint_randomization": {
+        "chi2": 11.66,
+        "p": 0.473
+      },
+      "draft_joint_attrition": {
+        "F": 1.11,
+        "p": 0.368
+      },
+      "text": "The frozen current fragment contains the older math and joint-test values. Fresh 06/02 comparison belongs to runtime validation. The README predicts math coefficient −.067, randomization p=.080, attrition p=.395, and joint-test values 11.77/.464 and 1.11/.369; these predictions were not freshly estimated by this inventory audit."
+    },
+    {
+      "id": "table4",
+      "draft_higher_r_coefficients": [
+        -0.119,
+        -0.102,
+        -0.1
+      ],
+      "draft_log_ratio_coefficients": [
+        -0.067,
+        -0.058,
+        -0.058
+      ],
+      "draft_N": [
+        2560,
+        2560,
+        2560,
+        2560,
+        2560,
+        2560
+      ],
+      "draft_R2": [
+        0.292,
+        0.316,
+        0.261,
+        0.292,
+        0.317,
+        0.261
+      ],
+      "text": "Current draft Table 4 uses MM, not MLE. The original MM code and member estimates are missing; reconstructed MM results cannot establish exact historical reproduction."
+    },
+    {
+      "id": "A8_reference_lines",
+      "panels": [
+        {
+          "panel": "a",
+          "column": 2,
+          "pdf_actual": -0.077,
+          "table3_actual": -0.081,
+          "match": false
+        },
+        {
+          "panel": "b",
+          "column": 3,
+          "pdf_actual": -0.09,
+          "table3_actual": -0.09,
+          "match": true
+        },
+        {
+          "panel": "c",
+          "column": 5,
+          "pdf_actual": -0.228,
+          "table3_actual": -0.227,
+          "match": false
+        },
+        {
+          "panel": "d",
+          "column": 6,
+          "pdf_actual": -0.214,
+          "table3_actual": -0.214,
+          "match": true
+        }
+      ],
+      "text": "Values were extracted from the current standalone PDFs. Panels a/c were also rendered and visually confirmed. Their reference annotations disagree with Table 3."
+    },
+    {
+      "id": "A8_note",
+      "text": "The current note incorrectly describes all four coefficients as higher-CCEI indicators and lists Columns (2)/(3)/(4)/(5). The panels actually use Columns (2)/(3)/(5)/(6), with CCEI-difference coefficients in c/d. The note also references undefined label fig:placebo_reassignment_cceidiff."
+    },
+    {
+      "id": "A9_provenance",
+      "text": "The alpha driver explicitly states that the older figure executable, choice arrays, and random seed were not found. It reconstructs the caption settings using explicit new conventions and does not claim exact reproduction of the supplied Monte Carlo draw."
+    },
+    {
+      "id": "Section7_export",
+      "text": "figure_main9.py outputs results/section7/figures/fig8_reference.pdf or fig8_mm.pdf. The draft references Overleaf/figures_2025/section7/fig_main9_mm.pdf. The native wrapper does not copy that asset. Table 4 outputs likewise stay under Code/results/section7/tables."
+    },
+    {
+      "id": "ML_export",
+      "text": "The 11_2 plotter writes Code/results/figures/ML rather than Overleaf. Its variable selection and sign handling differ from the draft, and the current Table5/model inputs are missing."
+    }
+  ],
+  "frozen_baseline_root": "/private/tmp/rp-draft-validation-20261122-j6vh27io/baseline/Overleaf",
+  "frozen_baseline_identity": [
+    {
+      "relative": "main_v3.tex",
+      "baseline_exists": true,
+      "baseline_sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+      "production_sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+      "identical": true
+    },
+    {
+      "relative": "tables_2025/table_attrition_balance.tex",
+      "baseline_exists": true,
+      "baseline_sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+      "production_sha256": "c349016c0f0c64aa00d541f0ce535799f7e032e944b606d541a7a39a99eff7a3",
+      "identical": true
+    },
+    {
+      "relative": "tables_2025/table_bargainingCCEI_M.tex",
+      "baseline_exists": true,
+      "baseline_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+      "production_sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+      "identical": true
+    },
+    {
+      "relative": "tables_2025/section7/tab_precision_table3_mm_compact.tex",
+      "baseline_exists": true,
+      "baseline_sha256": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+      "production_sha256": "574e90b005533a09d7126027f239f08a9a5098e7ea1b651fd9599f2efb004057",
+      "identical": true
+    },
+    {
+      "relative": "figures_2025/Ihat_rho0.3and0.7_gi30_gj30_gg30_L200_n50_B100.png",
+      "baseline_exists": true,
+      "baseline_sha256": "f254ee8f46c42195dd46c77a569bca1e07731a37114c0b9da481705a481c1869",
+      "production_sha256": "f254ee8f46c42195dd46c77a569bca1e07731a37114c0b9da481705a481c1869",
+      "identical": true
+    }
+  ]
+}

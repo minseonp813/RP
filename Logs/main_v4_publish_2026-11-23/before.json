@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "main_v3.tex",
+      "sha256": "81ce2d84aec1be4373d45df7a1d9b03f105d39112e850165926031de4e48f484"
+    },
+    {
+      "path": "compile.sh",
+      "sha256": "d42c4eb308b0a61b762994ff5a23277168bb788014ecc7f114641e0816048012"
+    }
+  ],
+  "head": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+  "remote_head": "d6b860e8d371bb89ac070734bc6016a796a6831d"
+}

@@ -1,0 +1,726 @@
+{
+  "repository": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision",
+  "root": "main_v4.tex",
+  "snapshot_time_utc": "2026-11-23T13:31:44.521315+00:00",
+  "head": "d6b860e8d371bb89ac070734bc6016a796a6831d",
+  "dependency_count": 53,
+  "file_count_including_root": 54,
+  "files": [
+    {
+      "path": "bib.bib",
+      "sha256": "8706837dd7099e6a7003cba178936154fca3fd26e4c43632d4359bae6ec077cd",
+      "size_bytes": 31260,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/ccei_IminusM_by_higher_ccei_bar.png",
+      "sha256": "78c41966c1d4438f35656bde2698ec579df6f212f9a1a21b1f3c292805a8aeda",
+      "size_bytes": 118341,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/ccei_IminusM_by_higher_ccei_cdf.png",
+      "sha256": "eb9244cb385ccc3a9f18d4c99baf2aa8e881b3da878c3ceb8d50b9eb8ad47ef1",
+      "size_bytes": 172094,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/ccei_bargaining_had_individual_high.png",
+      "sha256": "e10ed787c15317629b34047d2cc0507c87b07aff49805308c1c92a111ad5eae5",
+      "size_bytes": 139100,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/ccei_bargaining_whose_suggestion.png",
+      "sha256": "36e11088be3c4067e57e92e0e46fbb38a554c8d8443dec4d566d39ecba7be2be",
+      "size_bytes": 130957,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/alternative_HM_lpm_ame_maximum.png",
+      "sha256": "db01c80af92a090baa59548884154fe641c38a449db2afb4dd8ac720c371a4e9",
+      "size_bytes": 111278,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/alternative_HM_lpm_ame_minimum.png",
+      "sha256": "743e5b9d392ddd4d69fd2065071c7e00d52ba2573d86e17307a04bf088dbecf8",
+      "size_bytes": 112838,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_maximum.png",
+      "sha256": "d27388701dea33a745631f286dbdc3547a1786901abb378c3e523b59c7a63a28",
+      "size_bytes": 118190,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_minimum.png",
+      "sha256": "4a115f1321356136867997574cff7ead5d5d41744cdf803f78cbff7c1bf82674",
+      "size_bytes": 119286,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/figure6_a_ame_maximum.png",
+      "sha256": "cf91f82d44d4858a198b3a43200318e810fce8d280be3d70ed71569af2e8f7d8",
+      "size_bytes": 99262,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/figure6_a_ame_minimum.png",
+      "sha256": "6e3f5010358fc6a5e3d7d832d2c8024d315a6290b4b281db4fadebec30184155",
+      "size_bytes": 100307,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/figure8_lpm_ame_maximum.png",
+      "sha256": "09d34e261e1190109e3e354dfdf42a066c56bee11bc9aa43e43a7ac00f32d7f4",
+      "size_bytes": 102131,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/figure8_lpm_ame_minimum.png",
+      "sha256": "847329f245356e5e2b08d041a37b05af3bf0c63f5ba4708e0c052faf16bda1b9",
+      "size_bytes": 102932,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/group_ccei_bar.pdf",
+      "sha256": "d17b824f5faf712cac9153f14c43d37aa79a029c26b11f025282347c0d548e4d",
+      "size_bytes": 5406,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/group_ccei_cdf.pdf",
+      "sha256": "ade67dc7bbc2cb13a05c26cc14365c2b6a21f56735a96751bbdb439b682a0849",
+      "size_bytes": 10594,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/group_ceiv_bar.pdf",
+      "sha256": "34b74d6df68564637a23f11cfbb997503834a8a685fa7b2b761fbd7145656d8e",
+      "size_bytes": 5407,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/group_ceiv_cdf.pdf",
+      "sha256": "bef92721e9edc44e1d4e121d29f29b8c257033ae0016b441b795fa5a0cc0e444",
+      "size_bytes": 9426,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/joint_outcome_quadrants.pdf",
+      "sha256": "bed4ca514d27af543e2db736751f7cf6f1ea90e83dc7f844a9a51c7eeb0f644c",
+      "size_bytes": 36100,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/collective_rationality/joint_outcome_shapley.pdf",
+      "sha256": "905f1d696a68fba7a12d78104e0ec700475f2a8ff445820ef21cf8648095a444",
+      "size_bytes": 8408,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/expshot.png",
+      "sha256": "cc2dc8b448a77d7a2fad8a9f99a2b0d167d9073566eede0f23d0a8edcb4cc3a8",
+      "size_bytes": 111757,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure4_placebo_col2.pdf",
+      "sha256": "b0988ab1508d87078eacf8dbd23d09829975e06f0626b5e98bbc0f66567622a6",
+      "size_bytes": 15404,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure4_placebo_col3.pdf",
+      "sha256": "b24263d0529a9fcbb46695b6dd473921401baf7fa8f8ca353a1e8c994dcda3db",
+      "size_bytes": 15462,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure4_placebo_col5.pdf",
+      "sha256": "ebb960c2aef160704589b5b08174909617ec2c36a0f8682f24405d2df00e91e1",
+      "size_bytes": 15014,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure4_placebo_col6.pdf",
+      "sha256": "09da743cecde1518f8126b35fcb6558f07422c22a5a2cf022ab57cbd5097731d",
+      "size_bytes": 15263,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_A7/legend.pdf",
+      "sha256": "4bec07cebbd0e938ae22a3b4c197cdc65f5ea3552c2cec1527abe379905dbf66",
+      "size_bytes": 4730,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_A7/table3_col2.pdf",
+      "sha256": "9a8c265b74022a6def5e188b3967bd6a55241f24c071e4dd4bcd6c4d7f4cc4a4",
+      "size_bytes": 5197,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_A7/table3_col3.pdf",
+      "sha256": "767421e09ee471e7b2491b83eeae3fda5f71d83751dc38e39cffe5737946f266",
+      "size_bytes": 5196,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_A7/table3_col5.pdf",
+      "sha256": "ed8f902254985eadd2af744b050ade34eceadc0f886806cee8b16f20bdc4056f",
+      "size_bytes": 5196,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_A7/table3_col6.pdf",
+      "sha256": "845cae81b42d76a887dcb4bfbee4e80739a4c816bf6c6b961193c5add490663f",
+      "size_bytes": 5188,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_group_ccei_cdf_baseline_endline.png",
+      "sha256": "88cf222d34808d62c057a69d6899e38aba1db72d94c3deba269bdf0ff0e7f0c5",
+      "size_bytes": 81068,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_group_ra_cdf_baseline_endline.png",
+      "sha256": "e76344fee3a119964af8caf30164762a6ccb9d0012302e839022614fe76de783",
+      "size_bytes": 94703,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_individual_ccei_cdf_baseline_endline.png",
+      "sha256": "d4e00516d1352b6f09c8aa5d70697a611f683137695066e7ca737e4cca7b37a7",
+      "size_bytes": 81738,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/figure_individual_ra_cdf_baseline_endline.png",
+      "sha256": "c492795fd0931e4f476eda563094150997b2f1840d52ebb1fc523bd3e8444152",
+      "size_bytes": 93474,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/hist_IminusM_ig.png",
+      "sha256": "8fa3366edab44f9339f35685d6476b4b2df82d605c90cfd46c3840891a381924",
+      "size_bytes": 129146,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/pblrealshot.jpeg",
+      "sha256": "029caa766b933bb3e03170bb2a7abccf7c0f5273dff4a25e5698d4a0084e0c4d",
+      "size_bytes": 113943,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/section7/alpha_alignment_joint.pdf",
+      "sha256": "d6c018d02a050ac8464c9295405ed2b074fa68f449f6d633fcf0b377d0b76d0d",
+      "size_bytes": 23616,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "figures_2025/section7/parameter_distributions_joint.pdf",
+      "sha256": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e",
+      "size_bytes": 29236,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "intro_v2.tex",
+      "sha256": "30db1a0395263fcb8223975fe97d246bdbad5151bc5ac6e64484c915b8684fd5",
+      "size_bytes": 41726,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "main_v4.tex",
+      "sha256": "81ce2d84aec1be4373d45df7a1d9b03f105d39112e850165926031de4e48f484",
+      "size_bytes": 212201,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "section7_v2.tex",
+      "sha256": "9f6272f69270437427edd2e69f9829d9e299b6fcff5fb05f1d93a0862ac7efe1",
+      "size_bytes": 11133,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "section7_v2_appendix.tex",
+      "sha256": "99211bc2ce3a559798a176475abbec26f462719e161a4bc818fa6c82400c305f",
+      "size_bytes": 4167,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "style.tex",
+      "sha256": "ff6b5aac68db9b88d3d1b033c2141cfe104f802a7f65ff73f38d7f354f39ac74",
+      "size_bytes": 3970,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/collective_ccei_ceiv_categories.tex",
+      "sha256": "67469ad6491f1dac79b426dff83ecd6d4552ff121f29d5b3fed6c7d9e287776d",
+      "size_bytes": 1146,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/section7/parameter_summary_joint.tex",
+      "sha256": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2",
+      "size_bytes": 385,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/section7/tab_precision_table3_joint_compact.tex",
+      "sha256": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9",
+      "size_bytes": 952,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_attrition_balance.tex",
+      "sha256": "c6eec9ac591cab729228faf66e631a3ff73afab49e8cd1a8ba5eed2f3aad74b9",
+      "size_bytes": 1666,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_bargainingCCEI_M.tex",
+      "sha256": "cb11f930129fd7faa7199c467e86f90af6c9fdd19fff7fb18c78dcd5a7dcfd16",
+      "size_bytes": 3009,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_bargainingCCEI_bothlow_M.tex",
+      "sha256": "3c6d2e74116a1fdee58fc7cd7f18d886eae0ae16168ae8d2c12c3b955fe015a7",
+      "size_bytes": 715,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_bargainingCCEI_buffers_M.tex",
+      "sha256": "0b1608a40593e4a5b64c777d92dd3c12d2fc098b73918a31735710cc78059d07",
+      "size_bytes": 2482,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_bargainingCCEI_mover_M.tex",
+      "sha256": "88dbe7c3c8b2df228dff4ff401eff38b328702f0eb66f5efcefde833ea15470b",
+      "size_bytes": 3869,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_bargaining_alternatives_M.tex",
+      "sha256": "efa8f94680454fe447449f3cff2ce8f6035559dad8802145c9714b6329667f09",
+      "size_bytes": 4234,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_ccei_summary_IminusM.tex",
+      "sha256": "3c44bb99ca09e19a8b684160bbf707d6d7e2fca3f5097c2e04ae5f419f624840",
+      "size_bytes": 1331,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_correlation_IminusM.tex",
+      "sha256": "067294ef3b2c055c49764c9c9d4ac7a69815ffc2422fa4fde36be6e8b14becc5",
+      "size_bytes": 1053,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "tables_2025/table_individual_ccei_change.tex",
+      "sha256": "b36d9505140fd2d38792ebfffaaa8fa8a8bba7f42c7b5e2b8efd0e5150eebd13",
+      "size_bytes": 1622,
+      "tracked": true,
+      "ignored": false
+    }
+  ],
+  "build_helpers": [
+    {
+      "path": "compile.sh",
+      "sha256": "7fa48c0c10839bea2e4b98c16cb0ca668ed88ba6c1bbaa7747f04410971a01d8",
+      "size_bytes": 1027,
+      "tracked": true,
+      "ignored": false
+    },
+    {
+      "path": "RP-Draft.engine",
+      "sha256": "d38401122e2f4c5ed39c39dd6a84be1762dfb03fdf69336ec70a3ccf831f2257",
+      "size_bytes": 123,
+      "tracked": true,
+      "ignored": false
+    }
+  ],
+  "references": [
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "style",
+      "resolved": "style.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\addbibresource",
+      "reference": "bib.bib",
+      "resolved": "bib.bib"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "intro_v2.tex",
+      "resolved": "intro_v2.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/ccei_bargaining_whose_suggestion.png",
+      "resolved": "figures_2025/ccei_bargaining_whose_suggestion.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/ccei_bargaining_had_individual_high.png",
+      "resolved": "figures_2025/ccei_bargaining_had_individual_high.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_ccei_summary_IminusM",
+      "resolved": "tables_2025/table_ccei_summary_IminusM.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_attrition_balance",
+      "resolved": "tables_2025/table_attrition_balance.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/ccei_IminusM_by_higher_ccei_bar.png",
+      "resolved": "figures_2025/ccei_IminusM_by_higher_ccei_bar.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/ccei_IminusM_by_higher_ccei_cdf.png",
+      "resolved": "figures_2025/ccei_IminusM_by_higher_ccei_cdf.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_bargainingCCEI_M",
+      "resolved": "tables_2025/table_bargainingCCEI_M.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=0.6\\textwidth]",
+      "reference": "figures_2025/collective_rationality/joint_outcome_quadrants.pdf",
+      "resolved": "figures_2025/collective_rationality/joint_outcome_quadrants.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/group_ccei_bar.pdf",
+      "resolved": "figures_2025/collective_rationality/group_ccei_bar.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/group_ccei_cdf.pdf",
+      "resolved": "figures_2025/collective_rationality/group_ccei_cdf.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/group_ceiv_bar.pdf",
+      "resolved": "figures_2025/collective_rationality/group_ceiv_bar.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/group_ceiv_cdf.pdf",
+      "resolved": "figures_2025/collective_rationality/group_ceiv_cdf.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/figure8_lpm_ame_maximum.png",
+      "resolved": "figures_2025/collective_rationality/figure8_lpm_ame_maximum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/figure8_lpm_ame_minimum.png",
+      "resolved": "figures_2025/collective_rationality/figure8_lpm_ame_minimum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "section7_v2",
+      "resolved": "section7_v2.tex"
+    },
+    {
+      "source": "section7_v2.tex",
+      "command": "\\input",
+      "reference": "tables_2025/section7/tab_precision_table3_joint_compact",
+      "resolved": "tables_2025/section7/tab_precision_table3_joint_compact.tex"
+    },
+    {
+      "source": "section7_v2.tex",
+      "command": "\\includegraphics[width=0.7\\textwidth]",
+      "reference": "figures_2025/section7/alpha_alignment_joint.pdf",
+      "resolved": "figures_2025/section7/alpha_alignment_joint.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=0.7\\textwidth]",
+      "reference": "figures_2025/pblrealshot.jpeg",
+      "resolved": "figures_2025/pblrealshot.jpeg"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=0.7\\textwidth]",
+      "reference": "figures_2025/expshot.png",
+      "resolved": "figures_2025/expshot.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_individual_ccei_cdf_baseline_endline.png",
+      "resolved": "figures_2025/figure_individual_ccei_cdf_baseline_endline.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_group_ccei_cdf_baseline_endline.png",
+      "resolved": "figures_2025/figure_group_ccei_cdf_baseline_endline.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_individual_ra_cdf_baseline_endline.png",
+      "resolved": "figures_2025/figure_individual_ra_cdf_baseline_endline.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_group_ra_cdf_baseline_endline.png",
+      "resolved": "figures_2025/figure_group_ra_cdf_baseline_endline.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=0.85\\textwidth]",
+      "reference": "figures_2025/hist_IminusM_ig.png",
+      "resolved": "figures_2025/hist_IminusM_ig.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_A7/table3_col2.pdf",
+      "resolved": "figures_2025/figure_A7/table3_col2.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_A7/table3_col3.pdf",
+      "resolved": "figures_2025/figure_A7/table3_col3.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_A7/table3_col5.pdf",
+      "resolved": "figures_2025/figure_A7/table3_col5.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_A7/table3_col6.pdf",
+      "resolved": "figures_2025/figure_A7/table3_col6.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure_A7/legend.pdf",
+      "resolved": "figures_2025/figure_A7/legend.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure4_placebo_col2.pdf",
+      "resolved": "figures_2025/figure4_placebo_col2.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure4_placebo_col3.pdf",
+      "resolved": "figures_2025/figure4_placebo_col3.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure4_placebo_col5.pdf",
+      "resolved": "figures_2025/figure4_placebo_col5.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/figure4_placebo_col6.pdf",
+      "resolved": "figures_2025/figure4_placebo_col6.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/collective_rationality/joint_outcome_shapley.pdf",
+      "resolved": "figures_2025/collective_rationality/joint_outcome_shapley.pdf"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/figure6_a_ame_maximum.png",
+      "resolved": "figures_2025/collective_rationality/figure6_a_ame_maximum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/figure6_a_ame_minimum.png",
+      "resolved": "figures_2025/collective_rationality/figure6_a_ame_minimum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/alternative_HM_lpm_ame_maximum.png",
+      "resolved": "figures_2025/collective_rationality/alternative_HM_lpm_ame_maximum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/alternative_HM_lpm_ame_minimum.png",
+      "resolved": "figures_2025/collective_rationality/alternative_HM_lpm_ame_minimum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_maximum.png",
+      "resolved": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_maximum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\includegraphics[width=\\linewidth]",
+      "reference": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_minimum.png",
+      "resolved": "figures_2025/collective_rationality/alternative_MaxMPI_lpm_ame_minimum.png"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_correlation_IminusM",
+      "resolved": "tables_2025/table_correlation_IminusM.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_individual_ccei_change",
+      "resolved": "tables_2025/table_individual_ccei_change.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/table_bargainingCCEI_bothlow_M.tex",
+      "resolved": "tables_2025/table_bargainingCCEI_bothlow_M.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "tables_2025/collective_ccei_ceiv_categories.tex",
+      "resolved": "tables_2025/collective_ccei_ceiv_categories.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "\\input",
+      "reference": "section7_v2_appendix",
+      "resolved": "section7_v2_appendix.tex"
+    },
+    {
+      "source": "section7_v2_appendix.tex",
+      "command": "\\includegraphics[width=\\textwidth]",
+      "reference": "figures_2025/section7/parameter_distributions_joint.pdf",
+      "resolved": "figures_2025/section7/parameter_distributions_joint.pdf"
+    },
+    {
+      "source": "section7_v2_appendix.tex",
+      "command": "\\input",
+      "reference": "tables_2025/section7/parameter_summary_joint",
+      "resolved": "tables_2025/section7/parameter_summary_joint.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "csnameinput",
+      "reference": "tables_2025/table_bargainingCCEI_buffers_M.tex",
+      "resolved": "tables_2025/table_bargainingCCEI_buffers_M.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "csnameinput",
+      "reference": "tables_2025/table_bargainingCCEI_mover_M.tex",
+      "resolved": "tables_2025/table_bargainingCCEI_mover_M.tex"
+    },
+    {
+      "source": "main_v4.tex",
+      "command": "csnameinput",
+      "reference": "tables_2025/table_bargaining_alternatives_M.tex",
+      "resolved": "tables_2025/table_bargaining_alternatives_M.tex"
+    }
+  ],
+  "missing_references": [],
+  "method": "Recursive input/include/graphics/bibliography scan after removing LaTeX percent comments and comment environments; includes csname @@input table fragments."
+}

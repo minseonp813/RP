@@ -1,0 +1,1566 @@
+{
+  "created_utc": "2026-11-22T19:03:49.958883+00:00",
+  "purpose": "Pre-cleanup frozen current-joint-results baseline. No model or output rerun performed.",
+  "workspace": "/Users/minseonp/Library/CloudStorage/Dropbox/RP",
+  "actual_manuscript_target": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision",
+  "files": {
+    "canonical_data": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta",
+        "exists": true,
+        "sha256": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+        "bytes": 11328827
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_group.dta",
+        "exists": true,
+        "sha256": "446b1548b89640fafe4b82c47b1f9a9a2bd0d0c21b8431c7f45c1512f0bd1013",
+        "bytes": 3145859
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/base_raw.dta",
+        "exists": true,
+        "sha256": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+        "bytes": 4749227
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/end_raw.dta",
+        "exists": true,
+        "sha256": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+        "bytes": 4483115
+      }
+    ],
+    "joint_results": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv",
+        "exists": true,
+        "sha256": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+        "bytes": 744585
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv",
+        "exists": true,
+        "sha256": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+        "bytes": 722177
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/optimizer_starts.csv",
+        "exists": true,
+        "sha256": "363fe930661e4b227372faa14f9c56f5c7b41a7d5a0392acc849a6ecf46c6cf0",
+        "bytes": 3301081
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/fit_metadata.json",
+        "exists": true,
+        "sha256": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321",
+        "bytes": 6947
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/run_configuration.json",
+        "exists": true,
+        "sha256": "2c92b61d31e285f64e74027ea44961f555112e193b201705ba71b9e5c0b520b1",
+        "bytes": 6022
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/checkpoint.jsonl",
+        "exists": true,
+        "sha256": "1228a62ad9a7b0999bd1cd5046d4f5921b34f366f0abfbe1f0f55187c882df23",
+        "bytes": 8962028
+      }
+    ],
+    "Table4": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/estimation/table4_coefficients_joint.csv",
+        "exists": true,
+        "sha256": "5624a1528a8861cefaa40fed8cb8fb52d6f64d2cd1a70d710a59fef6c5645b6d",
+        "bytes": 746
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/estimation/table4_metadata_joint.json",
+        "exists": true,
+        "sha256": "4e6611fd78ff7e458a4ab111d44578e194addd4c0bd5026e01e81e74ec67055d",
+        "bytes": 610
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/estimation/table3_check_joint.csv",
+        "exists": true,
+        "sha256": "2fa8cb0fb648083e56d1675f92e8ce6df40bd6b78ab92c3ea4a77f19dcb30ba7",
+        "bytes": 492
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/tables/tab_precision_table3_joint_compact.tex",
+        "exists": true,
+        "sha256": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9",
+        "bytes": 952
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/tables/tab_both_proxies_joint.tex",
+        "exists": true,
+        "sha256": "fff3a23bc59107b2d9e6565734df0ee85d8f47d2c57cd67cb7641edee2e9b2f2",
+        "bytes": 1051
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/tables/tab_table3_check_joint.tex",
+        "exists": true,
+        "sha256": "40fef50d575bc324e8abbba8852bbb5e6e8623062fc430bd9b3d64a89108a960",
+        "bytes": 1390
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/independent_r_check.csv",
+        "exists": true,
+        "sha256": "90955ed8fe3e007990db1d70dc81f3ef50f8658afc3cb9f73bc885b49f0f0a6c",
+        "bytes": 828
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/sample_check.csv",
+        "exists": true,
+        "sha256": "0bdb47990bc70e4efbb6367170113eabf3bc53486847eaa83712769360d008ea",
+        "bytes": 185
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/validation.json",
+        "exists": true,
+        "sha256": "c09d7c8354f85a4f3eaa304e58ccd323a806823df2cc9ad0059a70ddae91c603",
+        "bytes": 2278
+      }
+    ],
+    "scatter": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/member_weights.csv",
+        "exists": true,
+        "sha256": "e0e0250c979752f84f69af585e8f7dbf0cbbd0dc1bbb81b79d310ead95138e2a",
+        "bytes": 627933
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/binned_mapping.csv",
+        "exists": true,
+        "sha256": "f40e669adbef4803fad9fca1ea9757095c41ca1409bc4517b9b2ae2518803f02",
+        "bytes": 20900
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/mapping_summary.csv",
+        "exists": true,
+        "sha256": "48fcad5a8bf55c1190e09abfbf98afacd8c5ee9e2fcdffe730490a594af07efb",
+        "bytes": 836
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alignment_markers.csv",
+        "exists": true,
+        "sha256": "e0dc41fdc8beafce1d10544edab68da9f74934529422ed5dacb8977e9f0d2c67",
+        "bytes": 348
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+        "exists": true,
+        "sha256": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee",
+        "bytes": 29222
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/metadata.json",
+        "exists": true,
+        "sha256": "e19c5e61eba7c8e2d071d7a655250a34b9e04c9d761028a0ec0812ab24f48d3b",
+        "bytes": 2917
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/validation.json",
+        "exists": true,
+        "sha256": "450e214792cb911064300604e85f23b8ad0100c1330d89889355080b45f7881e",
+        "bytes": 9469
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/canonical_data_validation.json",
+        "exists": true,
+        "sha256": "7b2b66e523d6c61b262b3bfa6fdab0e9e9cdf871bbf83ae65e1f2e9e5626d8f3",
+        "bytes": 3780
+      }
+    ],
+    "pooled_appendix": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_summary.csv",
+        "exists": true,
+        "sha256": "1548c6d6e3ee43a40c1804cd355ff70ab6f4e2c40b87cd8db765ffbbe111fa79",
+        "bytes": 1140
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_summary.tex",
+        "exists": true,
+        "sha256": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2",
+        "bytes": 385
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_distributions.pdf",
+        "exists": true,
+        "sha256": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e",
+        "bytes": 29236
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_distributions.png",
+        "exists": true,
+        "sha256": "53adf6eb3067d2f7278633ff76818ae0b2fff3056b5e03c9ce980025a692e453",
+        "bytes": 96701
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/validation.json",
+        "exists": true,
+        "sha256": "7931f61589603eb5c75411746cc9082bb6482014245c46cce27d6be3b4320361",
+        "bytes": 394
+      }
+    ],
+    "joint_diagnostics": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/diagnostics/parameter_summary.csv",
+        "exists": true,
+        "sha256": "592ffb5d037c6cfcce50ddb3351c4d6abf9c4eb5ed0bd90cc3b59456239171ea",
+        "bytes": 2049
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/diagnostics/fit_summary.csv",
+        "exists": true,
+        "sha256": "8e083e0f0b95dd138ea0a59009a4d7b6ba2e98792e40a61711596ad920539055",
+        "bytes": 5329
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/diagnostics/parameter_distributions.pdf",
+        "exists": true,
+        "sha256": "611ee6b02ae92354edafd17cf24b0b60c433c79212e9b8d61ad14b25315c640d",
+        "bytes": 33974
+      }
+    ],
+    "numerical_audits": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/final_numerical_audit.json",
+        "exists": true,
+        "sha256": "4b0af09157dc8ef7da4cbf830c914fd5f861a2c97c8abb395b5d4a2d763c8368",
+        "bytes": 63424
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/selected_numerical_checks.json",
+        "exists": true,
+        "sha256": "b0eb4b24409c9d3849604e47e269b428d879b0ca1af49ba7a91bacdfeeaa6db8",
+        "bytes": 33070
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pilot_optimizer_checks.json",
+        "exists": true,
+        "sha256": "0f010e7ac56a68410aaff83aeb6e931140572d1d54f05fe2145f4ed021cf4e5c",
+        "bytes": 22237
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/resume_validation.json",
+        "exists": true,
+        "sha256": "34e0ec589051642a2d0803d700932ee0cf10911d48bd28e0c6ea6fe5c34c91ff",
+        "bytes": 1606
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/joint_run.log",
+        "exists": true,
+        "sha256": "40e6e702ef07f85175ea139b0f2e17151d071354eb8c2a758f367219bfddf899",
+        "bytes": 3465
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/continuation_run.log",
+        "exists": true,
+        "sha256": "a010d7347dbd062d5931475b4cb1b96b5f7e8ba3f4989ed6d97938b670bde208",
+        "bytes": 3465
+      }
+    ],
+    "working_outline": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/section7_outline.tex",
+        "exists": true,
+        "sha256": "f1fd85a74baeba5a6277f1f726d89776f726d1da1cf18c36d36f09a90ccab524",
+        "bytes": 8685
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/section7_outline.pdf",
+        "exists": true,
+        "sha256": "55879a445b4fd254784cec47940006d782e3859473198281a5c4b20a651ea6f1",
+        "bytes": 292518
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimation_procedure.tex",
+        "exists": true,
+        "sha256": "70be8a1ba0c1fe3f0a9d9a0709752b0cbbd6b89515770589dddb61ed17eff1d8",
+        "bytes": 21760
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimation_procedure.pdf",
+        "exists": true,
+        "sha256": "ddd57125345d8d3cfeda462a8e4a77072ed94e1f0b097dd9f9ed0473be385440",
+        "bytes": 285809
+      }
+    ],
+    "actual_manuscript": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/main_v3.tex",
+        "exists": true,
+        "sha256": "d9bd4ba459c13bdd7bab8dad3518fe63bd3cd47e7cba5c08127203f0ea385812",
+        "bytes": 212199
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/main_v3.pdf",
+        "exists": true,
+        "sha256": "a41201654a68782dfd56929205a43272f1b00c465bab51c784eba368a3fa2c08",
+        "bytes": 2421086
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/section7_v2.tex",
+        "exists": true,
+        "sha256": "7cbb6612c8d6e3daac6d1218bb55f79941298a03223f0b4da97a78e8637a5e02",
+        "bytes": 12413
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/section7_v2_appendix.tex",
+        "exists": true,
+        "sha256": "99211bc2ce3a559798a176475abbec26f462719e161a4bc818fa6c82400c305f",
+        "bytes": 4167
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/tab_precision_table3_joint_compact.tex",
+        "exists": true,
+        "sha256": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9",
+        "bytes": 952
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/parameter_summary_joint.tex",
+        "exists": true,
+        "sha256": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2",
+        "bytes": 385
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/alpha_alignment_joint.pdf",
+        "exists": true,
+        "sha256": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee",
+        "bytes": 29222
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/parameter_distributions_joint.pdf",
+        "exists": true,
+        "sha256": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e",
+        "bytes": 29236
+      }
+    ],
+    "frozen_start_sources": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv",
+        "exists": true,
+        "sha256": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+        "bytes": 832945
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv",
+        "exists": true,
+        "sha256": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+        "bytes": 906864
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+        "exists": true,
+        "sha256": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+        "bytes": 473440
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+        "exists": true,
+        "sha256": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+        "bytes": 480249
+      }
+    ],
+    "estimation_source": [
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py",
+        "exists": true,
+        "sha256": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+        "bytes": 24291
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py",
+        "exists": true,
+        "sha256": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+        "bytes": 19656
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_pair_phi.py",
+        "exists": true,
+        "sha256": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+        "bytes": 12220
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_diagnostics.py",
+        "exists": true,
+        "sha256": "a5190775276391d62edd9f690fdd4c2dd822ee5a700b9569c17f5d9b44b99f89",
+        "bytes": 22291
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_alpha_alignment.py",
+        "exists": true,
+        "sha256": "a3a5f59d20b028341f0d2046ecd855564eed702ee8b773336844bda052c97517",
+        "bytes": 14836
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/build_parameter_appendix.py",
+        "exists": true,
+        "sha256": "93b858c1f35a135889746def60bdff64b4df4cd4cd7096975fd818812a77eca3",
+        "bytes": 4781
+      },
+      {
+        "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/table_precision_distance.py",
+        "exists": true,
+        "sha256": "c424d25956be72330b61cd1ddacb44c6a841466f9edd92cef5f601b4a8fb9f44",
+        "bytes": 10913
+      }
+    ]
+  },
+  "checks": {
+    "joint_output_hashes_match_fit_metadata": true,
+    "canonical_estimation_data_hashes_match_fit_metadata": true,
+    "pair_keys_unique": true,
+    "member_keys_unique": true,
+    "pair_and_member_counts": true,
+    "phi_missing_matches_flat_flag": true,
+    "all_selected_converged": true,
+    "all_table4_N_2560": true,
+    "all_current_manuscript_assets_match": true
+  },
+  "all_current_baseline_checks_passed": true,
+  "key_statistics": {
+    "canonical_rows": {
+      "panel_individual.dta": 2608,
+      "panel_group.dta": 1304
+    },
+    "n_pairs": 652,
+    "n_pair_waves": 1304,
+    "n_member_waves": 2608,
+    "n_unique_choices": 70416,
+    "pair_waves_by_t": {
+      "0.0": 652,
+      "1.0": 652
+    },
+    "n_converged": 1304,
+    "n_phi_reported": 1244,
+    "n_phi_flat_missing": 60,
+    "pooled_loglik_total": -274279.1937152089,
+    "max_projected_gradient": 0.00029634769923347903,
+    "max_conditional_phi_potential_gain": 6.555829656917922e-09,
+    "n_phi_polish_exhausted": 0,
+    "n_stationarity_polish_exhausted": 0,
+    "n_optimizer_starts": 9828,
+    "n_inherited_optimizer_starts": 8524,
+    "n_new_optimizer_starts": 1304,
+    "n_converged_optimizer_starts": 9817,
+    "scatter_member_waves": 1786,
+    "scatter_defined_member_waves": 2560,
+    "scatter_exact_half_defined_excluded": 774,
+    "scatter_missing_alignment": 48,
+    "table4_coefficients": [
+      {
+        "x": "higher_r",
+        "col": 1,
+        "b": -0.117662527351665,
+        "se": 0.015662104703945,
+        "M_b": 0.935671113864334,
+        "M_se": 0.046442380309447,
+        "N": 2560,
+        "r2_within": 0.294165139866096
+      },
+      {
+        "x": "higher_r",
+        "col": 2,
+        "b": -0.094968041278992,
+        "se": 0.016420484491963,
+        "M_b": 0.964003263237053,
+        "M_se": 0.049817135777452,
+        "N": 2560,
+        "r2_within": 0.31260897662085
+      },
+      {
+        "x": "higher_r",
+        "col": 3,
+        "b": -0.07180126117396,
+        "se": 0.025732646693781,
+        "M_b": 0.955629076775261,
+        "M_se": 0.080864194543275,
+        "N": 2560,
+        "r2_within": 0.251414060880708
+      },
+      {
+        "x": "log_ratio_r_sd",
+        "col": 4,
+        "b": -0.05337835755967,
+        "se": 0.007152366705575,
+        "M_b": 0.912816666887655,
+        "M_se": 0.046998343128805,
+        "N": 2560,
+        "r2_within": 0.287279625154186
+      },
+      {
+        "x": "log_ratio_r_sd",
+        "col": 5,
+        "b": -0.040785116640585,
+        "se": 0.006722745427816,
+        "M_b": 0.953045364801905,
+        "M_se": 0.049203860659977,
+        "N": 2560,
+        "r2_within": 0.307275673123527
+      },
+      {
+        "x": "log_ratio_r_sd",
+        "col": 6,
+        "b": -0.032975003783646,
+        "se": 0.010627571372744,
+        "M_b": 0.94609449609137,
+        "M_se": 0.082149761583472,
+        "N": 2560,
+        "r2_within": 0.249235943990054
+      }
+    ],
+    "table4_metadata": {
+      "estimator": "joint",
+      "members_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv",
+      "panel_source": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta",
+      "precision_standardization": "sample SD before excluding undefined distances",
+      "precision_standardization_sd": 6.806091874913393,
+      "precision_standardization_n": 2608,
+      "precision_uses_collective_choices": true,
+      "r_squared": "within fixed effects",
+      "cluster": "class",
+      "fe_nested_in_cluster_df": true,
+      "significance_reference": "normal"
+    },
+    "table4_tex": "\\begin{tabular}{lcccccc}\n\\toprule \\hline\nDependent variable: $I_{ig}$ & (1) & (2) & (3) & (4) & (5) & (6) \\\\\n\\multicolumn{7}{l}{\\hspace{1em} Mean: 0.5, SD: 0.32} \\\\ \\midrule\nHigher $\\hat r_i$ & -0.118$^{**}$ & -0.095$^{**}$ & -0.072$^{**}$ &  &  &  \\\\\n & (0.016) & (0.016) & (0.026) &  &  &  \\\\\n$\\log(\\hat r_i/\\hat r_j)$, standardized &  &  &  & -0.053$^{**}$ & -0.041$^{**}$ & -0.033$^{**}$ \\\\\n &  &  &  & (0.007) & (0.007) & (0.011) \\\\\n$M_{ig}$ & 0.936$^{**}$ & 0.964$^{**}$ & 0.956$^{**}$ & 0.913$^{**}$ & 0.953$^{**}$ & 0.946$^{**}$ \\\\\n & (0.046) & (0.050) & (0.081) & (0.047) & (0.049) & (0.082) \\\\\n\\midrule\nN & 2560 & 2560 & 2560 & 2560 & 2560 & 2560 \\\\\nWithin R-squared & 0.294 & 0.313 & 0.251 & 0.287 & 0.307 & 0.249 \\\\\nFixed effects & Class & Class & Individual & Class & Class & Individual \\\\\nIndividual and friendship controls &  & X & X &  & X & X \\\\\nCorner/midpoint share controls &  & X & X &  & X & X \\\\\n\\hline \\bottomrule\n\\end{tabular}\n",
+    "scatter_fits": [
+      {
+        "sample": "pooled",
+        "measure": "raw_alignment",
+        "n_members": 1786,
+        "n_pair_waves": 893,
+        "n_bins": 20,
+        "n_bin_min": 89,
+        "n_bin_max": 90,
+        "correlation": 0.487310557508757,
+        "ols_intercept": 0.306490771468495,
+        "ols_slope": 0.387018457063009,
+        "ols_r_squared": 0.237471579459496
+      },
+      {
+        "sample": "pooled",
+        "measure": "adjusted_alignment",
+        "n_members": 1786,
+        "n_pair_waves": 893,
+        "n_bins": 20,
+        "n_bin_min": 89,
+        "n_bin_max": 90,
+        "correlation": 0.3847176543167,
+        "ols_intercept": 0.371964282926428,
+        "ols_slope": 0.256071434147144,
+        "ols_r_squared": 0.148007673542944
+      },
+      {
+        "sample": "baseline",
+        "measure": "raw_alignment",
+        "n_members": 880,
+        "n_pair_waves": 440,
+        "n_bins": 20,
+        "n_bin_min": 44,
+        "n_bin_max": 44,
+        "correlation": 0.478246567019078,
+        "ols_intercept": 0.323991618904653,
+        "ols_slope": 0.352016762190694,
+        "ols_r_squared": 0.228719778865533
+      },
+      {
+        "sample": "baseline",
+        "measure": "adjusted_alignment",
+        "n_members": 880,
+        "n_pair_waves": 440,
+        "n_bins": 20,
+        "n_bin_min": 44,
+        "n_bin_max": 44,
+        "correlation": 0.36970802281815,
+        "ols_intercept": 0.389969713296416,
+        "ols_slope": 0.220060573407168,
+        "ols_r_squared": 0.136684022136106
+      },
+      {
+        "sample": "endline",
+        "measure": "raw_alignment",
+        "n_members": 906,
+        "n_pair_waves": 453,
+        "n_bins": 20,
+        "n_bin_min": 45,
+        "n_bin_max": 46,
+        "correlation": 0.497173030751759,
+        "ols_intercept": 0.289464368951942,
+        "ols_slope": 0.421071262096116,
+        "ols_r_squared": 0.24718102250689
+      },
+      {
+        "sample": "endline",
+        "measure": "adjusted_alignment",
+        "n_members": 906,
+        "n_pair_waves": 453,
+        "n_bins": 20,
+        "n_bin_min": 45,
+        "n_bin_max": 46,
+        "correlation": 0.400103562776406,
+        "ols_intercept": 0.354446976631317,
+        "ols_slope": 0.291106046737365,
+        "ols_r_squared": 0.160082860946373
+      }
+    ],
+    "scatter_markers": [
+      {
+        "measure": "raw_alignment",
+        "group": "Higher CCEI",
+        "n_members": 1459,
+        "alignment_mean": 0.607801472553821,
+        "alignment_matched_weight": 0.778543492142212
+      },
+      {
+        "measure": "raw_alignment",
+        "group": "Lower CCEI",
+        "n_members": 1101,
+        "alignment_mean": 0.357145914208878,
+        "alignment_matched_weight": 0.130885599422809
+      },
+      {
+        "measure": "adjusted_alignment",
+        "group": "Higher CCEI",
+        "n_members": 1459,
+        "alignment_mean": 0.533722423049392,
+        "alignment_matched_weight": 0.631691467897253
+      },
+      {
+        "measure": "adjusted_alignment",
+        "group": "Lower CCEI",
+        "n_members": 1101,
+        "alignment_mean": 0.455312429401396,
+        "alignment_matched_weight": 0.325487873149778
+      }
+    ],
+    "pooled_parameter_summary": [
+      {
+        "parameter": "rho",
+        "sample": "pooled",
+        "n_all": 2608,
+        "n_reported": 2608,
+        "n_unreported": 0,
+        "mean": 1.018176183815622,
+        "sd": 1.742404532982953,
+        "min": 0.005,
+        "p01": 0.005,
+        "p05": 0.005,
+        "p10": 0.005,
+        "p25": 0.005,
+        "median": 0.306270809497014,
+        "p75": 1.260461465355204,
+        "p90": 2.997563793066302,
+        "p95": 4.910041593216984,
+        "p99": 9.170852029658981,
+        "max": 10.0,
+        "lower_bound": 0.005,
+        "upper_bound": 10.0,
+        "n_lower_bound": 971,
+        "pct_lower_bound_all": 37.23159509202454,
+        "pct_lower_bound_reported": 37.23159509202454,
+        "n_upper_bound": 23,
+        "pct_upper_bound_all": 0.881901840490798,
+        "pct_upper_bound_reported": 0.881901840490798
+      },
+      {
+        "parameter": "r",
+        "sample": "pooled",
+        "n_all": 2608,
+        "n_reported": 2608,
+        "n_unreported": 0,
+        "mean": 2541.823868262042,
+        "sd": 4124.882227531539,
+        "min": 0.001,
+        "p01": 0.001,
+        "p05": 0.001,
+        "p10": 0.177875508534803,
+        "p25": 8.396335446737458,
+        "median": 84.97139124522985,
+        "p75": 3087.9088209009915,
+        "p90": 10000.0,
+        "p95": 10000.0,
+        "p99": 10000.0,
+        "max": 10000.0,
+        "lower_bound": 0.001,
+        "upper_bound": 10000.0,
+        "n_lower_bound": 193,
+        "pct_lower_bound_all": 7.400306748466257,
+        "pct_lower_bound_reported": 7.400306748466257,
+        "n_upper_bound": 583,
+        "pct_upper_bound_all": 22.354294478527606,
+        "pct_upper_bound_reported": 22.354294478527606
+      },
+      {
+        "parameter": "phi",
+        "sample": "pooled",
+        "n_all": 1304,
+        "n_reported": 1244,
+        "n_unreported": 60,
+        "mean": 0.566492295482158,
+        "sd": 0.452570521841101,
+        "min": 0.0,
+        "p01": 0.0,
+        "p05": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "median": 0.817253074070722,
+        "p75": 1.0,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "lower_bound": 0.0,
+        "upper_bound": 1.0,
+        "n_lower_bound": 345,
+        "pct_lower_bound_all": 26.457055214723926,
+        "pct_lower_bound_reported": 27.733118971061092,
+        "n_upper_bound": 583,
+        "pct_upper_bound_all": 44.70858895705521,
+        "pct_upper_bound_reported": 46.864951768488744
+      }
+    ]
+  },
+  "manuscript_asset_comparison": {
+    "Table4": {
+      "code_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/tables/tab_precision_table3_joint_compact.tex",
+      "manuscript_path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/tab_precision_table3_joint_compact.tex",
+      "sha256_code": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9",
+      "sha256_manuscript": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9",
+      "byte_identical": true
+    },
+    "scatter": {
+      "code_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+      "manuscript_path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/alpha_alignment_joint.pdf",
+      "sha256_code": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee",
+      "sha256_manuscript": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee",
+      "byte_identical": true
+    },
+    "pooled_figure": {
+      "code_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_distributions.pdf",
+      "manuscript_path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/figures_2025/section7/parameter_distributions_joint.pdf",
+      "sha256_code": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e",
+      "sha256_manuscript": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e",
+      "byte_identical": true
+    },
+    "pooled_table": {
+      "code_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_summary.tex",
+      "manuscript_path": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision/tables_2025/section7/parameter_summary_joint.tex",
+      "sha256_code": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2",
+      "sha256_manuscript": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2",
+      "byte_identical": true
+    }
+  },
+  "runtime_and_verification": {
+    "original_multistart_seconds": 548.750862121582,
+    "continuation_seconds": 72.8720760345459,
+    "sum_recorded_seconds": 621.6229381561279,
+    "interpretation": "The archived original 1,304-pair-wave multistart run took 548.75 seconds; final tighter continuation took 72.87 seconds using inherited candidates. These exclude preparation/downstream runs and are not a future-runtime guarantee.",
+    "exact_resume": "Previously verified 1,304 resumed / zero pending: pair, member and optimizer-start CSV exports byte-identical, without reoptimization. Preserve checkpoint, configuration, source snapshots and frozen initial candidates.",
+    "verification_recommendation": "For a dependency-only refactor, independently reconstruct 54-choice likelihoods, derived weights/precision, stationarity and flags from retained parameters; replay checkpoint exports and compare baseline numeric files. Regenerate Table4, scatter bin/fit/marker data and pooled summaries. PDF byte differences may reflect metadata: compare data and visual content. If objective/optimizer behavior changes, use isolated output for cold/refinement rerun; do not claim cold re-estimation from checkpoint replay. A cold run is feasible in roughly 9-11 recorded minutes but unnecessary for path-only edits."
+  },
+  "existing_numerical_audits": {
+    "final_numerical_audit": {
+      "audit": "Final post-continuation numerical, data, bookkeeping, and provenance audit; no refits or source changes",
+      "n_checks": 69,
+      "all_checks_passed": true,
+      "elapsed_seconds": 53.036701917648315,
+      "material_issues": [],
+      "scope_limits": [
+        "All 1304 final 54-choice likelihoods and all new refinement initial/final likelihoods are independently reconstructed. The 8524 inherited starts exactly match archived records; their passing independent likelihood audit is reused.",
+        "Likelihood reconstruction shares the documented utility function and raw-to-grid convention with the estimator but independently rebuilds probability integrals, group weights, variance, canonical role orientation, and optimizer bookkeeping.",
+        "The reported conditional-max point and an independent 11-point subset of the stored 101-point phi grid are reevaluated for every final fit; no scalar optimization or nuisance-profile confidence interval is computed.",
+        "The earlier selected numerical check report contains finite-difference, label-swap, higher-quadrature, and independent Nelder-Mead checks; the objective, score and assembly source definitions are unchanged."
+      ],
+      "maximum_reconstruction_errors": {
+        "component_reconstruction": 6.821210263296962e-13,
+        "total_reconstruction": 6.821210263296962e-13,
+        "alpha_optimizer": 2.220446049250313e-16,
+        "rg_optimizer_relative": 1.6839923337061799e-13,
+        "alpha_hat": 2.220446049250313e-16,
+        "rg_hat_relative": 1.6839923337061799e-13,
+        "initial_start_ll": 5.684341886080801e-13,
+        "final_start_ll": 6.821210263296962e-13,
+        "retained_start_ll": 6.821210263296962e-13,
+        "baseline_mle_ll": 0.0,
+        "baseline_mm_ll": 0.0,
+        "gain_vs_mle": 6.821210263296962e-13,
+        "gain_vs_mm": 6.821210263296962e-13,
+        "selected_log_parameters": 0.0,
+        "reported_conditional_max_gain": 1.2789769243681803e-13,
+        "projected_gradient": 0.0
+      }
+    },
+    "resume_validation": {
+      "resumed_pair_waves": 1304,
+      "byte_identical_exports": {
+        "pair_estimates.csv": true,
+        "member_estimates.csv": true,
+        "optimizer_starts.csv": true
+      },
+      "command": [
+        "/private/tmp/rp_section7_review/venv/bin/python",
+        "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py",
+        "--resume",
+        "--refine-from",
+        "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pre_continuation/results",
+        "--output-dir",
+        "/private/tmp/rp-joint-refined-resume-pc3ynv2d",
+        "--workers",
+        "4"
+      ]
+    },
+    "interpretation": "These are existing recorded audits; this baseline only rereads and fingerprints them. Final audit reconstructs all 1,304 likelihoods and new starts; previous selected checks include independent finite differences, label swaps, higher quadrature and Nelder-Mead comparisons."
+  },
+  "section7_inventory_excluding_caches": [
+    {
+      "path": "Code/section7/MAIN_CODEBASE_AUDIT.md",
+      "bytes": 7201,
+      "sha256": "8a607d31f72a552df468e88483f08a3451f358e701cd148ee10015c2449844e2"
+    },
+    {
+      "path": "Code/section7/MM_RECONSTRUCTION_VALIDATION.md",
+      "bytes": 6261,
+      "sha256": "711b0fd16d73b9e998c2b797c139888becc67be29efa2c6ff6b66733798bcdb1"
+    },
+    {
+      "path": "Code/section7/README.md",
+      "bytes": 11115,
+      "sha256": "ae20239e95d927549ccf4caae50f541e45c330c4f9000edb153a8278272f7375"
+    },
+    {
+      "path": "Code/section7/STUDY_C_VALIDATION.md",
+      "bytes": 6525,
+      "sha256": "e88b6eeaae7c5073a40448686e233c5d4f05367db431d82418176467f3ab9562"
+    },
+    {
+      "path": "Code/section7/VALIDATION.md",
+      "bytes": 8940,
+      "sha256": "c6d06cd93136552ffa4f6a024a39e9ee6760c967e14a865addc6fbd8e73dc6ec"
+    },
+    {
+      "path": "Code/section7/analyze_C.py",
+      "bytes": 14041,
+      "sha256": "cf71a47f3b274eddf5b0ac5e6cec74d2fd3abc82561c55f9447df951b0c64128"
+    },
+    {
+      "path": "Code/section7/common.py",
+      "bytes": 4712,
+      "sha256": "38644d1ccd75aaeb696c43278f994df9a080d907f36a8df7a92165ca77af21e1"
+    },
+    {
+      "path": "Code/section7/config.py",
+      "bytes": 2629,
+      "sha256": "838ac0dc7adcf8d7df655537ca7c2dbc09358af5f888f7fe73222cbdb3f99f49"
+    },
+    {
+      "path": "Code/section7/dgp.py",
+      "bytes": 9377,
+      "sha256": "6a0742a9dc84870ea298976c32e73456284501861808213cbc584544d7baeae8"
+    },
+    {
+      "path": "Code/section7/diagnostics/README.md",
+      "bytes": 2225,
+      "sha256": "42bf82eeef5d00d777b01928526a4fa2f3455b72f5bf53d29b0465eb54987944"
+    },
+    {
+      "path": "Code/section7/diagnostics/audit_high_precision.py",
+      "bytes": 11968,
+      "sha256": "43562e287618ba4fd21e21b559e5dd838ebedf5e53777125055c2b53a16fda65"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/README.md",
+      "bytes": 4018,
+      "sha256": "4871a54a62d4e76954fbab2ab09401e09fdf60cee1af8cd5f63e03cf0375b9bc"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/comparison_to_mm.csv",
+      "bytes": 2967,
+      "sha256": "ea09327354a8e2052e2bce1c3827671e76b1b7e6afec9e19603c309a0108f62d"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/README.md",
+      "bytes": 2786,
+      "sha256": "a24847c834200a2ad7405746566fea6b7ea988fb8a64ae368816edad51c4846a"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/high_precision_choices.csv",
+      "bytes": 2363997,
+      "sha256": "1db1a0974efb69b84486229d861d54997e1a697fc6846ced2f78aae37600f58a"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/high_precision_member_waves.csv",
+      "bytes": 185330,
+      "sha256": "7d9e149efcc1df4c549a9365a9e8f4e2b86b0b6ab0436dc364e9cf279ca9d420"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/high_precision_people.csv",
+      "bytes": 6448,
+      "sha256": "8b6057b2c9b1004548478b1d72570554ffffcbc1483e628f5eabebb0fcfc2315"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/summary.csv",
+      "bytes": 1030,
+      "sha256": "10cc4ab15489871f2cec4d0bbc614c0d6cbf66e269da8698c337eab99f90e7eb"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/high_precision/summary.json",
+      "bytes": 1033,
+      "sha256": "bf19e4c84ccf25fa53cceaf981545bbc1ab6cc0a4c2eea1bca66ccde6fafa48f"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/likelihood_checks.csv",
+      "bytes": 208139,
+      "sha256": "4ef9fcab7eec543d48efd7ed86fed7fcdf433e6cd41f6a79f0397dbe23acfb22"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/parameter_distributions.pdf",
+      "bytes": 31709,
+      "sha256": "b4f397ac3cc2c47cc3c64f284b72bbe7a29698aefb625c40632f91b985d0e44d"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/parameter_distributions.png",
+      "bytes": 154691,
+      "sha256": "02b53d3ab8c05bba33c36e7c3150e2f45c7922fb88f0e7c9b052e9b7f47f1dbe"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/parameter_summary.csv",
+      "bytes": 1673,
+      "sha256": "7f75bce0a679131c8a2029ae1195653a11504edb3c692634bdfb47a328665984"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/quadrature_checks.csv",
+      "bytes": 1004,
+      "sha256": "e39a6b5ef37ee0f1f375c1623d9caa6828ca718ee364ca4a126ed36832d4baa2"
+    },
+    {
+      "path": "Code/section7/diagnostics/mle/validation_summary.json",
+      "bytes": 664,
+      "sha256": "a56b91e03c1051908054e52bb27870c1a23b65bd508ffc224c69d1dc9064187f"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/README.md",
+      "bytes": 4071,
+      "sha256": "0ccef80ff4d756c55b5de4f1e37b9e20a775f7ba8d9d0ee25acfc7e36a8255bc"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/likelihood_examples.pdf",
+      "bytes": 32682,
+      "sha256": "17562dbf0aab50078ad79b91d8a2cdb733d9d37c6122f661ae89b80c751b7170"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/likelihood_examples.png",
+      "bytes": 288983,
+      "sha256": "1be86f273b8a83e9d759003174d48f4734d6e2cc43553b5a5042dd50e7ddf11e"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/phi_comparison.csv",
+      "bytes": 948720,
+      "sha256": "1b7f9cd5bf10c290302da6564144279a45fb484b2a44627c452ef6aa67e9d92b"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/phi_distributions.pdf",
+      "bytes": 28737,
+      "sha256": "32d46a55362cbb343ce4fa94275118cb4baa0164049d4cfa8f55d12570668b65"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/phi_distributions.png",
+      "bytes": 163683,
+      "sha256": "7c4dc2d16e16c53316647153e74d551467e1d2fb229f0d1cdeba6e007a0c3f4c"
+    },
+    {
+      "path": "Code/section7/diagnostics/pair_phi/summary.csv",
+      "bytes": 1949,
+      "sha256": "a86ff491b46260ceab9883f2f9eb8906e3bd3192500a37a7e254b01d8b2fa47e"
+    },
+    {
+      "path": "Code/section7/diagnostics/parameter_distributions.pdf",
+      "bytes": 32020,
+      "sha256": "55fcd735cfdade6e168297fd302a95368d5066469d1401c413b3465801e7017b"
+    },
+    {
+      "path": "Code/section7/diagnostics/parameter_distributions.png",
+      "bytes": 157963,
+      "sha256": "6dab786013976aae26bcb5bf370b2206d8dc39da865ea21ef412a77d691d7826"
+    },
+    {
+      "path": "Code/section7/diagnostics/parameter_summary.csv",
+      "bytes": 1276,
+      "sha256": "d06c5207669b76d28fc012a3a96fbf90c7b8329d73288efe13813a1922a50022"
+    },
+    {
+      "path": "Code/section7/diagnostics/plot_pair_phi.py",
+      "bytes": 17021,
+      "sha256": "6e82aa9d60dafcbfd09dd7bf0d43363b138da59633c6c7c3c6706c756b832186"
+    },
+    {
+      "path": "Code/section7/diagnostics/plot_parameter_distributions.py",
+      "bytes": 14934,
+      "sha256": "9e4b2cc7d7d91cd4f47c64a8d58eb18b7cec833b18d6c01e5984eb7abe82f97c"
+    },
+    {
+      "path": "Code/section7/estimate_mm_reconstructed.py",
+      "bytes": 9814,
+      "sha256": "a3dc0d63ffc8a4bfb345eb88561b494a53645af941afa22d432c1f55a515bb04"
+    },
+    {
+      "path": "Code/section7/estimate_model.py",
+      "bytes": 19656,
+      "sha256": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98"
+    },
+    {
+      "path": "Code/section7/estimate_pair_phi.py",
+      "bytes": 12220,
+      "sha256": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1"
+    },
+    {
+      "path": "Code/section7/estimation_procedure.pdf",
+      "bytes": 285809,
+      "sha256": "ddd57125345d8d3cfeda462a8e4a77072ed94e1f0b097dd9f9ed0473be385440"
+    },
+    {
+      "path": "Code/section7/estimation_procedure.tex",
+      "bytes": 21760,
+      "sha256": "70be8a1ba0c1fe3f0a9d9a0709752b0cbbd6b89515770589dddb61ed17eff1d8"
+    },
+    {
+      "path": "Code/section7/figure_main9.py",
+      "bytes": 4858,
+      "sha256": "6037fae4de4877b26c05cd757ddc0985a1d6ad951eb07d5bb4cfde4f2c2b5fc5"
+    },
+    {
+      "path": "Code/section7/figure_weight_comparison.py",
+      "bytes": 7086,
+      "sha256": "677bc98d52bb07813d83a887baf7aee2dd33f988fefbde5afc03deade11ad4c9"
+    },
+    {
+      "path": "Code/section7/joint_estimation/README.md",
+      "bytes": 7300,
+      "sha256": "0294691b8972040abdbeccec6d523d32360df1749a2a418693e04f607889f224"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/README.md",
+      "bytes": 2994,
+      "sha256": "7658c7e710af9195f63796489e92d7860b63bd872f65f7ce35f95a9d4cbfa05c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/alignment_markers.csv",
+      "bytes": 348,
+      "sha256": "e0dc41fdc8beafce1d10544edab68da9f74934529422ed5dacb8977e9f0d2c67"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+      "bytes": 29222,
+      "sha256": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/binned_mapping.csv",
+      "bytes": 20900,
+      "sha256": "f40e669adbef4803fad9fca1ea9757095c41ca1409bc4517b9b2ae2518803f02"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/canonical_data_validation.json",
+      "bytes": 3780,
+      "sha256": "7b2b66e523d6c61b262b3bfa6fdab0e9e9cdf871bbf83ae65e1f2e9e5626d8f3"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/mapping_summary.csv",
+      "bytes": 836,
+      "sha256": "48fcad5a8bf55c1190e09abfbf98afacd8c5ee9e2fcdffe730490a594af07efb"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/member_weights.csv",
+      "bytes": 627933,
+      "sha256": "e0e0250c979752f84f69af585e8f7dbf0cbbd0dc1bbb81b79d310ead95138e2a"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/metadata.json",
+      "bytes": 2917,
+      "sha256": "e19c5e61eba7c8e2d071d7a655250a34b9e04c9d761028a0ec0812ab24f48d3b"
+    },
+    {
+      "path": "Code/section7/joint_estimation/alpha_alignment/validation.json",
+      "bytes": 9469,
+      "sha256": "450e214792cb911064300604e85f23b8ad0100c1330d89889355080b45f7881e"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/README.md",
+      "bytes": 5721,
+      "sha256": "3e61ddc1c21d3fea519b8700a8044e353959db50c443d077ab7c437cec2e7a83"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/fit_summary.csv",
+      "bytes": 5329,
+      "sha256": "8e083e0f0b95dd138ea0a59009a4d7b6ba2e98792e40a61711596ad920539055"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/member_comparison.csv",
+      "bytes": 1078479,
+      "sha256": "14f38641bed795ff52034fd6e1ad80008456acf502940e11b6821742ba4d0d70"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/pair_comparison.csv",
+      "bytes": 1018333,
+      "sha256": "6589c94d58c8cfe7d29b0809d8e72cb11309f4158d609a4bedd53d81492d2cca"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/parameter_distributions.pdf",
+      "bytes": 33974,
+      "sha256": "611ee6b02ae92354edafd17cf24b0b60c433c79212e9b8d61ad14b25315c640d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/parameter_distributions.png",
+      "bytes": 210158,
+      "sha256": "540f6e7e3ec6cff4e783d0f98c50c077dbd62f5dae07fb51b118bb2a3b7341d4"
+    },
+    {
+      "path": "Code/section7/joint_estimation/diagnostics/parameter_summary.csv",
+      "bytes": 2049,
+      "sha256": "592ffb5d037c6cfcce50ddb3351c4d6abf9c4eb5ed0bd90cc3b59456239171ea"
+    },
+    {
+      "path": "Code/section7/joint_estimation/estimate_joint.py",
+      "bytes": 24291,
+      "sha256": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/README.md",
+      "bytes": 4492,
+      "sha256": "7f4dabf1e4fee178c6422f064780fa49fa94aaadb35fff109a345e3b0e40ec54"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/data/analysis_data.rds",
+      "bytes": 138225,
+      "sha256": "9ca29f7c58fa8a02808dcd1ba266c4f75c1236053d48c1d5e63a2e79ac1f949d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/data/variable_dictionary.csv",
+      "bytes": 8088,
+      "sha256": "61593c1b2db3c4c893c82d86f5669ff4cfcdbfd4719eaa39d3fba589b79ad69f"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/figures/coefficients.png",
+      "bytes": 182607,
+      "sha256": "1f9b7c933d21ec81c426dc03a68e2fff4fa0358d6acc7d7506ce3828ae199c1b"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/figures/cv_curves.png",
+      "bytes": 119878,
+      "sha256": "7fef762e3ba65cfabb303b95a619797ec709d4b36dabf89c260933dd846bffd8"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/lasso.log",
+      "bytes": 1248,
+      "sha256": "301f82cd45d3db77b6d142535c2271114bebe57a831b7a18e9bccedb9ca73fd0"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/prepare.log",
+      "bytes": 941,
+      "sha256": "61f1777605658f4c3e4ba4b13925d1b439046ffeb5ebb642104826478d74e4aa"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/prepare_session.txt",
+      "bytes": 994,
+      "sha256": "2f638d3d927db45cc1eff7c1005f25111a26319fc14139dd72ccbc6188271792"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/report.log",
+      "bytes": 37,
+      "sha256": "c2fcac4f0959d5fe26ec34ca4c23bc300ff63ad9a584e7a0948a92e01da8ff77"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/session_info.txt",
+      "bytes": 1082,
+      "sha256": "962a1190ced55976a16fa0b1dd66933d8fcc5e3f4cac8e18fe7bb2fef0cfcf52"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/logs/validation.log",
+      "bytes": 42,
+      "sha256": "5b7b85735f2dc4180aa2389e520b30dbba16a866f556a0cdb2c56eaa5945a822"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/coefficients.csv",
+      "bytes": 12458,
+      "sha256": "e260f9afb005e917e29f634b5b5c5401543f08fc3d0ac0a0e98ff3cd220afecb"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/cv_curves.csv",
+      "bytes": 10825,
+      "sha256": "3dd279295ea00c97b243c9a7f770c7821f0863228ec3e62d3567ce364a796f27"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/fitted_models.rds",
+      "bytes": 112625,
+      "sha256": "5567e9cb5a877d2405819017ada1121552903ee99cdf89f7ac6f1b897c651c33"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/fold_audit.csv",
+      "bytes": 494632,
+      "sha256": "5074c6055b2501f655bd920b7243f920b1e6fa229ea72c72c656f6ded532218d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/input_provenance.json",
+      "bytes": 1827,
+      "sha256": "680f693d0946ba407a496115c8e5233413751eba36f77bb4f7b945d03f1e7933"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/model_summary.csv",
+      "bytes": 900,
+      "sha256": "46160336270fd81f4365c63642f52b8379ca257149e62be78615f00b0b61398c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/nested_predictions.csv",
+      "bytes": 685006,
+      "sha256": "ce5f97695469e095404df112dcd0aed59901e1af1c1fbc2ce812e24e5273402c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/repeat_coefficients.csv",
+      "bytes": 734584,
+      "sha256": "b8e8744a302362a633598ec9d856c6b248d0788ed67dd395b00b035ea7b3f04d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/run_metadata.json",
+      "bytes": 2740,
+      "sha256": "95eed54e1e4a411e3de3aecc5fc46cd356fca0f59c965ba092fe52cde3352b3c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/sample_summary.csv",
+      "bytes": 467,
+      "sha256": "2fa61969895253155738727445ec005a972e8171d8fb1013dc67810891f8d21f"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/validation.csv",
+      "bytes": 92176,
+      "sha256": "a8909d5b308a23f45337dea576b574283fdbca3c0e8e940efd48c30cd8566c4f"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/outputs/validation.json",
+      "bytes": 400,
+      "sha256": "dd61a2e273c062c842831cf3a9d3df79d5e0be6a89d1a9f4c69e4da8a3b617fd"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/prepare.R",
+      "bytes": 9798,
+      "sha256": "75f9579c715e138713a534435f3fe6115df2c554543fbae195f8cfc4b7d60d22"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/report.R",
+      "bytes": 11734,
+      "sha256": "19e60ecd4ac7d3729c9c792b9dbb306c84d04c6de449bd6115999fe2672cf081"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/report.md",
+      "bytes": 8014,
+      "sha256": "8b2f82c529e7b22eb623f36b8847643e8d7e4c75dc1e9a9b352ff476bc20aec9"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/run_lasso.R",
+      "bytes": 12438,
+      "sha256": "2ffbfefb34d03379131cf8de48326f435f0e7bf5fdcc72d7f44952b398d3dabd"
+    },
+    {
+      "path": "Code/section7/joint_estimation/phi_lasso/validate.R",
+      "bytes": 14031,
+      "sha256": "7ae66a729c89ec81b4f5e363f02a4f2cfeed5d8d0a07cfbdf5b9a5bc7ff2f7d8"
+    },
+    {
+      "path": "Code/section7/joint_estimation/plot_alpha_alignment.py",
+      "bytes": 14836,
+      "sha256": "a3a5f59d20b028341f0d2046ecd855564eed702ee8b773336844bda052c97517"
+    },
+    {
+      "path": "Code/section7/joint_estimation/plot_diagnostics.py",
+      "bytes": 22291,
+      "sha256": "a5190775276391d62edd9f690fdd4c2dd822ee5a700b9569c17f5d9b44b99f89"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/checkpoint.jsonl",
+      "bytes": 8962028,
+      "sha256": "1228a62ad9a7b0999bd1cd5046d4f5921b34f366f0abfbe1f0f55187c882df23"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/fit_metadata.json",
+      "bytes": 6947,
+      "sha256": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/member_estimates.csv",
+      "bytes": 722177,
+      "sha256": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/optimizer_starts.csv",
+      "bytes": 3301081,
+      "sha256": "363fe930661e4b227372faa14f9c56f5c7b41a7d5a0392acc849a6ecf46c6cf0"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/pair_estimates.csv",
+      "bytes": 744585,
+      "sha256": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544"
+    },
+    {
+      "path": "Code/section7/joint_estimation/results/run_configuration.json",
+      "bytes": 6022,
+      "sha256": "2c92b61d31e285f64e74027ea44961f555112e193b201705ba71b9e5c0b520b1"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/README.md",
+      "bytes": 2393,
+      "sha256": "e421b532ca672590315fd3f0d8f34a29bee95a1bacfd6480bd37f840418d6927"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/appendix/parameter_distributions.pdf",
+      "bytes": 29236,
+      "sha256": "e4c3b17c01ee1e617899ab1a3ba2319d0dd6546a7563d0bfd41bb3ed1f735a6e"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/appendix/parameter_distributions.png",
+      "bytes": 96701,
+      "sha256": "53adf6eb3067d2f7278633ff76818ae0b2fff3056b5e03c9ce980025a692e453"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/appendix/parameter_summary.csv",
+      "bytes": 1140,
+      "sha256": "1548c6d6e3ee43a40c1804cd355ff70ab6f4e2c40b87cd8db765ffbbe111fa79"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/appendix/parameter_summary.tex",
+      "bytes": 385,
+      "sha256": "8f8f3e4c2f2107386c5e31dfb066cb6d85424da70f4e67cef957ef296cf86ea2"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/appendix/validation.json",
+      "bytes": 394,
+      "sha256": "7931f61589603eb5c75411746cc9082bb6482014245c46cce27d6be3b4320361"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/build_parameter_appendix.py",
+      "bytes": 4781,
+      "sha256": "93b858c1f35a135889746def60bdff64b4df4cd4cd7096975fd818812a77eca3"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/estimation/table3_check_joint.csv",
+      "bytes": 492,
+      "sha256": "2fa8cb0fb648083e56d1675f92e8ce6df40bd6b78ab92c3ea4a77f19dcb30ba7"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/estimation/table4_coefficients_joint.csv",
+      "bytes": 746,
+      "sha256": "5624a1528a8861cefaa40fed8cb8fb52d6f64d2cd1a70d710a59fef6c5645b6d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/estimation/table4_metadata_joint.json",
+      "bytes": 610,
+      "sha256": "4e6611fd78ff7e458a4ab111d44578e194addd4c0bd5026e01e81e74ec67055d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/independent_r_check.csv",
+      "bytes": 828,
+      "sha256": "90955ed8fe3e007990db1d70dc81f3ef50f8658afc3cb9f73bc885b49f0f0a6c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/independent_r_check.log",
+      "bytes": 1071,
+      "sha256": "edbdd4537ace404c6da4830f9b2508cd00f0fe792caa7cc42b0d5772be0a3f0f"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/logs/alpha_alignment.log",
+      "bytes": 959,
+      "sha256": "e0063301bfe56d56401849118c6d0914802f08b131c9465a1d8e71646a113900"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/logs/draft_before_build.json",
+      "bytes": 474,
+      "sha256": "bed357be573deac77614e25b6d96bbb1c8d9c772f7a706a4365007126f1f5278"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/logs/parameter_appendix.log",
+      "bytes": 55,
+      "sha256": "014a138f624fdac5285594300a755ae5ba7173af2777df1d081f992cbfa35e22"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/logs/table4_joint.log",
+      "bytes": 1204,
+      "sha256": "852df260120ace93c2c4d1575b666c66a2a28447a986b355910f5a13eded021d"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/logs/tex_build.log",
+      "bytes": 5386,
+      "sha256": "9cb2273b7c3d059bd15ea7ca7c667a2643b545bf866803e62b086904b7753bfd"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline-1.png",
+      "bytes": 268984,
+      "sha256": "1770414177c9c23f8106651abe9f659faf58afa47a67e2d9f5aade84de711628"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline-2.png",
+      "bytes": 228818,
+      "sha256": "6e04d5050cafdea271fc95cea62d8677fdf5f2090cc7b7e068952810b196a93e"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline-3.png",
+      "bytes": 220600,
+      "sha256": "c17a909562bb90aa81742e2d310f758151fc3d12b7ef2e59b7aa2f121209d7ea"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline.aux",
+      "bytes": 1081,
+      "sha256": "482fbc235a134384183977727b831847c3917f8474dcd89266200f9e8763b76c"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline.log",
+      "bytes": 20420,
+      "sha256": "4f479847f0f7125896361f24ff080176c4c7ebdf6148d602a38dec1992f65281"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline.pdf",
+      "bytes": 292518,
+      "sha256": "8895d9ae02725491e5aaf221070ebd91a922a78b658b7322ce751c547916f0e1"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/preview/section7_outline.png",
+      "bytes": 268984,
+      "sha256": "1770414177c9c23f8106651abe9f659faf58afa47a67e2d9f5aade84de711628"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/sample_check.csv",
+      "bytes": 185,
+      "sha256": "0bdb47990bc70e4efbb6367170113eabf3bc53486847eaa83712769360d008ea"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/tables/tab_both_proxies_joint.tex",
+      "bytes": 1051,
+      "sha256": "fff3a23bc59107b2d9e6565734df0ee85d8f47d2c57cd67cb7641edee2e9b2f2"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/tables/tab_precision_table3_joint_compact.tex",
+      "bytes": 952,
+      "sha256": "b92c3b0f8ff05288f157feb42ca3594882fc885b80b3940b7934bc69150386c9"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/tables/tab_table3_check_joint.tex",
+      "bytes": 1390,
+      "sha256": "40fef50d575bc324e8abbba8852bbb5e6e8623062fc430bd9b3d64a89108a960"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/validation.json",
+      "bytes": 2278,
+      "sha256": "c09d7c8354f85a4f3eaa304e58ccd323a806823df2cc9ad0059a70ddae91c603"
+    },
+    {
+      "path": "Code/section7/joint_estimation/table4/verify_joint_table4.R",
+      "bytes": 3960,
+      "sha256": "43bb40f8525a9a119869208ef6bca5d27032232a266a045f3622ad541412bad5"
+    },
+    {
+      "path": "Code/section7/reference/draft_reference.json",
+      "bytes": 278,
+      "sha256": "062eb50b93646d100fc599299577e9f9a2ab0f7ece1b2219e27eceb8e1d126de"
+    },
+    {
+      "path": "Code/section7/reference/handoff_section7_nov2026.md",
+      "bytes": 9983,
+      "sha256": "bb0f71f35dff476e5d89822d62eb78ab9739869b7c1c2400ac2c73f0f6999c60"
+    },
+    {
+      "path": "Code/section7/reference/local_recovery_search.json",
+      "bytes": 1325,
+      "sha256": "d05568cd9c06fff89d62ff7aa8c883305ac8e33bd80588c3fa8e42c1865a3219"
+    },
+    {
+      "path": "Code/section7/reference/member_estimates_mle.csv",
+      "bytes": 820657,
+      "sha256": "2ba27b7c4e6d0a92338a46eeff910e167b31af2682a33de08330acf8e45e774f"
+    },
+    {
+      "path": "Code/section7/reference/recovery_email_provenance.json",
+      "bytes": 656,
+      "sha256": "b971f5e77041dd41b1cce546dd2a6a999555cfe210061ddd8d3a29e83e9923e0"
+    },
+    {
+      "path": "Code/section7/reference/studyB_by_phi.csv",
+      "bytes": 6203,
+      "sha256": "ad6efdb276338d5652acc2d441832bc86f5cef557281983ef4fdea285383790b"
+    },
+    {
+      "path": "Code/section7/reference/studyC_by_phi_mm.csv",
+      "bytes": 11658,
+      "sha256": "65e659f66766e9fc3638917596d3f9020e4477daaa916be3317ae3cd35c48c8c"
+    },
+    {
+      "path": "Code/section7/reference/weight_mapping_bins_mm.csv",
+      "bytes": 7546,
+      "sha256": "150571720b6c18ed10cabf9ebf950fd8682d3ac6e508852c323c8b64a4ab5997"
+    },
+    {
+      "path": "Code/section7/reference/weight_mapping_slopes_mm.csv",
+      "bytes": 417,
+      "sha256": "99e2e045596ae8d68db1330fc733246e1e6583c24c0f7e602318ed2eec052668"
+    },
+    {
+      "path": "Code/section7/requirements.txt",
+      "bytes": 94,
+      "sha256": "244ac237e9a3e4c4485eaf9a65c9e7f18b503a97268db79263a6faaf3fcde1cf"
+    },
+    {
+      "path": "Code/section7/rpd_core.py",
+      "bytes": 9969,
+      "sha256": "0fa1d12cdc926bf0d4f41104f843dc58ee85a66a4668cd791d3d5de6c1b3dada"
+    },
+    {
+      "path": "Code/section7/section7_outline.aux",
+      "bytes": 1081,
+      "sha256": "482fbc235a134384183977727b831847c3917f8474dcd89266200f9e8763b76c"
+    },
+    {
+      "path": "Code/section7/section7_outline.log",
+      "bytes": 20369,
+      "sha256": "df5bfdb263bcd90276155d834b405223929c0bf54cf1f19fe6e31281dd4a90d8"
+    },
+    {
+      "path": "Code/section7/section7_outline.pdf",
+      "bytes": 292518,
+      "sha256": "55879a445b4fd254784cec47940006d782e3859473198281a5c4b20a651ea6f1"
+    },
+    {
+      "path": "Code/section7/section7_outline.synctex.gz",
+      "bytes": 25298,
+      "sha256": "7a6cdd5d59a52e30251f5745cd68f2005d6b54a14dc28fe184cb2f203bf18b34"
+    },
+    {
+      "path": "Code/section7/section7_outline.tex",
+      "bytes": 8685,
+      "sha256": "f1fd85a74baeba5a6277f1f726d89776f726d1da1cf18c36d36f09a90ccab524"
+    },
+    {
+      "path": "Code/section7/source_manifest.json",
+      "bytes": 6507,
+      "sha256": "3a250ebde2c4cf1ca20e88ae720d2c66135e58a9433a69cf1eabce5313b39aa8"
+    },
+    {
+      "path": "Code/section7/study_B_matching.py",
+      "bytes": 3496,
+      "sha256": "747ba54307a8d466488516441c0ca8bb4600caa5922fe5816859e2424df3eefb"
+    },
+    {
+      "path": "Code/section7/study_C_data_based.py",
+      "bytes": 9767,
+      "sha256": "58bbbd2998b74886ef07f95944e0c788ba1eae2258f92ff1de54a176a59ea7dd"
+    },
+    {
+      "path": "Code/section7/table_precision_distance.py",
+      "bytes": 10913,
+      "sha256": "c424d25956be72330b61cd1ddacb44c6a841466f9edd92cef5f601b4a8fb9f44"
+    },
+    {
+      "path": "Code/section7/validate_results.py",
+      "bytes": 9189,
+      "sha256": "b4d8d3cdb249ae3a47c3cd6e583fa5e8a67fc4b3b067ca98e7c3bb6c253072c9"
+    }
+  ]
+}

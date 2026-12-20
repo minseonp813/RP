@@ -1,0 +1,46 @@
+{
+  "requested_originals": [
+    "estimate_mm",
+    "estimate_nlls",
+    "make_mm_tables",
+    "member_estimates_mm",
+    "section7",
+    "estimator_comparison",
+    "readme_section7"
+  ],
+  "archive_checks": [
+    {
+      "archive": "Replication_Package/Replication_Package_Backup0908.zip",
+      "status": "read",
+      "entries": 246,
+      "hits": [],
+      "error": ""
+    },
+    {
+      "archive": "Archive/Code_Replication Package_Upload/archive 062426_Replication Package_New.zip",
+      "status": "read",
+      "entries": 188,
+      "hits": [],
+      "error": ""
+    },
+    {
+      "archive": "Archive/Code_Replication Package_Upload/archive old.zip",
+      "status": "read",
+      "entries": 100,
+      "hits": [],
+      "error": ""
+    }
+  ],
+  "loose_file_scope": [
+    "RP/Archive",
+    "RP/Code",
+    "RP/Replication_Package",
+    "RP/section7_simulation_code",
+    "Dropbox/OverleafGit/Group Decision",
+    "Documents/GitHub/RP",
+    "Downloads"
+  ],
+  "loose_original_hits": [],
+  "skipped_archive": "Code/Replication Package_BH_백업_260619.zip (803MB dataless, predates November revision)",
+  "git_status": "Ordinary repository history and trees incomplete due to missing objects; latest readable commit Oct11, 2026; no original MM filename in git ls-files. Documents/GitHub/RP latest commit Mar24,2025."
+}

@@ -1,0 +1,1017 @@
+{
+  "audit": "Selected numerical checks of completed revised joint fits; not a new estimator",
+  "created_utc": "2026-11-22T15:26:51.062746+00:00",
+  "checkpoint_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/checkpoint.jsonl",
+  "checkpoint_completed_rows_in_snapshot": 737,
+  "checkpoint_snapshot_sha256": "f0ef56f47f2e4e266cf53abf64887c3f255f53a65d2a9030274e9c4c7aba4b6a",
+  "n_selected": 8,
+  "elapsed_seconds": 6.7413010597229,
+  "watched_source_and_input_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+  },
+  "watched_sources_inputs_unchanged": true,
+  "all_selected_have_54_choices": true,
+  "max_48_node_component_reconstruction_error": 1.4210854715202004e-14,
+  "max_swapped_component_error": 1.4210854715202004e-14,
+  "max_scaled_interior_gradient_error": 8.480655539774509e-07,
+  "n_bounded_nelder_mead_cross_checks": 6,
+  "max_nelder_mead_likelihood_gain": 3.3785624964366434e-08,
+  "max_absolute_fixed_point_total_change_48_to_96": 0.018783477690163863,
+  "max_absolute_fixed_point_total_change_48_to_192": 0.01868462676134186,
+  "interpretation": "Higher-node numbers reevaluate fixed fitted points and do not refit. Nelder-Mead is a bounded local cross-check, not proof of a global maximum. Fixed-nuisance phi slices are not joint nuisance-profile confidence intervals.",
+  "selected_checks": [
+    {
+      "group_id": "12201151220109",
+      "t": 0.0,
+      "selection_reason": "largest_projected_gradient",
+      "rho_i": 0.005000000000181168,
+      "r_i": 9999.999999054418,
+      "rho_j": 0.005003438089374112,
+      "r_j": 0.0010000002711397441,
+      "phi_optimizer": 0.3862581977617187,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 0.0038145649109896894,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -31.26018174158961,
+        -83.07186377851363,
+        -74.19840768186013
+      ],
+      "independent_48_node_components": [
+        -31.26018174158961,
+        -83.07186377851363,
+        -74.19840768186012
+      ],
+      "max_component_reconstruction_error": 1.4210854715202004e-14,
+      "stored_total_reconstruction_error": 2.842170943040401e-14,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -83.07186377851363,
+        -31.26018174158961,
+        -74.19840768186012
+      ],
+      "swapped_component_max_error": 1.4210854715202004e-14,
+      "swapped_total_error": 2.842170943040401e-14,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -5.198317366548037,
+          9.110340371976184,
+          -5.198317366548037,
+          -6.807755278982137,
+          0.3862581977617187
+        ],
+        "analytic_gradient": [
+          1.0301737634717651,
+          -6.580087907474699,
+          6.305589471732186e-05,
+          -0.0269115035855587,
+          -4.288604035911362
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              1.0301737688678259,
+              -6.5800879070820875,
+              6.305569399955857e-05,
+              -0.026911503425708357,
+              -4.288600398894005
+            ],
+            "max_scaled_error": 8.480655539774509e-07,
+            "max_absolute_error": 3.6370173575051012e-06
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              1.030173763183484,
+              -6.5800879042399165,
+              6.305640454229433e-05,
+              -0.026911502004622886,
+              -4.288603807367508
+            ],
+            "max_scaled_error": 5.3290966512680925e-08,
+            "max_absolute_error": 2.2854385406390065e-07
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -31.260342613357782,
+            -83.0796178635698,
+            -74.19934458867878
+          ],
+          "total": -188.53930506560636,
+          "component_change_from_48": [
+            -0.00016087176817336513,
+            -0.007754085056163262,
+            -0.0009369068186657614
+          ],
+          "total_change_from_48": -0.008851863643002389
+        },
+        "192": {
+          "components": [
+            -31.26034265873139,
+            -83.07957070909706,
+            -74.19933831750508
+          ],
+          "total": -188.5392516853335,
+          "component_change_from_48": [
+            -0.0001609171417804589,
+            -0.00770693058342431,
+            -0.0009306356449627629
+          ],
+          "total_change_from_48": -0.008798483370156873
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 96,
+        "evaluations": 165,
+        "loglik": -188.53045316817776,
+        "gain_vs_reported": 3.3785624964366434e-08,
+        "final_parameters": [
+          0.005000000000183113,
+          9999.999999014806,
+          0.005000024769096482,
+          0.0010000000000000002,
+          0.3862586107949374
+        ],
+        "elapsed_seconds": 0.6057360172271729
+      }
+    },
+    {
+      "group_id": "11101161110107",
+      "t": 0.0,
+      "selection_reason": "largest_phi_polish_count",
+      "rho_i": 4.823490695812337,
+      "r_i": 10000.0,
+      "rho_j": 0.005000000000000002,
+      "r_j": 0.0010000000000000002,
+      "phi_optimizer": 0.15432822489396236,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 6.030926869016184e-07,
+      "phi_polish_rounds": 1,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -64.2334569366471,
+        -83.0574795267534,
+        -73.32218863633804
+      ],
+      "independent_48_node_components": [
+        -64.2334569366471,
+        -83.0574795267534,
+        -73.32218863633804
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 5.684341886080802e-14,
+      "swapped_components": [
+        -83.0574795267534,
+        -64.2334569366471,
+        -73.32218863633804
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          1.5734978766978946,
+          9.110340371976184,
+          -5.198317366548037,
+          -6.807755278982137,
+          0.15432822489396236
+        ],
+        "analytic_gradient": [
+          1.078336647945322,
+          -0.5193919597495835,
+          6.681840316770263e-05,
+          0.030543431023182542,
+          1.0154278873660765
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              1.078336639892541,
+              -0.5193919605517294,
+              6.681872832814406e-05,
+              0.030543431250862337,
+              1.0154286471220075
+            ],
+            "max_scaled_error": 7.482120316480773e-07,
+            "max_absolute_error": 7.597559310568158e-07
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              1.0783366519717674,
+              -0.5193919548673875,
+              6.681943887087982e-05,
+              0.03054343267194781,
+              1.0154279323160154
+            ],
+            "max_scaled_error": 4.4266990745105865e-08,
+            "max_absolute_error": 4.494993888215504e-08
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -64.23343672683399,
+            -83.065245074707,
+            -73.32085285198679
+          ],
+          "total": -220.61953465352775,
+          "component_change_from_48": [
+            2.020981311545711e-05,
+            -0.007765547953596297,
+            0.0013357843512551426
+          ],
+          "total_change_from_48": -0.006409553789211486
+        },
+        "192": {
+          "components": [
+            -64.23343671786301,
+            -83.06519788935509,
+            -73.32085602087008
+          ],
+          "total": -220.6194906280882,
+          "component_change_from_48": [
+            2.0218784086978303e-05,
+            -0.007718362601693229,
+            0.0013326154679589308
+          ],
+          "total_change_from_48": -0.00636552834964732
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 97,
+        "evaluations": 158,
+        "loglik": -220.61312509973854,
+        "gain_vs_reported": 0.0,
+        "final_parameters": [
+          4.823490695812337,
+          10000.0,
+          0.005000000000000002,
+          0.0010000000000000002,
+          0.15432822489396236
+        ],
+        "elapsed_seconds": 0.5914099216461182
+      }
+    },
+    {
+      "group_id": "11101051110102",
+      "t": 1.0,
+      "selection_reason": "conditionally_flat",
+      "rho_i": 0.005000000000000002,
+      "r_i": 10000.0,
+      "rho_j": 0.005000000000000002,
+      "r_j": 10000.0,
+      "phi_optimizer": 1.688220424501795e-10,
+      "phi_conditionally_flat": true,
+      "projected_gradient_reported": 0.0,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -51.624029615930674,
+        -28.74998564424268,
+        -27.56605682313615
+      ],
+      "independent_48_node_components": [
+        -51.624029615930674,
+        -28.74998564424268,
+        -27.56605682313615
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -28.74998564424268,
+        -51.624029615930674,
+        -27.56605682313615
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -5.198317366548037,
+          9.110340371976184,
+          -5.198317366548037,
+          9.110340371976184,
+          0.15
+        ],
+        "analytic_gradient": [
+          0.8320275720220435,
+          -6.837196917008142,
+          1.3600407961937027,
+          -9.580909810025895,
+          -0.0
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              0.8320275767914608,
+              -6.837196917786058,
+              1.3600408038882958,
+              -9.580909809159266,
+              -0.0
+            ],
+            "max_scaled_error": 5.657619361741662e-09,
+            "max_absolute_error": 7.694593184837117e-09
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              0.8320275597384351,
+              -6.837196916364973,
+              1.3600407896774411,
+              -9.580909809869809,
+              -0.0
+            ],
+            "max_scaled_error": 1.2283608352703368e-08,
+            "max_absolute_error": 1.2283608352703368e-08
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -51.624046201141844,
+            -28.750009255913433,
+            -27.566063446055598
+          ],
+          "total": -107.94011890311087,
+          "component_change_from_48": [
+            -1.6585211170649927e-05,
+            -2.3611670751932934e-05,
+            -6.6229194466416175e-06
+          ],
+          "total_change_from_48": -4.681980136922448e-05
+        },
+        "192": {
+          "components": [
+            -51.624046214082696,
+            -28.75000923666435,
+            -27.566063939648142
+          ],
+          "total": -107.9401193903952,
+          "component_change_from_48": [
+            -1.6598152022595514e-05,
+            -2.3592421669604846e-05,
+            -7.116511991256402e-06
+          ],
+          "total_change_from_48": -4.73070856941149e-05
+        }
+      }
+    },
+    {
+      "group_id": "11101171110103",
+      "t": 1.0,
+      "selection_reason": "phi_lower_bound",
+      "rho_i": 0.6989051906699749,
+      "r_i": 3.9412571578072404,
+      "rho_j": 0.005000000000000002,
+      "r_j": 0.0010000000000000002,
+      "phi_optimizer": 0.0,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 2.03973622739384e-06,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -82.05749501583541,
+        -83.0586462969598,
+        -83.15874218005325
+      ],
+      "independent_48_node_components": [
+        -82.05749501583541,
+        -83.0586462969598,
+        -83.15874218005325
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -83.0586462969598,
+        -82.05749501583541,
+        -83.15874218005325
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -0.3582401816129474,
+          1.3714997480016475,
+          -5.198317366548037,
+          -6.807755278982137,
+          0.15
+        ],
+        "analytic_gradient": [
+          0.25294843602072403,
+          0.04542872469434994,
+          0.00033553614399010174,
+          0.10981702513303565,
+          2.449750106828515
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              0.25294843908341136,
+              0.045428724604334995,
+              0.00033553604339431326,
+              0.10981702587287144,
+              2.44975011725046
+            ],
+            "max_scaled_error": 4.254289044146563e-09,
+            "max_absolute_error": 1.042194508471539e-08
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              0.25294843908341136,
+              0.04542872034107858,
+              0.00033553249068063446,
+              0.10981702587287144,
+              2.4497501073028616
+            ],
+            "max_scaled_error": 4.35327136144581e-09,
+            "max_absolute_error": 4.35327136144581e-09
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -82.06084382304397,
+            -83.06641118676207,
+            -83.16641196073257
+          ],
+          "total": -248.29366697053862,
+          "component_change_from_48": [
+            -0.0033488072085532394,
+            -0.007764889802274411,
+            -0.0076697806793220025
+          ],
+          "total_change_from_48": -0.018783477690163863
+        },
+        "192": {
+          "components": [
+            -82.06083894044943,
+            -83.06636400071444,
+            -83.16636517844593
+          ],
+          "total": -248.2935681196098,
+          "component_change_from_48": [
+            -0.0033439246140147816,
+            -0.007717703754650529,
+            -0.00762299839267655
+          ],
+          "total_change_from_48": -0.01868462676134186
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 110,
+        "evaluations": 175,
+        "loglik": -248.27488349284846,
+        "gain_vs_reported": 0.0,
+        "final_parameters": [
+          0.6989051906699749,
+          3.9412571578072404,
+          0.005000000000000002,
+          0.0010000000000000002,
+          0.0
+        ],
+        "elapsed_seconds": 0.5987272262573242
+      }
+    },
+    {
+      "group_id": "11101051110102",
+      "t": 0.0,
+      "selection_reason": "phi_upper_bound",
+      "rho_i": 0.005000000000000002,
+      "r_i": 10000.0,
+      "rho_j": 0.005000000000000002,
+      "r_j": 0.0010000000000000002,
+      "phi_optimizer": 1.0,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 0.0,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -29.108197659559664,
+        -83.07492244883213,
+        -23.653688574965642
+      ],
+      "independent_48_node_components": [
+        -29.108197659559664,
+        -83.07492244883213,
+        -23.653688574965642
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -83.07492244883213,
+        -29.108197659559664,
+        -23.653688574965628
+      ],
+      "swapped_component_max_error": 1.4210854715202004e-14,
+      "swapped_total_error": 2.842170943040401e-14,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -5.198317366548037,
+          9.110340371976184,
+          -5.198317366548037,
+          -6.807755278982137,
+          0.85
+        ],
+        "analytic_gradient": [
+          1.1073540032581461,
+          -12.697504922714044,
+          0.0007855384624482426,
+          0.005695043004209119,
+          -0.002633933882683186
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              1.1073540086670164,
+              -12.697504922698498,
+              0.0007855383898913714,
+              0.0056950433702240835,
+              -0.0026339336045566597
+            ],
+            "max_scaled_error": 4.884499625460603e-09,
+            "max_absolute_error": 5.408870240586339e-09
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              1.1073539980088754,
+              -12.697504922698498,
+              0.0007855362582631641,
+              0.005695042659681348,
+              -0.0026339336045566597
+            ],
+            "max_scaled_error": 4.740372798915556e-09,
+            "max_absolute_error": 5.249270795815164e-09
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -29.108155111920418,
+            -83.08267381753942,
+            -23.65371289564577
+          ],
+          "total": -135.8445418251056,
+          "component_change_from_48": [
+            4.254763924649296e-05,
+            -0.00775136870728943,
+            -2.4320680129363836e-05
+          ],
+          "total_change_from_48": -0.007733141748161643
+        },
+        "192": {
+          "components": [
+            -29.108154531846086,
+            -83.0826266728949,
+            -23.653712865967574
+          ],
+          "total": -135.84449407070855,
+          "component_change_from_48": [
+            4.312771357817269e-05,
+            -0.007704224062777598,
+            -2.429100193168665e-05
+          ],
+          "total_change_from_48": -0.0076853873511026904
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 17,
+        "evaluations": 23,
+        "loglik": -135.83680868335745,
+        "gain_vs_reported": 0.0,
+        "final_parameters": [
+          0.005000000000000002,
+          10000.0,
+          0.005000000000000002,
+          0.0010000000000000002,
+          1.0
+        ],
+        "elapsed_seconds": 0.08725595474243164
+      }
+    },
+    {
+      "group_id": "11101141110111",
+      "t": 1.0,
+      "selection_reason": "phi_interior",
+      "rho_i": 0.005000000000000002,
+      "r_i": 0.009484990092718953,
+      "rho_j": 0.02646487381146003,
+      "r_j": 68.66903327797081,
+      "phi_optimizer": 0.9971129545268986,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 4.0395912490609476e-06,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -83.06353725485599,
+        -83.45640661920342,
+        -67.42393293348967
+      ],
+      "independent_48_node_components": [
+        -83.06353725485599,
+        -83.45640661920342,
+        -67.42393293348967
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -83.45640661920342,
+        -83.06353725485599,
+        -67.42393293348967
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -5.198317366548037,
+          -4.658044720116638,
+          -3.63193694181278,
+          4.229298344740727,
+          0.85
+        ],
+        "analytic_gradient": [
+          0.00020600342097428363,
+          0.0021566526634752806,
+          -4.511112906629977e-05,
+          -0.002744119937279077,
+          -0.08896054711734577
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              0.00020600339212251126,
+              0.002156651390805564,
+              -4.5111647750672994e-05,
+              -0.002744120308761921,
+              -0.08896054950469078
+            ],
+            "max_scaled_error": 2.387345002241581e-09,
+            "max_absolute_error": 2.387345002241581e-09
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              0.00020600339212251126,
+              0.0021566535224337713,
+              -4.5108095036994193e-05,
+              -0.0027441160455055065,
+              -0.08896054737306257
+            ],
+            "max_scaled_error": 3.891773570508655e-09,
+            "max_absolute_error": 3.891773570508655e-09
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -83.07127788196279,
+            -83.4573589482535,
+            -67.42507238745509
+          ],
+          "total": -233.95370921767136,
+          "component_change_from_48": [
+            -0.00774062710679857,
+            -0.0009523290500794701,
+            -0.0011394539654219216
+          ],
+          "total_change_from_48": -0.00983241012227154
+        },
+        "192": {
+          "components": [
+            -83.07123095022519,
+            -83.45735080724543,
+            -67.4250653977058
+          ],
+          "total": -233.9536471551764,
+          "component_change_from_48": [
+            -0.0076936953691983945,
+            -0.0009441880420126836,
+            -0.0011324642161270049
+          ],
+          "total_change_from_48": -0.009770347627323872
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 103,
+        "evaluations": 209,
+        "loglik": -233.9438768075456,
+        "gain_vs_reported": 3.495870259939693e-12,
+        "final_parameters": [
+          0.005000000000000006,
+          0.009485604429689631,
+          0.02646484475499965,
+          68.66896507501838,
+          0.9971116072558268
+        ],
+        "elapsed_seconds": 0.7401349544525146
+      }
+    },
+    {
+      "group_id": "11105181110513",
+      "t": 0.0,
+      "selection_reason": "largest_fitted_rho",
+      "rho_i": 1.5343204488254505,
+      "r_i": 427.6812780964468,
+      "rho_j": 10.0,
+      "r_j": 17.5730250164772,
+      "phi_optimizer": 0.04811947972652892,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 2.508808008894192e-06,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -78.71053435993778,
+        -72.94025965060952,
+        -61.1122293995991
+      ],
+      "independent_48_node_components": [
+        -78.71053435993778,
+        -72.94025965060952,
+        -61.1122293995991
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 0.0,
+      "swapped_components": [
+        -72.94025965060952,
+        -78.71053435993778,
+        -61.1122293995991
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          0.42808757866841873,
+          6.058378240827143,
+          2.202585092994046,
+          2.866365056786339,
+          0.15
+        ],
+        "analytic_gradient": [
+          0.09534583918578932,
+          0.2064783397502447,
+          -4.245435324778862,
+          0.16676100317870057,
+          4.311871886717714
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              0.09534585174719722,
+              0.20647833949283265,
+              -4.2454353206267115,
+              0.16676100287327245,
+              4.311871899176367
+            ],
+            "max_scaled_error": 1.2561407899958077e-08,
+            "max_absolute_error": 1.2561407899958077e-08
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              0.09534583966797071,
+              0.20647834162446085,
+              -4.245435323468882,
+              0.16676100074164424,
+              4.311871884965512
+            ],
+            "max_scaled_error": 2.437056334514409e-09,
+            "max_absolute_error": 2.437056334514409e-09
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -78.7104068934553,
+            -72.93880902768832,
+            -61.11261629671958
+          ],
+          "total": -212.7618322178632,
+          "component_change_from_48": [
+            0.0001274664824819638,
+            0.0014506229211974642,
+            -0.00038689712047812463
+          ],
+          "total_change_from_48": 0.0011911922832155142
+        },
+        "192": {
+          "components": [
+            -78.71040693337162,
+            -72.93881136999754,
+            -61.112616278783584
+          ],
+          "total": -212.76183458215272,
+          "component_change_from_48": [
+            0.0001274265661663776,
+            0.001448280611981545,
+            -0.00038687918448232494
+          ],
+          "total_change_from_48": 0.0011888279937011248
+        }
+      },
+      "bounded_nelder_mead_cross_check": {
+        "purpose": "Fixed-48-node independent optimizer QA only; never replaces production estimates",
+        "maxiter": 600,
+        "maxfev": 1200,
+        "success": true,
+        "status": 0,
+        "message": "Optimization terminated successfully.",
+        "iterations": 104,
+        "evaluations": 190,
+        "loglik": -212.76302341014642,
+        "gain_vs_reported": 0.0,
+        "final_parameters": [
+          1.5343204488254505,
+          427.6812780964468,
+          10.0,
+          17.5730250164772,
+          0.04811947972652892
+        ],
+        "elapsed_seconds": 0.7300708293914795
+      }
+    },
+    {
+      "group_id": "11101131110108",
+      "t": 1.0,
+      "selection_reason": "largest_fitted_precision",
+      "rho_i": 0.2480833313560538,
+      "r_i": 1.0835715245691933,
+      "rho_j": 0.005000000000000002,
+      "r_j": 10000.0,
+      "phi_optimizer": 1.0,
+      "phi_conditionally_flat": false,
+      "projected_gradient_reported": 4.94250313130655e-07,
+      "phi_polish_rounds": 0,
+      "individual_rounds_i": 18,
+      "individual_rounds_j": 18,
+      "group_unique_rounds": 18,
+      "stored_components": [
+        -82.81203612270465,
+        -28.80874506230551,
+        -40.32993704244801
+      ],
+      "independent_48_node_components": [
+        -82.81203612270465,
+        -28.80874506230551,
+        -40.32993704244801
+      ],
+      "max_component_reconstruction_error": 0.0,
+      "stored_total_reconstruction_error": 0.0,
+      "score_function_value_error": 2.842170943040401e-14,
+      "swapped_components": [
+        -28.80874506230551,
+        -82.81203612270465,
+        -40.32993704244801
+      ],
+      "swapped_component_max_error": 0.0,
+      "swapped_total_error": 0.0,
+      "gradient_check": {
+        "interior_probe_log_coordinates": [
+          -1.3939905757245843,
+          0.08026255233902842,
+          -5.198317366548037,
+          9.110340371976184,
+          0.85
+        ],
+        "analytic_gradient": [
+          0.00918942836074223,
+          0.006780734670520681,
+          1.1537928728546154,
+          -8.436303296037684,
+          -0.13726642610774104
+        ],
+        "checks": [
+          {
+            "step": 2e-05,
+            "finite_difference_gradient": [
+              0.009189427174760567,
+              0.006780733485811651,
+              1.1537928848781576,
+              -8.43630329470102,
+              -0.1372664279131186
+            ],
+            "max_scaled_error": 1.042088430209752e-08,
+            "max_absolute_error": 1.2023542161898604e-08
+          },
+          {
+            "step": 5e-06,
+            "finite_difference_gradient": [
+              0.009189426464217831,
+              0.006780734906897123,
+              1.1537928799043584,
+              -8.436303295411562,
+              -0.1372664257814904
+            ],
+            "max_scaled_error": 6.110059382722381e-09,
+            "max_absolute_error": 7.0497430115779025e-09
+          }
+        ]
+      },
+      "quadrature_fixed_point_reevaluation": {
+        "96": {
+          "components": [
+            -82.81725382396831,
+            -28.809291367482924,
+            -40.32965111207515
+          ],
+          "total": -151.95619630352638,
+          "component_change_from_48": [
+            -0.005217701263660501,
+            -0.0005463051774157179,
+            0.0002859303728612872
+          ],
+          "total_change_from_48": -0.005478076068214932
+        },
+        "192": {
+          "components": [
+            -82.81723004482146,
+            -28.809289311537714,
+            -40.32964858463946
+          ],
+          "total": -151.95616794099863,
+          "component_change_from_48": [
+            -0.005193922116802696,
+            -0.0005442492322060843,
+            0.0002884578085513567
+          ],
+          "total_change_from_48": -0.005449713540457424
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "introduced_reference_warnings": [],
+  "remaining_preexisting_reference_names": [
+    "eq:collective_ccei_mapping",
+    "eq:deliberative_weight",
+    "eq:effective_precision",
+    "prop:collective_precision",
+    "subsec:risk_aversion",
+    "tab:clan_clb_rf",
+    "tab:clan_clb_rf2"
+  ],
+  "remaining_preexisting_citations": [
+    "rockafellar1970convex"
+  ],
+  "overfull_boxes": []
+}

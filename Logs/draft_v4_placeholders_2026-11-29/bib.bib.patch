@@ -1,0 +1,11 @@
+--- bib.bib
++++ bib.bib
+@@ -1003,7 +1003,7 @@
+   journal = {Econometrica},
+   volume  = {93},
+   number  = {4},
+-  pages   = {1131--1168},
++  pages   = {1121--1164},
+   year    = {2025},
+   doi     = {10.3982/ECTA19303}
+ }

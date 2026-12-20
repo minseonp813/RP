@@ -1,0 +1,2295 @@
+{
+  "audit": "Final post-continuation numerical, data, bookkeeping, and provenance audit; no refits or source changes",
+  "created_utc": "2026-11-22T15:42:52.074282+00:00",
+  "results_folder": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results",
+  "elapsed_seconds": 53.036701917648315,
+  "n_checks": 69,
+  "all_checks_passed": true,
+  "material_issues": [],
+  "scope_limits": [
+    "All 1304 final 54-choice likelihoods and all new refinement initial/final likelihoods are independently reconstructed. The 8524 inherited starts exactly match archived records; their passing independent likelihood audit is reused.",
+    "Likelihood reconstruction shares the documented utility function and raw-to-grid convention with the estimator but independently rebuilds probability integrals, group weights, variance, canonical role orientation, and optimizer bookkeeping.",
+    "The reported conditional-max point and an independent 11-point subset of the stored 101-point phi grid are reevaluated for every final fit; no scalar optimization or nuisance-profile confidence interval is computed.",
+    "The earlier selected numerical check report contains finite-difference, label-swap, higher-quadrature, and independent Nelder-Mead checks; the objective, score and assembly source definitions are unchanged."
+  ],
+  "prior_archive": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pre_continuation/results",
+  "prior_audit_sha256": "2b1f565e2232c6b7a95b3c4f89b1d3c8801578203fe1e584e62a6634c4dc4dc0",
+  "prior_source_sha256": "a1885f4f26adf78ed58a18387d3a79aec710216da910506f784aa82f7364b8ec",
+  "hash_verification": {
+    "source:estimate_joint.py": {
+      "expected": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+      "actual": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+      "matches": true
+    },
+    "source:estimate_model.py": {
+      "expected": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+      "actual": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+      "matches": true
+    },
+    "source:estimate_pair_phi.py": {
+      "expected": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+      "actual": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+      "matches": true
+    },
+    "input:members_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv",
+      "expected": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+      "actual": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+      "matches": true
+    },
+    "input:members_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv",
+      "expected": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+      "actual": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+      "matches": true
+    },
+    "input:conditional_phi_mm": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv",
+      "expected": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+      "actual": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+      "matches": true
+    },
+    "input:conditional_phi_mle": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv",
+      "expected": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+      "actual": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+      "matches": true
+    },
+    "data:base_raw.dta": {
+      "expected": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+      "actual": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+      "matches": true
+    },
+    "data:end_raw.dta": {
+      "expected": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+      "actual": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+      "matches": true
+    },
+    "data:panel_individual.dta": {
+      "expected": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+      "actual": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+      "matches": true
+    },
+    "output:pair_estimates.csv": {
+      "expected": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+      "actual": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+      "matches": true
+    },
+    "output:member_estimates.csv": {
+      "expected": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+      "actual": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+      "matches": true
+    },
+    "output:optimizer_starts.csv": {
+      "expected": "363fe930661e4b227372faa14f9c56f5c7b41a7d5a0392acc849a6ecf46c6cf0",
+      "actual": "363fe930661e4b227372faa14f9c56f5c7b41a7d5a0392acc849a6ecf46c6cf0",
+      "matches": true
+    }
+  },
+  "watched_files_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py": "ac72d1a6028ded546cb7180ea05115a345666329f59a21beda35cff7f9508a07",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_model.py": "3e1e7dbfc678589c7eadad29247cd80a52591d804a54cd1ff21d6657e92ade98",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/estimate_pair_phi.py": "92fd38cc749cc76858038f8f85941978ff1983f81b5c2aee2385ced52a26a4d1",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/estimation/member_estimates_mm.csv": "ab704538ba3638c6be21f6505917e8c4f9a93780117e9f0a730c6c7b8929fdbc",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/mle_individual/estimation/member_estimates.csv": "0b70fcb21e7e888bb12546083e34a4fb48f4c782dbb02ae4df6260b20eda9914",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mm/pair_phi_estimates.csv": "58ed66f28c59f197d2d2739674e38954bf37e067fc33d0ae65432dbaa5efda15",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/section7/pair_phi/mle/pair_phi_estimates.csv": "70eb9d9315244f7682db7b48564c8033555b7c6b01518a602f404c5a4d96aed3",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/base_raw.dta": "3f10f2d3d64801a3313b99d555e41f8ea2c6413fc15188330c02c143b080a656",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/end_raw.dta": "06038d5f9a471bdd4a9f0d97abfa2eac75a77af2b670efc18f6bf8376f0a69c0",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/optimizer_starts.csv": "363fe930661e4b227372faa14f9c56f5c7b41a7d5a0392acc849a6ecf46c6cf0"
+  },
+  "checkpoint_sha256": "1228a62ad9a7b0999bd1cd5046d4f5921b34f366f0abfbe1f0f55187c882df23",
+  "checks": {
+    "inherited_checkpoint_rows_match_prior_exactly_except_added_fields": {
+      "passed": true,
+      "detail": {
+        "n_inherited_starts": 8524,
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_prior_8524_starts_preserved": {
+      "passed": true
+    },
+    "prior_archive_output_hashes_match_prior_metadata": {
+      "passed": true,
+      "detail": {
+        "pair_estimates.csv": true,
+        "member_estimates.csv": true,
+        "optimizer_starts.csv": true
+      }
+    },
+    "reconstructed_prior_source_matches_prior_configuration": {
+      "passed": true
+    },
+    "likelihood_gradient_and_assembly_definitions_unchanged": {
+      "passed": true
+    },
+    "prior_independent_inherited_likelihood_audit_passes": {
+      "passed": true,
+      "detail": {
+        "prior_audit_path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pre_continuation/numerical_audit.json",
+        "prior_audit_sha256": "2b1f565e2232c6b7a95b3c4f89b1d3c8801578203fe1e584e62a6634c4dc4dc0",
+        "reused_checks": [
+          "reconstructed_initial_start_ll_within_tolerance",
+          "reconstructed_final_start_ll_within_tolerance",
+          "reconstructed_retained_start_ll_within_tolerance",
+          "all_declared_source_input_data_output_hashes_match",
+          "all_start_retention_checks_pass"
+        ],
+        "prior_audit_only_material_issue": [
+          "no_fixed_feasible_directional_probe_improves_loglik_by_more_than_1e_6"
+        ]
+      }
+    },
+    "prior_audit_fingerprints_match_archived_outputs": {
+      "passed": true
+    },
+    "refinement_source_archive_fingerprints_match": {
+      "passed": true
+    },
+    "all_declared_source_input_data_output_hashes_match": {
+      "passed": true
+    },
+    "configuration_matches_final_metadata": {
+      "passed": true
+    },
+    "canonical_member_sample_2608_unique": {
+      "passed": true
+    },
+    "canonical_pair_sample_652_twice": {
+      "passed": true
+    },
+    "pair_output_exact_canonical_keys": {
+      "passed": true
+    },
+    "member_output_exact_canonical_keys": {
+      "passed": true
+    },
+    "start_output_exact_canonical_pair_keys": {
+      "passed": true
+    },
+    "checkpoint_exact_canonical_pair_keys": {
+      "passed": true
+    },
+    "raw_collective_exactly_two_identical_copies": {
+      "passed": true
+    },
+    "raw_individual_18_distinct_rounds_per_member": {
+      "passed": true
+    },
+    "raw_collective_18_distinct_rounds_per_pair": {
+      "passed": true
+    },
+    "raw_budgets_choices_finite_positive_valid_grid": {
+      "passed": true
+    },
+    "canonical_reciprocal_sorted_member_role_orientation": {
+      "passed": true
+    },
+    "member_output_matches_pair_role_values": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0
+      }
+    },
+    "member_output_matches_pair_role_flags_and_group": {
+      "passed": true
+    },
+    "member_output_preserves_all_canonical_covariates": {
+      "passed": true
+    },
+    "required_pair_values_finite": {
+      "passed": true
+    },
+    "all_fitted_parameters_within_bounds": {
+      "passed": true
+    },
+    "all_member_boundary_flags_reconstruct": {
+      "passed": true
+    },
+    "exact_equal_precision_flags_reconstruct": {
+      "passed": true
+    },
+    "phi_missing_exactly_on_conditionally_flat_rows": {
+      "passed": true
+    },
+    "alpha_rg_missing_exactly_on_flat_unequal_precision_rows": {
+      "passed": true
+    },
+    "phi_boundary_flags_reconstruct": {
+      "passed": true
+    },
+    "flat_slice_range_flag_reconstruct": {
+      "passed": true
+    },
+    "conditional_phi_max_missing_exactly_when_flat": {
+      "passed": true
+    },
+    "no_exhausted_phi_refinement": {
+      "passed": true,
+      "detail": {
+        "max_reported_potential_gain": 6.555829656917922e-09
+      }
+    },
+    "no_exhausted_stationarity_refinement": {
+      "passed": true
+    },
+    "new_starts_have_tighter_tolerances": {
+      "passed": true
+    },
+    "polish_rounds_in_zero_to_six": {
+      "passed": true
+    },
+    "all_start_families_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_selection_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_counts_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_convergence_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_start_retention_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_polish_starts_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_derived_quantities_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_flat_nine_point_check_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_conditional_range_lower_bound_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "all_stored_selected_status_checks_pass": {
+      "passed": true,
+      "detail": {
+        "n_failures": 0,
+        "examples": []
+      }
+    },
+    "reconstructed_component_reconstruction_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_total_reconstruction_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_alpha_optimizer_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 2.220446049250313e-16,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_rg_optimizer_relative_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 1.6839923337061799e-13,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_alpha_hat_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 2.220446049250313e-16,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_rg_hat_relative_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 1.6839923337061799e-13,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_initial_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 5.684341886080801e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_final_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_retained_start_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_baseline_mle_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_baseline_mm_ll_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_gain_vs_mle_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_gain_vs_mm_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 6.821210263296962e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_selected_log_parameters_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-10
+      }
+    },
+    "reconstructed_reported_conditional_max_gain_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 1.2789769243681803e-13,
+        "tolerance": 1e-07
+      }
+    },
+    "reconstructed_projected_gradient_within_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-07
+      }
+    },
+    "all_selected_fits_converged": {
+      "passed": true
+    },
+    "likelihood_not_below_best_start_family": {
+      "passed": true
+    },
+    "all_continued_likelihoods_not_below_prior_selected_fits": {
+      "passed": true,
+      "detail": {
+        "minimum_gain": 0.0,
+        "maximum_gain": 3.814959673250655,
+        "pooled_gain": 5.405559962128734
+      }
+    },
+    "final_counts_match_metadata": {
+      "passed": true
+    },
+    "source_inputs_outputs_unchanged_during_audit": {
+      "passed": true
+    },
+    "no_selected_fixed_feasible_probe_improves_loglik_by_more_than_1e_6": {
+      "passed": true,
+      "detail": {
+        "n_pairs_probed": 15,
+        "maximum_gain": 0.0
+      }
+    }
+  },
+  "maximum_reconstruction_errors": {
+    "component_reconstruction": 6.821210263296962e-13,
+    "total_reconstruction": 6.821210263296962e-13,
+    "alpha_optimizer": 2.220446049250313e-16,
+    "rg_optimizer_relative": 1.6839923337061799e-13,
+    "alpha_hat": 2.220446049250313e-16,
+    "rg_hat_relative": 1.6839923337061799e-13,
+    "initial_start_ll": 5.684341886080801e-13,
+    "final_start_ll": 6.821210263296962e-13,
+    "retained_start_ll": 6.821210263296962e-13,
+    "baseline_mle_ll": 0.0,
+    "baseline_mm_ll": 0.0,
+    "gain_vs_mle": 6.821210263296962e-13,
+    "gain_vs_mm": 6.821210263296962e-13,
+    "selected_log_parameters": 0.0,
+    "reported_conditional_max_gain": 1.2789769243681803e-13,
+    "projected_gradient": 0.0
+  },
+  "pooled_summary": {
+    "n_pairs": 652,
+    "n_pair_waves": 1304,
+    "n_member_waves": 2608,
+    "n_unique_choices": 70416,
+    "n_converged": 1304,
+    "phi_stats": [
+      {
+        "sample": "all",
+        "n_pair_waves": 1304,
+        "phi_missing_conditionally_flat": 60,
+        "exact_equal_precision": 60,
+        "phi_lower_bound": 345,
+        "phi_upper_bound": 583,
+        "phi_interior": 316,
+        "defined_phi_distribution": {
+          "n": 1244,
+          "mean": 0.5664922954821585,
+          "median": 0.8172530740707225,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "sample": "baseline",
+        "n_pair_waves": 652,
+        "phi_missing_conditionally_flat": 23,
+        "exact_equal_precision": 23,
+        "phi_lower_bound": 187,
+        "phi_upper_bound": 275,
+        "phi_interior": 167,
+        "defined_phi_distribution": {
+          "n": 629,
+          "mean": 0.5370177120425134,
+          "median": 0.5080239533919719,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "sample": "endline",
+        "n_pair_waves": 652,
+        "phi_missing_conditionally_flat": 37,
+        "exact_equal_precision": 37,
+        "phi_lower_bound": 158,
+        "phi_upper_bound": 308,
+        "phi_interior": 149,
+        "defined_phi_distribution": {
+          "n": 615,
+          "mean": 0.5966378450488851,
+          "median": 0.999999999922045,
+          "q25": 0.0,
+          "q75": 1.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    ],
+    "rho_distribution": {
+      "n": 2608,
+      "mean": 1.0181761838156225,
+      "median": 0.30627080949701413,
+      "q25": 0.005000000000000002,
+      "q75": 1.2604614653552035,
+      "min": 0.005000000000000002,
+      "max": 10.0
+    },
+    "r_distribution": {
+      "n": 2608,
+      "mean": 2541.823868262042,
+      "median": 84.97139124522985,
+      "q25": 8.396335446737458,
+      "q75": 3087.9088209009915,
+      "min": 0.0010000000000000002,
+      "max": 10000.0
+    },
+    "rho_lower_bound_count": 971,
+    "rho_upper_bound_count": 23,
+    "r_lower_bound_count": 193,
+    "r_upper_bound_count": 583,
+    "n_optimizer_starts": 9828,
+    "n_successful_optimizer_starts": 9817,
+    "start_count_distribution": {
+      "7": 798,
+      "8": 313,
+      "9": 192,
+      "10": 1
+    },
+    "polish_round_count_distribution": {
+      "0": 1304
+    },
+    "n_phi_polish_exhausted": 0,
+    "max_final_conditional_phi_gain": 6.555829656917922e-09,
+    "max_reported_projected_gradient": 0.00029634769923347903,
+    "pooled_loglik_components_independent": [
+      -90270.98304309412,
+      -92232.15197522621,
+      -91776.05869688849
+    ],
+    "pooled_loglik_total_independent": -274279.19371520885,
+    "pooled_initial_family_best_loglik": {
+      "mle": -285821.89690947294,
+      "mm": -298054.1989497129
+    },
+    "pooled_gain_vs_initial_family": {
+      "mle": 11542.70319426409,
+      "mm": 23775.00523450406
+    },
+    "member_estimate_comparisons": {
+      "members_mm": {
+        "rho_spearman": 0.7479481559276052,
+        "r_spearman": 0.6784151530759194,
+        "rho_individual_median": 0.7289132194105545,
+        "r_individual_median": 31.45975824925111
+      },
+      "members_mle": {
+        "rho_spearman": 0.915789208016181,
+        "r_spearman": 0.8302659242184157,
+        "rho_individual_median": 0.3838132828449259,
+        "r_individual_median": 121.60357476035563
+      }
+    },
+    "n_inherited_optimizer_starts": 8524,
+    "n_new_optimizer_starts": 1304,
+    "continuation_likelihood_gain_total": 5.405559962128734,
+    "continuation_likelihood_gain_maximum": 3.814959673250655,
+    "largest_continuation_likelihood_gain_cases": [
+      {
+        "group_id": "11203281120306",
+        "t": 1.0,
+        "gain": 3.814959673250655
+      },
+      {
+        "group_id": "21103162110313",
+        "t": 1.0,
+        "gain": 1.4044665488352166
+      },
+      {
+        "group_id": "14108131410803",
+        "t": 0.0,
+        "gain": 0.14531260556935877
+      },
+      {
+        "group_id": "22104222210412",
+        "t": 0.0,
+        "gain": 0.033975644554857354
+      },
+      {
+        "group_id": "11204291120417",
+        "t": 1.0,
+        "gain": 0.006552844048940187
+      },
+      {
+        "group_id": "24105082410507",
+        "t": 1.0,
+        "gain": 0.00025278695434849396
+      },
+      {
+        "group_id": "23102172310205",
+        "t": 1.0,
+        "gain": 3.705847402102336e-05
+      },
+      {
+        "group_id": "16103261610319",
+        "t": 0.0,
+        "gain": 1.9324844799939456e-06
+      },
+      {
+        "group_id": "13104201310401",
+        "t": 0.0,
+        "gain": 3.7791062368341954e-07
+      },
+      {
+        "group_id": "16106251610603",
+        "t": 1.0,
+        "gain": 2.3881730726316164e-07
+      }
+    ]
+  },
+  "fixed_feasible_directional_probes": [
+    {
+      "group_id": "11203281120306",
+      "t": 1.0,
+      "projected_gradient_max": 3.0278647811243786e-08,
+      "previously_flagged": false,
+      "gain_since_prior_run": 3.814959673250655,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.981125592465105e-07,
+          "parameters": [
+            0.8444058426040395,
+            13.003444532083675,
+            0.005000000000000002,
+            515.0552257193215,
+            1.0
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -1.9843402924379916e-05,
+          "parameters": [
+            0.8451661499493678,
+            13.005132586282722,
+            0.005000000000000002,
+            514.8038538246097,
+            1.0
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.00017922878129184028,
+          "parameters": [
+            0.8468581737090184,
+            13.008884602439775,
+            0.005000000000000002,
+            514.2456887574378,
+            1.0
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.002016508504425474,
+          "parameters": [
+            0.8528069774471362,
+            13.022025185465763,
+            0.005000000000000002,
+            512.296872499056,
+            1.0
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.018813719721777034,
+          "parameters": [
+            0.8700348211757356,
+            13.059642894468846,
+            0.005000000000000002,
+            506.7694254450348,
+            1.0
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.23688447622907916,
+          "parameters": [
+            0.9331194636870257,
+            13.192162707644561,
+            0.005000000000000002,
+            487.88880904745446,
+            1.0
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -2.6435372565831017,
+          "parameters": [
+            1.1397146866402716,
+            13.578247046739767,
+            0.005000000000000002,
+            437.7315611532597,
+            1.0
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -64.54554150246133,
+          "parameters": [
+            2.295103535965713,
+            15.020717578926398,
+            0.005000000000000002,
+            299.4417669218913,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.8443214062416676,
+            13.003256984031703,
+            0.005000000000000002,
+            515.0831635053886,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "11204291120417",
+      "t": 1.0,
+      "projected_gradient_max": 3.1904887052291997e-06,
+      "previously_flagged": false,
+      "gain_since_prior_run": 0.006552844048940187,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -3.780775955419813e-06,
+          "parameters": [
+            0.4617663385093506,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.27244271522041374
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.00037324368082636283,
+          "parameters": [
+            0.4617668407899258,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.27154271522041373
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0032638725169249483,
+          "parameters": [
+            0.4617679569709379,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.26954271522041373
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.03278772393167628,
+          "parameters": [
+            0.46177186362572725,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.2625427152204137
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.22212475907986118,
+          "parameters": [
+            0.46178302567867335,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.24254271522041373
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -1.003316448306606,
+          "parameters": [
+            0.46182209498879406,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.17254271522041373
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -1.5508272195835389,
+          "parameters": [
+            0.4619337398039199,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.0
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -1.550845326382614,
+          "parameters": [
+            0.4623247092457011,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.4617662827004315,
+            0.0010000000000000002,
+            0.005000000000000002,
+            10000.0,
+            0.27254271522041373
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "13101161310104",
+      "t": 0.0,
+      "projected_gradient_max": 3.552969247344606e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 2.262368070660159e-11,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -4.996169309379184e-07,
+          "parameters": [
+            0.5322787111153219,
+            0.08291259311501302,
+            0.2146456397416446,
+            194.3846822302887,
+            0.45267266562691216
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -5.045554939897556e-05,
+          "parameters": [
+            0.5321664430135444,
+            0.08290689124131179,
+            0.21445254557128765,
+            194.4284250602706,
+            0.45333631454408163
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.00045363625949335074,
+          "parameters": [
+            0.5319170431143212,
+            0.08289422181469777,
+            0.2140240690994424,
+            194.5256665946867,
+            0.4548110899155693
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.005005771467494924,
+          "parameters": [
+            0.5310450635479302,
+            0.08284989406623688,
+            0.212531131991778,
+            194.86639512095152,
+            0.4599728037157761
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.04381824327401773,
+          "parameters": [
+            0.5285615619243409,
+            0.08272337392863122,
+            0.2083227336147237,
+            195.8431973382654,
+            0.4747205574306527
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.4076807612464677,
+          "parameters": [
+            0.5199604139716748,
+            0.08228207303273552,
+            0.1942388293682815,
+            199.30072557170908,
+            0.5263376954327208
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -1.6460453325273647,
+          "parameters": [
+            0.4961491953813256,
+            0.08103414260353893,
+            0.15902930304567872,
+            209.51941694187045,
+            0.6738152325814868
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -4.641313191353504,
+          "parameters": [
+            0.421074874864746,
+            0.076813560997092,
+            0.0789716147646745,
+            249.59056637505373,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.532291186810771,
+            0.08291322668074126,
+            0.21466710537888273,
+            194.37982252337653,
+            0.4525989268583378
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "14108131410803",
+      "t": 0.0,
+      "projected_gradient_max": 1.8109255304210592e-06,
+      "previously_flagged": false,
+      "gain_since_prior_run": 0.14531260556935877,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -3.955564636726194e-06,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8513230991625629,
+            0.07793423710784551,
+            0.23518353720287094
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.0003984996447456979,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8510244056953428,
+            0.07793394958851123,
+            0.23608353720287095
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0036454254793909513,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8503610175874252,
+            0.0779333106604549,
+            0.23808353720287095
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.04284410944072192,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8480432289039925,
+            0.07793107445350797,
+            0.24508353720287096
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.44741868988978695,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8414557274615224,
+            0.07792468564436052,
+            0.2650835372028709
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -6.416696172276829,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8187998426863637,
+            0.07790232893664259,
+            0.335083537202871
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -13.067365132555665,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.7573742748794985,
+            0.07783848796600017,
+            0.5350835372028709
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -13.328239437023313,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.5764681889241509,
+            0.07761545628924718,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.8513562937962574,
+            0.07793426905450368,
+            0.23508353720287095
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "15102291510221",
+      "t": 1.0,
+      "projected_gradient_max": 3.4578500446968974e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 3.694822225952521e-11,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -4.1219726085728325e-06,
+          "parameters": [
+            1.3137432271922678,
+            3608.41446263599,
+            1.0529936000478015,
+            0.027869862379677212,
+            0.39041876531689645
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.00041234808108470133,
+          "parameters": [
+            1.312752195383019,
+            3609.369403943726,
+            1.0530646247552564,
+            0.027870543253100327,
+            0.38951876531689644
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.003702658280928972,
+          "parameters": [
+            1.3105525782152996,
+            3611.4924006306856,
+            1.0532224745906207,
+            0.02787205636470629,
+            0.38751876531689644
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.04072280368345105,
+          "parameters": [
+            1.3028829019437986,
+            3618.932727576739,
+            1.0537751353681102,
+            0.02787735290227116,
+            0.38051876531689643
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.3514965849628595,
+          "parameters": [
+            1.2812159708717712,
+            3640.2753750438847,
+            1.0553557646362024,
+            0.027892491413431968,
+            0.3605187653168964
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -3.166023474715132,
+          "parameters": [
+            1.2081801604288789,
+            3715.970735541033,
+            1.0609066612139337,
+            0.027945540970703897,
+            0.29051876531689647
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -7.80444686040704,
+          "parameters": [
+            1.021647999741153,
+            3941.028386541588,
+            1.0769277675447761,
+            0.02809766774964186,
+            0.09051876531689645
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -34.77317802663845,
+          "parameters": [
+            0.5680608392626213,
+            4841.61258992301,
+            1.134931030729038,
+            0.02863666264891558,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            1.3138533880099115,
+            3608.308373643244,
+            1.0529857087093442,
+            0.027869786728101423,
+            0.39051876531689644
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "16103261610319",
+      "t": 0.0,
+      "projected_gradient_max": 1.5788881313483216e-10,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.9324844799939456e-06,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.348600392248045e-06,
+          "parameters": [
+            1.2995861684638275,
+            32.674414651433565,
+            0.24607145075781675,
+            0.0010000000000000002,
+            0.341942211543725
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.00013445801005218527,
+          "parameters": [
+            1.2991466891142702,
+            32.65931975396942,
+            0.2459029305104157,
+            0.0010000000000000002,
+            0.341042211543725
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.001201932109779591,
+          "parameters": [
+            1.2981706003538613,
+            32.625800499633776,
+            0.24552885415229092,
+            0.0010000000000000002,
+            0.339042211543725
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.013018143003364457,
+          "parameters": [
+            1.2947600613302606,
+            32.508753792263875,
+            0.24422406255581433,
+            0.0010000000000000002,
+            0.332042211543725
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.10716181696142257,
+          "parameters": [
+            1.2850649560095946,
+            32.17664328884463,
+            0.24053416841314257,
+            0.0010000000000000002,
+            0.312042211543725
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.7676471083445051,
+          "parameters": [
+            1.2517002275748481,
+            31.040748639972747,
+            0.2280530682968453,
+            0.0010000000000000002,
+            0.242042211543725
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -2.0259112511102444,
+          "parameters": [
+            1.1610694296372948,
+            28.01149789012017,
+            0.19584801901918647,
+            0.0010000000000000002,
+            0.042042211543725005
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -4.014169157244822,
+          "parameters": [
+            0.8925050823992828,
+            19.55468586998492,
+            0.11495043118643307,
+            0.0010000000000000002,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            1.299635008678811,
+            32.67609229286757,
+            0.24609018235725127,
+            0.0010000000000000002,
+            0.342042211543725
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "21103162110313",
+      "t": 1.0,
+      "projected_gradient_max": 9.127765210337202e-09,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.4044665488352166,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -2.339976504117658e-06,
+          "parameters": [
+            0.8487812954817274,
+            1.5821875471338742,
+            0.005000000000000002,
+            10000.0,
+            0.1721810329868768
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.00023545659055912438,
+          "parameters": [
+            0.8488067945368309,
+            1.5821969529600062,
+            0.005000000000000002,
+            10000.0,
+            0.1730810329868768
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0021485657757693843,
+          "parameters": [
+            0.8488634618463793,
+            1.5822178549960482,
+            0.005000000000000002,
+            10000.0,
+            0.1750810329868768
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.025052567966383776,
+          "parameters": [
+            0.849061827223953,
+            1.582291014296758,
+            0.005000000000000002,
+            10000.0,
+            0.1820810329868768
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.2585178545564304,
+          "parameters": [
+            0.8496288409064784,
+            1.582500059510516,
+            0.005000000000000002,
+            10000.0,
+            0.2020810329868768
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -4.517333497256402,
+          "parameters": [
+            0.8516163723912524,
+            1.583231935275302,
+            0.005000000000000002,
+            10000.0,
+            0.2720810329868768
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -29.15115828999427,
+          "parameters": [
+            0.8573206901486,
+            1.5853248745082227,
+            0.005000000000000002,
+            10000.0,
+            0.47208103298687676
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -28.598176673888872,
+          "parameters": [
+            0.8775883803821681,
+            1.592671973932442,
+            0.005000000000000002,
+            10000.0,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.8487784623006681,
+            1.5821865020455335,
+            0.005000000000000002,
+            10000.0,
+            0.1720810329868768
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "21201102120107",
+      "t": 1.0,
+      "projected_gradient_max": 0.00029634769923347903,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.907096702780109e-11,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.1433687745920906e-05,
+          "parameters": [
+            0.005001798124755082,
+            0.0010000000000000002,
+            0.05505424974772411,
+            10000.0,
+            0.3815214766462464
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.0011423130625871636,
+          "parameters": [
+            0.005001943620370391,
+            0.0010000000000000002,
+            0.05505479710842956,
+            10000.0,
+            0.3806214766462464
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.010203337971773863,
+          "parameters": [
+            0.005002266959112725,
+            0.0010000000000000002,
+            0.055056013485036435,
+            10000.0,
+            0.3786214766462464
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.10982995945175844,
+          "parameters": [
+            0.0050033988093187865,
+            0.0010000000000000002,
+            0.05506027101480138,
+            10000.0,
+            0.3716214766462464
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.8789502741446995,
+          "parameters": [
+            0.005006634078416086,
+            0.0010000000000000002,
+            0.05507243719981662,
+            10000.0,
+            0.35162147664624643
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -5.767763549870722,
+          "parameters": [
+            0.005017974003408957,
+            0.0010000000000000002,
+            0.05511504002127781,
+            10000.0,
+            0.28162147664624637
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -11.154462332126656,
+          "parameters": [
+            0.00505051551558356,
+            0.0010000000000000002,
+            0.05523694405289103,
+            10000.0,
+            0.08162147664624642
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -11.371179542076675,
+          "parameters": [
+            0.005166081683243912,
+            0.0010000000000000002,
+            0.05566573540593412,
+            10000.0,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.00500178195883685,
+            0.0010000000000000002,
+            0.05505418893020387,
+            10000.0,
+            0.3816214766462464
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "22104222210412",
+      "t": 0.0,
+      "projected_gradient_max": 2.0145683343741894e-08,
+      "previously_flagged": true,
+      "gain_since_prior_run": 0.033975644554857354,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.2848400388065784e-07,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9511958598195904,
+            1.2043108044954605,
+            0.0
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -1.2873224989107257e-05,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9520523214433475,
+            1.204244319686934,
+            0.0
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.00011635365660822572,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9539583314609151,
+            1.2040965888084127,
+            0.0
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.0013123022313834554,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9606594663904496,
+            1.2035796734369226,
+            0.0
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.012331977402510574,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9800660749209249,
+            1.2021039948219372,
+            0.0
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.1602525641753516,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            1.0511288835224,
+            1.1969533532948706,
+            0.0
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -2.2624059503908143,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            1.283851717516079,
+            1.1823585165175714,
+            0.0
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -1.6525463452641702,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            2.5853598721386257,
+            1.1326638440724464,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.9511007449894292,
+            1.2043181919229808,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "22105182210508",
+      "t": 0.0,
+      "projected_gradient_max": 3.5597950418519986e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.5688783605583012e-11,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.0792579985263728e-06,
+          "parameters": [
+            0.6684331737603801,
+            27.14745755879413,
+            0.005000000000000002,
+            10000.0,
+            0.11305330838414991
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.00010897564695255824,
+          "parameters": [
+            0.668980830133057,
+            27.147808978849447,
+            0.005000000000000002,
+            10000.0,
+            0.11395330838414991
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0009905108028078757,
+          "parameters": [
+            0.6701994512958395,
+            27.148589928592635,
+            0.005000000000000002,
+            10000.0,
+            0.11595330838414991
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.011377425058014978,
+          "parameters": [
+            0.6744821332444426,
+            27.151323429611914,
+            0.005000000000000002,
+            10000.0,
+            0.1229533083841499
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.11247694536550057,
+          "parameters": [
+            0.6868697626173574,
+            27.15913494917622,
+            0.005000000000000002,
+            10000.0,
+            0.1429533083841499
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -1.7168647643279655,
+          "parameters": [
+            0.7320457400442827,
+            27.186492970156497,
+            0.005000000000000002,
+            10000.0,
+            0.21295330838414991
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -21.164438872228118,
+          "parameters": [
+            0.8781681904677847,
+            27.26481069130519,
+            0.005000000000000002,
+            10000.0,
+            0.4129533083841499
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -40.62204005498944,
+          "parameters": [
+            1.6604121246716372,
+            27.540703698902714,
+            0.005000000000000002,
+            10000.0,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.6683723507340188,
+            27.14741851240212,
+            0.005000000000000002,
+            10000.0,
+            0.11295330838414991
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "23102172310205",
+      "t": 1.0,
+      "projected_gradient_max": 4.004556246428592e-05,
+      "previously_flagged": true,
+      "gain_since_prior_run": 3.705847402102336e-05,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -6.39215878095456e-06,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04451171810924268,
+            0.2679619021541776
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.000643589358077179,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04450827259599673,
+            0.2688619021541776
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.005872473245318588,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.0445006168547394,
+            0.2708619021541776
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.06830347666655712,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04447383212898515,
+            0.2778619021541776
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.6822628950017702,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.044397393141374905,
+            0.2978619021541776
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -5.431298882006047,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.044130889811914556,
+            0.3678619021541776
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -8.165361655370901,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04337823387581923,
+            0.5678619021541775
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -7.679091795386029,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04084359884078628,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.005000000000000002,
+            10000.0,
+            0.005000000000000002,
+            0.04451210096051205,
+            0.2678619021541776
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "23103262310313",
+      "t": 0.0,
+      "projected_gradient_max": 3.9696106455267e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.7251977624255233e-11,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -1.684471016005773e-06,
+          "parameters": [
+            0.7324885754714048,
+            1.3496016489152058,
+            5.118321067934214,
+            10000.0,
+            0.34715688789661997
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.0001693269382769813,
+          "parameters": [
+            0.73251512471102,
+            1.349654780988931,
+            5.122923305752389,
+            10000.0,
+            0.34805688789662
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0015276629652021256,
+          "parameters": [
+            0.7325741264665416,
+            1.349772859752945,
+            5.133165322079072,
+            10000.0,
+            0.35005688789662
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.017094704562055085,
+          "parameters": [
+            0.732780670038554,
+            1.3501862167855303,
+            5.16917389952858,
+            10000.0,
+            0.35705688789662
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.15622068216922003,
+          "parameters": [
+            0.7333711154636807,
+            1.3513679345324647,
+            5.27345345885049,
+            10000.0,
+            0.37705688789661995
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -1.673881381489224,
+          "parameters": [
+            0.7354414235573373,
+            1.3555120974638926,
+            5.6552789138607675,
+            10000.0,
+            0.44705688789662
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -4.659169651966835,
+          "parameters": [
+            0.7413888501510884,
+            1.3674227233635892,
+            6.9054784712287764,
+            10000.0,
+            0.64705688789662
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -7.230227486254421,
+          "parameters": [
+            0.7625861604338603,
+            1.409940137871853,
+            10.0,
+            10000.0,
+            1.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.7324856256152907,
+            1.349595745480575,
+            5.117809963459042,
+            10000.0,
+            0.34705688789662
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "24105082410507",
+      "t": 1.0,
+      "projected_gradient_max": 2.5295448615736404e-06,
+      "previously_flagged": false,
+      "gain_since_prior_run": 0.00025278695434849396,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -2.0470633899094537e-06,
+          "parameters": [
+            0.2876176788045618,
+            0.005190584150910035,
+            0.08800284214067389,
+            230.6907820795073,
+            0.46955824899190024
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -0.0002058810770506625,
+          "parameters": [
+            0.2876063510662866,
+            0.005190567206626417,
+            0.0880217532092844,
+            230.65560344089815,
+            0.46865824899190023
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0018754318500100453,
+          "parameters": [
+            0.2875811799118287,
+            0.005190529552860862,
+            0.08806379235698225,
+            230.57744789341115,
+            0.4666582489919002
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.02164788267930362,
+          "parameters": [
+            0.28749309821831776,
+            0.005190397766832467,
+            0.08821108755014681,
+            230.30411196639574,
+            0.4596582489919002
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.21023166768353008,
+          "parameters": [
+            0.2872415848633366,
+            0.005190021253759659,
+            0.08863328988908435,
+            229.52493630105008,
+            0.4396582489919002
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -2.2561325979415585,
+          "parameters": [
+            0.28636301964527855,
+            0.0051887036730767985,
+            0.09012697526973205,
+            226.81852264851858,
+            0.36965824899190025
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -7.494342682431977,
+          "parameters": [
+            0.2838676123346414,
+            0.005184940999667757,
+            0.09453480406036283,
+            219.26047533726566,
+            0.16965824899190024
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -8.177570715935104,
+          "parameters": [
+            0.27530369172151464,
+            0.005171793117197876,
+            0.11173030686627317,
+            194.73623532513318,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            0.2876189374696882,
+            0.005190586033611629,
+            0.088000741161644,
+            230.69469114830693,
+            0.46965824899190023
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "24105232410522",
+      "t": 1.0,
+      "projected_gradient_max": 3.206871645922149e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 2.5158897187793627e-10,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -3.256395757489372e-07,
+          "parameters": [
+            1.2684473006649104,
+            2693.364854407488,
+            2.042929182219491,
+            6.900384779043589,
+            0.0
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -3.294432008260628e-05,
+          "parameters": [
+            1.268615539271048,
+            2694.4365783476032,
+            2.0447686461180794,
+            6.901116327665992,
+            0.0
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.00029723787326929596,
+          "parameters": [
+            1.2689894827344592,
+            2696.819714156217,
+            2.0488622756753294,
+            6.902742268951474,
+            0.0
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.003323145541571648,
+          "parameters": [
+            1.2702991530950296,
+            2705.1773006581043,
+            2.0632546260626965,
+            6.908436080804208,
+            0.0
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.030418124513971634,
+          "parameters": [
+            1.2740485210673624,
+            2729.1991108137945,
+            2.104935134325566,
+            6.924730007169829,
+            0.0
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.3580599464344232,
+          "parameters": [
+            1.2872586722159152,
+            2814.9677521702583,
+            2.2575601525736126,
+            6.982061982002839,
+            0.0
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -3.5556641999299927,
+          "parameters": [
+            1.3257615562722331,
+            3075.1640534637595,
+            2.757390197065904,
+            7.148496577061604,
+            0.0
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -10.709432783311826,
+          "parameters": [
+            1.4698194979506212,
+            4190.350186409044,
+            5.552701974894016,
+            7.762886947235813,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            1.2684286088637342,
+            2693.2458002865587,
+            2.0427248995155747,
+            6.900303500650346,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "25105272510508",
+      "t": 1.0,
+      "projected_gradient_max": 3.1836792905082234e-05,
+      "previously_flagged": false,
+      "gain_since_prior_run": 1.1652900866465643e-12,
+      "max_fixed_probe_gain": 0.0,
+      "evaluations": [
+        {
+          "step": 0.0001,
+          "gain": -8.930518902161566e-07,
+          "parameters": [
+            2.2990704529713044,
+            93.2996454661231,
+            1.0005016544020158,
+            772.9645743398355,
+            0.0
+          ]
+        },
+        {
+          "step": 0.001,
+          "gain": -8.979795296681914e-05,
+          "parameters": [
+            2.2970022204078893,
+            93.29118675273567,
+            0.9997220622162633,
+            772.8743669681365,
+            0.0
+          ]
+        },
+        {
+          "step": 0.003,
+          "gain": -0.0008081806919904011,
+          "parameters": [
+            2.2924128069103755,
+            93.27239235740059,
+            0.9979918093005051,
+            772.6739438313283,
+            0.0
+          ]
+        },
+        {
+          "step": 0.01,
+          "gain": -0.008966339760490882,
+          "parameters": [
+            2.2764219505551897,
+            93.20664178590893,
+            0.9919594726386494,
+            771.9728720599339,
+            0.0
+          ]
+        },
+        {
+          "step": 0.03,
+          "gain": -0.08021600866803169,
+          "parameters": [
+            2.231345775820573,
+            93.01903829451422,
+            0.9749243889839687,
+            769.97331295504,
+            0.0
+          ]
+        },
+        {
+          "step": 0.1,
+          "gain": -0.8642988929449302,
+          "parameters": [
+            2.0804930114483455,
+            92.36539471116976,
+            0.9175726406305379,
+            763.0155546899767,
+            0.0
+          ]
+        },
+        {
+          "step": 0.3,
+          "gain": -6.886919010790166,
+          "parameters": [
+            1.7033636100365823,
+            90.52304085236393,
+            0.7716325065455314,
+            743.4807532551494,
+            0.0
+          ]
+        },
+        {
+          "step": 1.0,
+          "gain": -36.61788418868588,
+          "parameters": [
+            0.8458653357572482,
+            84.35942054489789,
+            0.42082906002392273,
+            678.9642630504555,
+            0.0
+          ]
+        },
+        {
+          "step": "feasible_bound_snap",
+          "gain": 0.0,
+          "parameters": [
+            2.299300371512337,
+            93.3005853705076,
+            1.0005883132740456,
+            772.9745980310329,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

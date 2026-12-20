@@ -1,0 +1,21 @@
+{
+  "resumed_pair_waves": 1304,
+  "byte_identical_exports": {
+    "pair_estimates.csv": true,
+    "member_estimates.csv": true,
+    "optimizer_starts.csv": true
+  },
+  "validation_directory": "/private/tmp/rp-joint-refined-resume-pc3ynv2d",
+  "command": [
+    "/private/tmp/rp_section7_review/venv/bin/python",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/estimate_joint.py",
+    "--resume",
+    "--refine-from",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Logs/joint_estimation_2026-11-22/pre_continuation/results",
+    "--output-dir",
+    "/private/tmp/rp-joint-refined-resume-pc3ynv2d",
+    "--workers",
+    "4"
+  ],
+  "stdout": "Joint fits: 1304 pair-waves; 1304 resumed; 0 pending; 54 choices per pair-wave\n             rho_i           r_i        rho_j           r_j      phi_hat  loglik_total\ncount  1304.000000   1304.000000  1304.000000   1304.000000  1244.000000   1304.000000\nmean      1.010020   2809.578236     1.026332   2274.069501     0.566492   -210.336805\nstd       1.815757   4282.447959     1.666484   3944.554408     0.452571     34.065289\nmin       0.005000      0.001000     0.005000      0.001000     0.000000   -285.351631\n25%       0.005000      9.890375     0.005000      7.475321     0.000000   -235.113959\n50%       0.248920     97.506414     0.372479     72.810124     0.817253   -219.882013\n75%       1.146102  10000.000000     1.376901   1420.835789     1.000000   -195.212488\nmax      10.000000  10000.000000    10.000000  10000.000000     1.000000    -73.907149\nConverged 1304/1304; fixed-nuisance flat phi 60\n"
+}

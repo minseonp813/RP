@@ -1,0 +1,98 @@
+\section{Theory Appendix: Rationality-Weighted Deliberation}
+\label{appendix:deliberation}
+\label{app:framework}
+
+\paragraph{Proof of Proposition~\ref{prop:deliberation}.}
+Let $S=r_i^\phi+r_j^\phi$ and
+$D=r_i^{2\phi-1}+r_j^{2\phi-1}$. Define
+\begin{equation*}
+\varepsilon_g^t(x)=
+\frac{r_i^{\phi-1/2}\varepsilon_i^t(x)
++r_j^{\phi-1/2}\varepsilon_j^t(x)}{\sqrt D}.
+\end{equation*}
+Independence of the members' disturbances gives
+$\mathbb E[\varepsilon_g^t(x)]=0$ and
+$\operatorname{Var}(\varepsilon_g^t(x))=1$. The pooled disturbances
+are independent across alternatives and rounds. Dividing
+\eqref{eqn:pooled} by the positive number $S$ leaves the maximizer
+unchanged and gives
+\begin{equation*}
+\frac{V^t(x)}S=\frac{r_i^\phi}S u_i(x)
++\frac{r_j^\phi}S u_j(x)+\frac{\sqrt D}S\varepsilon_g^t(x).
+\end{equation*}
+This proves part (i), with $\alpha=r_i^\phi/S$ and
+$r_g=S^2/D=[\alpha^2/r_i+(1-\alpha)^2/r_j]^{-1}$.
+For $\phi>0$,
+\begin{equation*}
+\frac{\partial\alpha}{\partial r_i}
+=\frac{\phi r_i^{\phi-1}r_j^\phi}{S^2}>0,\qquad
+\frac{\partial\alpha}{\partial r_j}
+=-\frac{\phi r_i^\phi r_j^{\phi-1}}{S^2}<0.
+\end{equation*}
+Moreover, $\alpha/(1-\alpha)=(r_i/r_j)^\phi$, giving the stated
+log-odds formula. At $\phi=0$, both pooling weights equal one and
+$\alpha=1/2$, proving part (ii). \hfill$\square$
+
+\paragraph{Collective precision and Pareto efficiency.}
+At $\phi=1$, the expression in part (i) simplifies to $r_g=r_i+r_j$.
+In the absence of implementation noise, collective choice maximizes
+$\alpha u_i+(1-\alpha)u_j$ on $A^t$. Since $0<\alpha<1$, no alternative
+in $A^t$ can weakly raise both members' utilities and strictly raise
+at least one: it would strictly raise their weighted sum. Thus the
+noiseless collective choice is Pareto efficient within $A^t$.
+
+\clearpage
+\subsection{Distributions of Joint Parameter Estimates}
+\label{app:joint_parameter_estimates}
+
+The distributions pool both members and both waves for taste
+$\widehat\rho$ and precision $\widehat r$, giving 2,608 estimates of
+each parameter. Transparency $\widehat\phi$ contributes one observation
+per pair-wave, with 1,244 reported estimates out of 1,304 pair-waves.
+
+\begin{figure}[H]
+\centering
+\singlespacing
+\caption{Distributions of Joint Parameter Estimates}
+\label{fig:joint_parameter_distributions}
+\includegraphics[width=\textwidth]{figures_2025/section7/parameter_distributions_joint.pdf}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Histograms retain the full parameter supports; precision
+uses a logarithmic horizontal axis. Percentages use all 2,608 member-waves
+for taste and precision, and all 1,304 pair-waves for transparency.
+The 60 unreported transparency estimates (4.6\%) are omitted from the
+bars, so transparency bars sum to 95.4\%. Dashed lines show the estimation
+bounds: $\rho\in[0.005,10]$, $r\in[0.001,10{,}000]$, and $\phi\in[0,1]$.
+\end{minipage}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\singlespacing
+\caption{Summary of Joint Parameter Estimates}
+\label{tab:joint_parameter_summary}
+\setlength{\tabcolsep}{6pt}
+\resizebox{\textwidth}{!}{%
+\input{tables_2025/section7/parameter_summary_joint}}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Means, standard deviations, and medians use reported
+estimates. Lower and upper columns report the percentage of all
+member-waves or pair-waves at or near the corresponding estimation
+bound. Classifications use the estimator's saved flags: a 0.1\% relative
+tolerance for $\rho$ and $r$, and an absolute tolerance of $10^{-6}$
+for $\phi$.
+\end{minipage}
+\end{table}
+
+The unreported transparency values occur when the members have equal
+fitted precisions and the likelihood is flat in $\phi$ holding the other
+parameters fixed. Their implied weights remain one-half; the optimizer's
+arbitrary transparency value is not reported as an estimate. All
+reported boundary estimates are retained. These are distributions of
+fitted point estimates, rather than estimates of the latent population
+distributions. No joint confidence intervals or bootstrap standard errors
+are reported; the fixed-nuisance likelihood check is not a profile
+likelihood that reoptimizes the remaining parameters.
+\clearpage

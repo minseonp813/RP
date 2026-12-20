@@ -1,0 +1,115 @@
+[
+  {
+    "file": "tables/table3_focal_estimates.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/joint_outcome_linear_ame.csv",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "same_shape": true,
+    "same_columns": true,
+    "byte_equal": true,
+    "numeric_max_differences": {
+      "outcome": 0.0,
+      "estimate": 0.0,
+      "se": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "share": 0.0,
+      "n": 0.0,
+      "pairs": 0.0,
+      "clusters": 0.0
+    },
+    "max_numeric_difference": 0.0
+  },
+  {
+    "file": "figures/ccei_IminusM_by_higher_ccei_stats.csv",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "same_shape": true,
+    "same_columns": true,
+    "byte_equal": true,
+    "numeric_max_differences": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 0.0,
+      "clusters": 0.0,
+      "df": 0.0,
+      "se": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "high_minus_low": 0.0,
+      "difference_se": 0.0,
+      "difference_p": 0.0,
+      "pooled_sd": 0.0,
+      "difference_pct_sd": 0.0,
+      "cdf_D": 0.0,
+      "cdf_p": 0.0
+    },
+    "max_numeric_difference": 0.0
+  },
+  {
+    "file": "figures/figure4_placebo_coefficients.csv",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "same_shape": false,
+    "same_columns": true,
+    "byte_equal": false
+  },
+  {
+    "file": "figures/figure4_placebo_summary.csv",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "same_shape": false,
+    "same_columns": true,
+    "byte_equal": false
+  },
+  {
+    "file": "figures/figure4_placebo_run_config.csv",
+    "baseline_exists": true,
+    "fresh_exists": true,
+    "same_shape": true,
+    "same_columns": true,
+    "byte_equal": false,
+    "numeric_max_differences": {
+      "repetitions": 0.0,
+      "seed": 0.0,
+      "sample_N": 48.0,
+      "clusters": 0.0,
+      "undefined_donor_value": 0.0
+    },
+    "max_numeric_difference": 48.0
+  },
+  {
+    "file": "collective_quality/joint_outcome_counts.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/joint_outcome_point_counts.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/group_ccei_category_means.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/group_ccei_category_differences.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/group_ceiv_category_means.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  },
+  {
+    "file": "collective_quality/group_ceiv_category_differences.csv",
+    "baseline_exists": false,
+    "fresh_exists": true
+  }
+]

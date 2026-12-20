@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "three_subsections": true,
+  "ml_lasso_removed": true,
+  "all_section7_references_resolved": true,
+  "joint_table_and_figures_match_validated_outputs": true,
+  "unrelated_main_text_unchanged": true,
+  "independent_evidence_and_prose_review_passed": true,
+  "compiled_pages": 79,
+  "preexisting_unrelated_undefined_labels_or_citation": [
+    "fig:placebo_reassignment_cceidiff",
+    "rockafellar1970convex",
+    "subsec:collective_rationalizability",
+    "subsec:risk_aversion"
+  ],
+  "sources_sha256": {
+    "section7_v2.tex": "7cbb6612c8d6e3daac6d1218bb55f79941298a03223f0b4da97a78e8637a5e02",
+    "section7_v2_appendix.tex": "99211bc2ce3a559798a176475abbec26f462719e161a4bc818fa6c82400c305f",
+    "main_v3.tex": "d9bd4ba459c13bdd7bab8dad3518fe63bd3cd47e7cba5c08127203f0ea385812"
+  },
+  "visual_review_passed": true,
+  "reviewed_section_pages": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "reviewed_appendix_pages": [
+    77,
+    78,
+    79
+  ],
+  "main_text_followup": "Introduction and conclusion retain earlier heterogeneity promises; outside this Section 7 edit."
+}

@@ -1,0 +1,23 @@
+{
+  "project": "/Users/minseonp/Library/CloudStorage/Dropbox/OverleafGit/Group Decision",
+  "before_sha256": {
+    "main_v3.tex": "9bb422bfa42797d817c60203c393a81006532dc2905294fe61a3e91b27361164",
+    "intro_v2.tex": "30db1a0395263fcb8223975fe97d246bdbad5151bc5ac6e64484c915b8684fd5",
+    "section7_v2.tex": "738ba48ffd5c60108a9383ccd1ebad9cbc6035e8c85abd674018ae16ed838ee9",
+    "section7.tex": "1fa116a4f4a7a6bb7d93ba748a7f4cc5a7f99e82765ebd453cb87a4c23b3e3bb"
+  },
+  "assets": {
+    "figures_2025/section7/alpha_alignment_joint.pdf": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alpha_alignment.pdf",
+    "figures_2025/section7/parameter_distributions_joint.pdf": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_distributions.pdf",
+    "tables_2025/section7/tab_precision_table3_joint_compact.tex": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/tables/tab_precision_table3_joint_compact.tex",
+    "tables_2025/section7/parameter_summary_joint.tex": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/table4/appendix/parameter_summary.tex"
+  },
+  "new_files": [
+    "section7_v2_appendix.tex",
+    "figures_2025/section7/alpha_alignment_joint.pdf",
+    "figures_2025/section7/parameter_distributions_joint.pdf",
+    "tables_2025/section7/tab_precision_table3_joint_compact.tex",
+    "tables_2025/section7/parameter_summary_joint.tex"
+  ],
+  "main_change": "Replace only the obsolete Section 7 theory appendix block with an input of section7_v2_appendix.tex (current proof and parameter distributions)."
+}

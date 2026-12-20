@@ -1,0 +1,27 @@
+--- section7_v2.tex
++++ section7_v2.tex
+@@ -67,7 +67,7 @@
+ 
+ We estimate the two tastes, the two precisions, and transparency parameters derived from \autoref{prop:deliberation} jointly for each pair-wave. We estimate the model using Maximum Likelihood Estimation where the likelihood combines each member's 18 individual choices and the pair's 18 collective choices, giving 54 choices. Tastes and precisions are shared between individual and
+ collective rounds within a wave; all five parameters may differ across
+-waves. We use CRRA to represent $v^t_i$. See Appendix XXX for the estimation detail and the distribution of parameter estimates.  
++waves. We use CRRA to represent $v^t_i$. \textcolor{blue}{See Appendix \autoref{app:joint_mle} for estimation details and Appendix \autoref{app:joint_parameter_estimates} for the distributions of parameter estimates.}
+ 
+ Estimated precision and CCEI summarize different aspects of choices.
+ CCEI measures consistency with utility maximization without specifying
+@@ -77,13 +77,13 @@
+ We therefore ask whether replacing CCEI with estimated precision recovers
+ the qualitative alignment pattern in \autoref{section:results}.
+ 
+-Estimated precision is widely dispersed, with a tenth of member-waves as noisy as random choice and 13\% at the upper bound, and the mean CCEI rises with it from $0.72$ in the lowest decile of $\hat r_m$ to $0.996$ in the highest (Appendix Figure XXX). \autoref{tab:precision_distance} repeats the specifications in
++\textcolor{blue}{Estimated precision is widely dispersed, with 7.4\% of member-wave estimates at the lower bound and 22.4\% at the upper bound. Mean CCEI is $0.752$ in the lowest precision quantile group and $0.956$ in the highest (Appendix \autoref{fig:precision_ccei_quantiles}); ties at the upper bound are kept together, so the highest group spans the top three deciles.} \autoref{tab:precision_distance} repeats the specifications in
+ \autoref{tab:pref_agg_ccei} using jointly estimated precision.
+ The higher-precision indicator has coefficients from $-0.118$ to $-0.072$;
+ a one-standard-deviation increase in the log precision ratio has
+ coefficients from $-0.053$ to $-0.033$. All six estimates are significant
+ at the 1\% level under the table's normal-reference convention.
+-A measure of rationality derived from the model and estimated from individual choices alone thus reproduces the central finding of \autoref{section:results}, supporting our interpretation of preference aggregation through weighting based on precisions.
++A measure of rationality derived from the model and \textcolor{blue}{estimated jointly from individual and collective choices} thus reproduces the central finding of \autoref{section:results}, supporting our interpretation of preference aggregation through weighting based on precisions.
+ 
+ \begin{table}[H]
+ \centering

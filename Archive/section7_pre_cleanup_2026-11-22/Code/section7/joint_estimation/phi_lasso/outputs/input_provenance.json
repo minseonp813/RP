@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-11-22 17:20:07 UTC",
+  "outcome": "Joint five-parameter maximum-likelihood phi_hat; missing flat slices excluded in model stage",
+  "inputs": {
+    "panel": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta",
+      "sha256": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8"
+    },
+    "ml_metadata": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/results/ML/run_metadata.json",
+      "sha256": "c7e554d91e3e5b11b50167dc168c3660c99d322b535ddf66291597454ffaf5a4"
+    },
+    "pair_estimates": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv",
+      "sha256": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544"
+    },
+    "member_estimates": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv",
+      "sha256": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784"
+    },
+    "fit_metadata": {
+      "path": "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/fit_metadata.json",
+      "sha256": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321"
+    }
+  },
+  "source_sha256": "75f9579c715e138713a534435f3fe6115df2c554543fbae195f8cfc4b7d60d22",
+  "output_sha256": [
+    {
+      "path": "data/analysis_data.rds",
+      "sha256": "9ca29f7c58fa8a02808dcd1ba266c4f75c1236053d48c1d5e63a2e79ac1f949d"
+    },
+    {
+      "path": "data/variable_dictionary.csv",
+      "sha256": "61593c1b2db3c4c893c82d86f5669ff4cfcdbfd4719eaa39d3fba589b79ad69f"
+    },
+    {
+      "path": "outputs/sample_summary.csv",
+      "sha256": "2fa61969895253155738727445ec005a972e8171d8fb1013dc67810891f8d21f"
+    }
+  ]
+}

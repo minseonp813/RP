@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "resumed_pair_waves": 1304,
+  "pending_pair_waves": 0,
+  "fresh_optimization": false,
+  "byte_identical_exports": {
+    "pair_estimates.csv": true,
+    "member_estimates.csv": true,
+    "optimizer_starts.csv": true
+  },
+  "replay_directory": "/var/folders/8_/d552mbwj59dd3y0z7dd587xh0000gp/T/rp-section7-replay-sj0h1aay"
+}

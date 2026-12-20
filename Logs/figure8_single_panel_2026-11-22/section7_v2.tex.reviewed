@@ -1,0 +1,169 @@
+\section{Interpreting Rationality-Based Aggregation}
+\label{sec:interpretation}
+Using non-parametric approaches, the preceding sections show that collective choices are more closely aligned with those of the more rational member and that individual rationality predicts the consistency and efficiency of group choices. This
+section gives those findings a structural interpretation using a simple framework. \autoref{subsec:framework} models individual rationality as the precision with which a member communicate a stable taste, and collective choice as the pooling of the members' evaluations. Moreover, the model enables us to interpret the magnitude of the gap in the revealed-preference distance between the two members that \autoref{section:results} showed. In section \autoref{subsec:joint_estimation}, we estimate the simple model and turn the gap in the revealed preference distance into a weight in preference aggregation .
+
+\subsection{A Model of Rationality-Weighted Deliberation}
+\label{subsec:framework}
+Consider a pair $g$ with members $i$ and $j$. On each budget $t$, the
+alternatives form a finite set $A^t$ on the budget line. Member $m$ has
+a continuous, strictly increasing, and concave utility function $u_m$,
+the same in individual and collective rounds. She implements this taste
+with error: her evaluation of alternative $x\in A^t$ is
+\begin{align}\label{eqn:evaluation}
+v_m^t(x)=u_m(x)+r_m^{-1/2}\varepsilon_m^t(x),
+\end{align}
+where the disturbances are independently and identically distributed
+across alternatives, rounds, and members, with mean zero, unit variance,
+and a continuous distribution. In an individual round, she chooses a
+maximizer of $v_m^t$. The parameter $r_m>0$ is her \emph{precision}.
+As $r_m\to\infty$, her choices converge to utility maximization and
+satisfy GARP; as $r_m\to0$, choices become uniform on $A^t$.
+At intermediate precisions, the CCEI depends on the realized finite
+dataset. 
+
+In deliberation, the members communicate their evaluations and the pair
+assesses their relative reliability. We represent this assessment by
+weights $\omega_m=r_m^\phi$, with $\phi\in[0,1]$, and assume that the
+pair chooses a maximizer of
+\begin{align}\label{eqn:pooled}
+V^t(x)=\omega_i v_i^t(x)+\omega_j v_j^t(x),\qquad x\in A^t.
+\end{align}
+We interpret $\phi$ as the \emph{transparency} of deliberation. At
+$\phi=0$, the members receive equal weights regardless of their
+precisions. At $\phi=1$, the weights are proportional to precision;
+intermediate values allow the pooling rule to respond only partly to
+relative reliability. Communication could provide a rationale for this
+rule, consistent with its role in group deliberation
+\citep[e.g.,][]{burnstein1975what,goeree2011experimental}: well-defined, more consistent preferences are easier to articulate and understand, thus receive more weight. Other individual characteristics or classroom environment can further shape $\phi$. 
+
+\begin{proposition}\label{prop:deliberation}
+Let
+\begin{align*}
+\alpha=\frac{r_i^\phi}{r_i^\phi+r_j^\phi},\qquad
+r_g=\left(\frac{\alpha^2}{r_i}+\frac{(1-\alpha)^2}{r_j}\right)^{-1}.
+\end{align*}
+Then the following hold.
+\begin{enumerate}
+\item[(i)] Collective choice maximizes
+$\alpha u_i(x)+(1-\alpha)u_j(x)+r_g^{-1/2}\varepsilon_g^t(x)$
+on $A^t$, where $\varepsilon_g^t(x)$ has mean zero and unit variance
+and is independent across alternatives and rounds.
+\item[(ii)] If $\phi>0$, then $\alpha$ increases in $r_i$ and decreases
+in $r_j$, with
+$\log[\alpha/(1-\alpha)]=\phi\log(r_i/r_j)$.
+If $\phi=0$, then $\alpha=\tfrac12$.
+\end{enumerate}
+\end{proposition}
+
+The pair therefore behaves as in a collective model, with a utility
+weight determined by relative precision. Whenever $\phi>0$, the more
+precise member receives a weight above one-half, and $\phi$ is the
+elasticity of the weight ratio with respect to the precision ratio. At $\phi = 0$ the model is the unitary benchmark in which any alignment with the more rational member must be mechanical. Online Appendix \autoref{appendix:deliberation} proves the proposition and states two further implications: the collective precision $r_g$ rises with both members' precisions and equals $r_i + r_j$ under full transparency, which accounts for the consistency results of \autoref{sec:quality_results}, and the noiseless collective choice is Pareto efficient for every weight, so that inefficiency reflects implementation noise. The model is silent on the size of the revealed-preference distance, a nonlinear statistic of finite datasets whose relation to $\alpha$ depends on tastes and precisions; the next subsection estimates both and connects the distance with the weight.
+
+\subsection{Jointly Estimated Precision and Revealed-Preference Alignment}
+\label{subsec:joint_estimation}
+
+We estimate the two tastes, the two precisions, and transparency parameters derived from \autoref{prop:deliberation} jointly for each pair-wave. We estimate the model using Maximum Likelihood Estimation where the likelihood combines each member's 18 individual choices and the pair's 18 collective choices, giving 54 choices. Tastes and precisions are shared between individual and
+collective rounds within a wave; all five parameters may differ across
+waves. We use CRRA to represent $v^t_i$. See Appendix XXX for the estimation detail and the distribution of parameter estimates.  
+
+Estimated precision and CCEI summarize different aspects of choices.
+CCEI measures consistency with utility maximization without specifying
+a utility function. Precision measures concentration around the imposed 
+utility, CRRA, in our case, and noise specification, so it may also absorb model
+misspecification. The two measures need not rank the members identically.
+We therefore ask whether replacing CCEI with estimated precision recovers
+the qualitative alignment pattern in \autoref{section:results}.
+
+Estimated precision is widely dispersed, with a tenth of member-waves as noisy as random choice and 13\% at the upper bound, and the mean CCEI rises with it from $0.72$ in the lowest decile of $\hat r_m$ to $0.996$ in the highest (Appendix Figure XXX). \autoref{tab:precision_distance} repeats the specifications in
+\autoref{tab:pref_agg_ccei} using jointly estimated precision.
+The higher-precision indicator has coefficients from $-0.118$ to $-0.072$;
+a one-standard-deviation increase in the log precision ratio has
+coefficients from $-0.053$ to $-0.033$. All six estimates are significant
+at the 1\% level under the table's normal-reference convention.
+A measure of rationality derived from the model and estimated from individual choices alone thus reproduces the central finding of \autoref{section:results}, supporting our interpretation of preference aggregation through weighting based on precisions.
+
+\begin{table}[H]
+\centering
+\caption{Jointly Estimated Precision and Revealed-Preference Distance}
+\label{tab:precision_distance}
+\resizebox{0.95\textwidth}{!}{%
+\input{tables_2025/section7/tab_precision_table3_joint_compact}}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Specifications, controls, fixed effects, and class clustering
+follow \autoref{tab:pref_agg_ccei}. All columns use 2,560 member-waves in
+64 classes and control for $M_{ig}$. Precision is estimated jointly from
+individual and collective choices. Columns (1)--(3) use
+$\mathbf{1}[\widehat r_i\geq\widehat r_j]$, assigning both members high
+in a precision tie. Columns (4)--(6) use
+$\log(\widehat r_i/\widehat r_j)$ divided by its sample standard deviation
+across all 2,608 member-waves, before excluding undefined distances.
+Control coefficients are omitted. The table reports within fixed-effects
+$R^2$. Class-clustered standard errors in parentheses condition on the
+estimated precisions. +, *, and ** denote $p<0.10$, $p<0.05$, and $p<0.01$
+using a normal reference distribution.
+\end{minipage}
+\end{table}
+
+\subsection{From Alignment to Collective Weights}
+\label{subsec:weight}
+To relate the revealed-preference distance measures to a collective utility weight, we
+calculate each member's weight from the joint estimates and compare it
+with observed alignment. \autoref{fig:joint_alpha_alignment} plots
+$\widehat\alpha_{ig}$ on the horizontal axis and placebo-adjusted
+alignment, $\tfrac12-I^*_{ig}$, on the vertical axis. The points are
+bin means; the dashed line is a linear fit to the underlying observations.
+
+Placebo-adjusted alignment is positively associated with the estimated
+weight, but the fitted relationship is considerably flatter than one for
+one, with a slope of $0.256$. Along this fitted line, a 20-percentage-point increase
+in weight corresponds to only a 5.1-percentage-point increase in
+alignment. Conversely, a small alignment difference can correspond to
+a substantial weight difference under this fitted relationship.
+
+\begin{figure}[H]
+\centering
+\caption{Observed Alignment and Jointly Estimated Collective Weights}
+\label{fig:joint_alpha_alignment}
+\label{fig:simulation_matching}
+\includegraphics[width=0.85\textwidth]{figures_2025/section7/alpha_alignment_joint.pdf}
+\begin{minipage}{\textwidth}
+\footnotesize
+\emph{Notes}: Points show means within 20 quantile bins of estimated
+collective weight; ties remain together. The black dashed line is a linear
+fit to 1,786 member-waves from 893 pair-waves, pooling both members and
+waves. Bins and fits exclude 48 member-waves with undefined alignment
+and 774 otherwise-defined member-waves with exactly
+$\widehat\alpha_{ig}=0.5$. Gray dotted lines mark one-half on both axes.
+Hollow and filled red diamonds show higher- and lower-CCEI mean alignment,
+respectively. Their vertical coordinates equal one-half minus the
+class-adjusted mean distances in \autoref{fig:cdf_rp_distance}(a), using all
+2,560 member-waves with defined alignment, including equal-weight
+observations. CCEI ties count as higher.
+For fitted alignment $\widehat a+\widehat b\widehat\alpha_{ig}$, each
+diamond has coordinates
+$((\overline A-\widehat a)/\widehat b,\overline A)$.
+Its horizontal position is an alignment-matched weight, not the group's
+mean estimated weight. All alignment values enter the calculations,
+including adjusted values outside $[0,1]$; the displayed vertical axis runs
+from zero to one. Weights and alignment use the same collective choices.
+The fit is descriptive and does not incorporate parameter-estimation
+uncertainty.
+\end{minipage}
+\end{figure}
+
+The diamonds illustrate the conversion of the class-adjusted mean
+distances in \autoref{fig:cdf_rp_distance}(a). Those distances are $-0.034$
+for higher-CCEI members and $0.045$ for lower-CCEI members, corresponding
+to alignment values of $0.534$ and $0.455$. Projecting these values onto
+the fitted line gives alignment-matched weights of $0.633$ and $0.324$,
+respectively.
+
+The main implication is that the numerically modest alignment differences
+in \autoref{section:results} can correspond to substantial differences
+in collective utility weights. The nonparametric index establishes
+whose choices collective decisions more closely follow; interpreting
+the size of that alignment requires additional structure. The precision
+framework supplies one such interpretation.

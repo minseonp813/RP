@@ -1,0 +1,92 @@
+[
+  {
+    "location": "Table 2 joint-test discussion",
+    "old": "($\\chi^{2}(12) = 11.66$, $p = 0.473$)",
+    "new": "($\\chi^{2}(12) = \\textcolor{red}{11.77}$, $p = \\textcolor{red}{0.464}$)"
+  },
+  {
+    "location": "Precision estimation footnote",
+    "old": "\\footnote{The taste is estimated by nonlinear least squares of the chosen budget share on the ideal share, as in \\citet{Choietal:2007:AER}, and the precision is the value at which the dispersion of the share implied by \\autoref{eqn:evaluation} on her own budgets equals her residual variance. Online Appendix \\autoref{subsec:app_estimation} gives the details, a Monte Carlo check, and a maximum-likelihood alternative that agrees with this estimator on the more precise member in 78\\% of pair-waves; all results are reported under both.}",
+    "new": "\\footnote{\\textcolor{red}{The taste is estimated by nonlinear least squares of the chosen budget share on the ideal share, as in \\citet{Choietal:2007:AER}. Precision is estimated by matching the share dispersion implied by \\autoref{eqn:evaluation} on the member's own budgets to her residual share variance. The calculation uses 120 common random draws on a 29-point precision grid from $10^{-3}$ to $10^{4}$. The higher-precision indicators $\\mathbf{1}[\\hat r_i\\geq\\hat r_j]$ from moment matching and the maximum-likelihood alternative agree in 78.6\\% of member-waves, assigning both members high in a tie.}}"
+  },
+  {
+    "location": "Precision boundary shares",
+    "old": "with a tenth of member-waves as noisy as random choice and 13\\% at the upper bound",
+    "new": "with \\textcolor{red}{11\\% of member-waves at the lower precision bound and 13\\% at the upper bound}"
+  },
+  {
+    "location": "Table 4 indicator effect",
+    "old": "A member whose estimated precision exceeds her partner's has a distance lower by $0.100$ to $0.119$",
+    "new": "\\textcolor{red}{A member classified as at least as precise as her partner has a distance lower by $0.102$ to $0.118$}"
+  },
+  {
+    "location": "Table 4 standardized effect",
+    "old": "lowers it by $0.058$ to $0.067$",
+    "new": "lowers it by \\textcolor{red}{$0.059$ to $0.067$}"
+  },
+  {
+    "location": "Table 4 notes",
+    "old": "{\\footnotesize \\emph{Notes}: Specifications, sample (2,560 member-waves), controls, fixed effects, and class-clustered standard errors as in \\autoref{tab:pref_agg_ccei}. The regressor is an indicator for $\\hat r_i \\geq \\hat r_j$ in Columns (1) to (3) and $\\log(\\hat r_i/\\hat r_j)$, standardized, in Columns (4) to (6). Control coefficients omitted. +, *, ** denote significance at the 10\\%, 5\\%, 1\\% levels.}",
+    "new": "{\\footnotesize \\emph{Notes}: \\textcolor{red}{Specifications, sample (2,560 member-waves), controls, fixed effects, and class-clustered standard errors follow \\autoref{tab:pref_agg_ccei}. Precision is estimated by moment matching. The regressor is an indicator for $\\hat r_i \\geq \\hat r_j$ in Columns (1)--(3) and $\\log(\\hat r_i/\\hat r_j)$ in Columns (4)--(6), standardized using all 2,608 member-waves before observations with undefined distance are excluded. The table reports within fixed-effects $R^2$. Control coefficients are omitted. +, *, ** denote significance at the 10\\%, 5\\%, and 1\\% levels using a normal reference distribution.}}"
+  },
+  {
+    "location": "Figure 8 calibration discussion",
+    "old": "\\autoref{fig:simulation_matching}(a) traces, as $\\phi$ rises from zero to one, the mean placebo-adjusted alignment of the higher-CCEI member, $\\tfrac{1}{2} - I^{*}_{ig}$, against her mean collective weight. The relation is monotone, so the alignment observed in the data pins down the weight. At $\\phi = 0$, where the pair weights the members equally, her alignment exceeds one half by $0.009$ and the coefficient on the higher-CCEI indicator in the \\autoref{tab:pref_agg_ccei} specification is $-0.029$: this is the mechanical advantage of a precise member after the placebo benchmark has removed most of it. The empirical alignment of $0.534$ in \\autoref{fig:cdf_rp_distance} exceeds one half by $0.034$, and the empirical coefficients are $-0.090$ to $-0.096$, three to four times the mechanical values. The empirical alignment is reached at $\\phi = 0.31$ (the marker in Panel (a)), where the higher-CCEI member's mean weight is $0.64$; the coefficients on the higher-CCEI indicator, on $\\mathrm{CCEI}_i - \\mathrm{CCEI}_j$, and on the higher-precision indicator of \\autoref{tab:precision_distance} are matched at $\\phi = 0.19$ to $0.29$ (Online Appendix \\autoref{fig:app_studyC_main}). Across these moments the implied mean weight of the higher-CCEI member is $0.61$ to $0.64$, and that of the higher-precision member $0.69$ to $0.75$; even at $\\phi = 1$ the higher-CCEI member's weight is $0.69$, so the less rational member is never ignored. The identified $\\phi$ also reproduces facts it was not asked to fit: at $\\phi = 0.25$ the mean group CCEI of Low--Low, Low--High, and High--High pairs is $0.88$, $0.93$, and $0.97$, against $0.883$, $0.927$, and $0.961$ in \\autoref{fig:ccei_ceiv}, and the standard deviation of $I_{ig}$ is $0.30$ against $0.32$ in the data.",
+    "new": "\\autoref{fig:simulation_matching}(a) traces, as $\\phi$ rises from zero to one, the mean placebo-adjusted alignment of the higher-CCEI member, $\\tfrac{1}{2} - I^{*}_{ig}$, against her mean collective weight. The relation is monotone, so the alignment observed in the data pins down the weight. At $\\phi = 0$, where the pair weights the members equally, her alignment exceeds one half by \\textcolor{red}{$0.011$} and the coefficient on the higher-CCEI indicator in the \\autoref{tab:pref_agg_ccei} specification is \\textcolor{red}{$-0.034$}: this is the mechanical advantage of a precise member after the placebo benchmark has removed most of it. The empirical alignment of $0.534$ in \\autoref{fig:cdf_rp_distance} exceeds one half by $0.034$, and the empirical coefficients are $-0.090$ to $-0.096$, \\textcolor{red}{about three times} the mechanical values. The empirical alignment is reached at \\textcolor{red}{$\\phi = 0.29$} (the marker in Panel (a)), where the higher-CCEI member's mean weight is $0.64$; the coefficients on the higher-CCEI indicator, on $\\mathrm{CCEI}_i - \\mathrm{CCEI}_j$, and on the higher-precision indicator of \\autoref{tab:precision_distance} are matched at \\textcolor{red}{$\\phi = 0.18$ to $0.30$} (Online Appendix \\autoref{fig:app_studyC_main}). Across these moments the implied mean weight of the higher-CCEI member is \\textcolor{red}{$0.61$ to $0.65$}, and that of the higher-precision member \\textcolor{red}{$0.68$ to $0.75$}; even at $\\phi = 1$ the higher-CCEI member's weight is \\textcolor{red}{$0.70$}, so the less rational member is never ignored. \\textcolor{red}{At $\\phi = 0.25$, near the alignment-matched transparency, the simulation also reproduces facts it was not asked to fit: the mean group CCEIs of Low--Low, Low--High, and High--High pairs are $0.88$, $0.93$, and $0.97$, against $0.883$, $0.927$, and $0.961$ in \\autoref{fig:ccei_ceiv}, and the standard deviation of $I_{ig}$ is $0.30$ against $0.32$ in the data.}"
+  },
+  {
+    "location": "Figure 8 notes",
+    "old": "The open diamond marks the empirical mean alignment of the higher-CCEI member in \\autoref{fig:cdf_rp_distance}, $0.534$, which the simulation reaches at $\\phi = 0.31$ with a weight of $0.64$.",
+    "new": "\\textcolor{red}{Panel (a) uses the moment-matching precision estimates in \\autoref{tab:precision_distance}. The open diamond marks the empirical mean alignment of the higher-CCEI member in \\autoref{fig:cdf_rp_distance}, $0.534$, which the simulation reaches at $\\phi = 0.29$ with a weight of $0.64$.}"
+  },
+  {
+    "location": "Figure 8 population-panel description",
+    "old": "with individual and collective choices simulated at $\\phi = 0.5$, near the transparency identified for that population; bin means",
+    "new": "\\textcolor{red}{with individual and collective choices simulated at $\\phi = 0.5$}; bin means"
+  },
+  {
+    "location": "Figure 8 average alignment interpretation",
+    "old": "Both measures are increasing in the weight throughout, so the distance orders members by their collective weight, but both are far flatter than the 45-degree line: a move of the weight from zero to one raises raw alignment by $0.6$ and adjusted alignment by $0.2$, because the distance is computed from noisy choices.",
+    "new": "\\textcolor{red}{Both measures increase with the weight in these binned simulation averages, but respond much less than one for one: the fitted slopes are $0.59$ for raw alignment and $0.24$ for placebo-adjusted alignment.}"
+  },
+  {
+    "location": "Experimental-subject weight diagnostics",
+    "old": "The same pattern holds for the experimental subjects at the identified transparency (Online Appendix \\autoref{fig:app_studyC_adj}), except in pairs with a member whose choices are indistinguishable from random: there the pair's own choices are nearly random at $\\phi < \\tfrac{1}{2}$ (Online Appendix \\autoref{appendix:deliberation}), so they reveal no preference and the adjusted alignment is flat in the weight.\\footnote{Indistinguishable from random means an estimated precision below $3$, an expected CCEI of $0.89$ against $0.83$ under uniform choice; 42\\% of pairs have such a member. Among the other 58\\% the adjusted alignment is increasing and lies on top of the raw alignment. Online Appendix \\autoref{fig:app_studyC_adj} also shows a counterfactual with collective precision $r_i + r_j$, in which the slope of raw alignment rises from $0.52$ to $0.73$.}",
+    "new": "\\textcolor{red}{A similar pattern appears when collective choices are simulated using the experimental subjects' estimated tastes and precisions at $\\phi = 0.25$ (Online Appendix \\autoref{fig:app_studyC_adj}): adjusted alignment increases with the weight when both members' estimated precisions are at least $3$, but is nearly flat for pairs with a lower-precision member.}\\footnote{\\textcolor{red}{At $\\phi = 0.25$, 45\\% of randomly re-matched pairs with defined distance have at least one member with estimated precision below $3$; the other 55\\% have both precisions at or above $3$. Among the latter, the raw and placebo-adjusted alignment slopes are $0.59$ and $0.57$, respectively. A counterfactual with collective precision $r_i+r_j$ raises the full-sample slope of raw alignment from $0.53$ to $0.74$.}}"
+  },
+  {
+    "location": "Section 7 calibration summary",
+    "old": "The revealed-preference distance is an ordinal measure of the collective weight: within a pair, the member with the smaller distance is the member whose preferences receive the larger weight. The estimates of \\autoref{section:results} correspond to collective choices that put a weight of $0.61$ to $0.64$ on the utility of the more rational member under the subjects' own estimated precisions, so the less rational member retains roughly a third of the weight. The magnitude rests on the random-utility specification, CRRA tastes, and stable tastes across rounds; the ordering of members by the distance does not.",
+    "new": "\\textcolor{red}{The simulations associate a larger collective weight with closer revealed-preference alignment on average. Calibrating to the estimates of \\autoref{section:results} and \\autoref{tab:precision_distance} gives a mean weight of $0.61$ to $0.65$ on the higher-CCEI member under the subjects' own estimated precisions, so the other member retains substantial weight. This calibration rests on the random-utility specification, CRRA tastes, and stable tastes across rounds; the revealed-preference distance itself remains nonparametric.}"
+  },
+  {
+    "location": "Introduction calibration summary",
+    "old": "The distance orders the weight at every precision and is centered at equal weights once placebo-adjusted; its slope in the weight is governed by precision, and at the precision of our subjects eighteen choices register about a quarter to a third of a shift in the pair's objective. Read through this map, the observed gap between higher- and lower-CCEI members is not produced by any version of the model with equal weights and corresponds to a weight of roughly two thirds on the more rational member. The same simulation shows what the distance adds to parametric estimation of the weight: collective choices alone cannot attach a weight to a person, because the collective objective is unchanged when the members' tastes are swapped with the weight, whereas the distance compares the collective choices with each member's own, and it keeps its ordering and centering when the parametric specification is wrong.",
+    "new": "\\textcolor{red}{In the simulated averages, greater collective weight is associated with closer alignment, but choice noise makes the distance respond less than one for one. With the experimental subjects' estimated precisions, the empirical alignment corresponds to a mean weight of about $0.64$ on the higher-CCEI member, while equal weights fall short of the observed alignment. These simulations also illustrate why the members' individual choices matter for interpreting the collective weight: the collective objective is unchanged when the members' tastes and weights are exchanged, whereas revealed-preference distance links the collective choices to each member's own choices.}"
+  },
+  {
+    "location": "Calibration targets clarification",
+    "old": "and the empirical coefficients are $-0.090$ to $-0.096$",
+    "new": "and \\textcolor{red}{the higher-CCEI coefficients in Columns (1) and (3) of \\autoref{tab:pref_agg_ccei}} are $-0.090$ to $-0.096$"
+  },
+  {
+    "location": "Remove unavailable calibration-appendix pointer from revised discussion",
+    "old": " (Online Appendix \\autoref{fig:app_studyC_main})",
+    "new": ""
+  },
+  {
+    "location": "Make Figure 8 population note self-contained",
+    "old": "Panel (b): $10{,}000$ pairs drawn from the population of Online Appendix \\autoref{subsec:app_supplementary}, calibrated to the empirical distribution of individual CCEIs,",
+    "new": "\\textcolor{red}{Panel (b): $10{,}000$ pairs drawn from a simulated population calibrated to the empirical distribution of individual CCEIs,}"
+  },
+  {
+    "location": "Remove unavailable weight-diagnostic appendix pointer from revised discussion",
+    "old": "at $\\phi = 0.25$ (Online Appendix \\autoref{fig:app_studyC_adj}): adjusted alignment",
+    "new": "at $\\phi = 0.25$: adjusted alignment"
+  },
+  {
+    "location": "Keep revised diagnostic footnote together and red on one page",
+    "old": "\\footnote{\\textcolor{red}{At $\\phi = 0.25$, 45\\% of randomly re-matched pairs with defined distance have at least one member with estimated precision below $3$; the other 55\\% have both precisions at or above $3$. Among the latter, the raw and placebo-adjusted alignment slopes are $0.59$ and $0.57$, respectively. A counterfactual with collective precision $r_i+r_j$ raises the full-sample slope of raw alignment from $0.53$ to $0.74$.}}",
+    "new": "{\\interfootnotelinepenalty=10000\\footnote{\\textcolor{red}{Among randomly re-matched pairs with defined distance at $\\phi = 0.25$, 45\\% have a member with estimated precision below $3$. For the other 55\\%, raw and placebo-adjusted alignment slopes are $0.59$ and $0.57$. Setting collective precision to $r_i+r_j$ raises the full-sample raw alignment slope from $0.53$ to $0.74$.}}}"
+  }
+]

@@ -1,0 +1,206 @@
+--- before/main_v3.tex
++++ Overleaf/main_v3.tex
+@@ -49,6 +49,8 @@
+ \hypersetup{hypertexnames=false}
+ 
+ \addbibresource{bib.bib}
++% Mark the newly supplied bibliography entry red, preserving parseable names.
++\AtEveryBibitem{\iffieldequalstr{entrykey}{rockafellar1970convex}{\color{red}\hypersetup{urlcolor=red}}{}}
+ 
+ \newcommand{\RR}{\mathbb{R}}
+ 
+@@ -167,9 +169,9 @@
+ We conducted large-scale lab-in-the-field experiments in 12 middle schools in Daegu, the fourth-largest city in South Korea, in coordination with the Daegu Metropolitan Office of Education. Data were collected in two waves, in August  and December 2016. Each wave consisted of two components: (i) individual and group decision-making experiments under risk and (ii) surveys measuring individual and social factors that may shape group decision-making. We administered the same experiment and survey modules in both waves. We rented laptops and set them up in participating classrooms. All sessions were computerized through oTree \citep{Chenetal:2015:JBEF} on these laptops connected to a classroom Wi-Fi router; Appendix \autoref{fig:photoshoot} shows a photograph from the fieldwork.
+ 
+ % TODO: Instructions PDF is present but not included; verify its version (20 choices versus 18 in the paper) before citing the appendix.
+-The experiment was conducted in four randomly selected classes per school, and the same four classrooms participated in both waves.\footnote{The number of seventh-grade classrooms ranged from six to nine across schools.} Four trained research assistants ran sessions concurrently across classrooms. To minimize differences in implementation across classes, we used standardized presentation slides and scripts, and the same research assistant visited the same classroom in both waves. See appendix XXX for slides and scripts distributed to experimenters. Any remaining differences across classrooms or experimenters are absorbed by class fixed effects included in the regression specifications.
+-
+-In total, the decision-making experiment was completed by 1,572 students at baseline, 1,425 of whom also participated at endline. After excluding 121 students, our main analysis sample consists of 1,304 students in 652 pairs with valid matched-pair data in both waves.\footnote{The exclusions comprise 101 students whose partners changed across waves, four students in pairs with incomplete baseline choice records, six students in pairs with invalid collective choices, and ten students excluded for XXX.}
++The experiment was conducted in four randomly selected classes per school, and the same four classrooms participated in both waves.\footnote{The number of seventh-grade classrooms ranged from six to nine across schools.} Four trained research assistants ran sessions concurrently across classrooms. To minimize differences in implementation across classes, we used standardized presentation slides and scripts, and the same research assistant visited the same classroom in both waves. \textcolor{red}{\hypersetup{linkcolor=red}The 18-round slides and scripts distributed to experimenters are to be included in Appendix~\ref{app:experimental-instructions}.} Any remaining differences across classrooms or experimenters are absorbed by class fixed effects included in the regression specifications.
++
++In total, the decision-making experiment was completed by 1,572 students at baseline, 1,425 of whom also participated at endline. After excluding 121 students, our main analysis sample consists of 1,304 students in 652 pairs with valid matched-pair data in both waves.\footnote{The exclusions comprise 101 students whose partners changed across waves, four students in pairs with incomplete baseline choice records, six students in pairs with invalid collective choices, and \textcolor{red}{ten students in pairs with duplicate participant identifiers in the endline choice records}.}
+ 
+ 
+ %%%%%%
+@@ -261,7 +263,7 @@
+ 
+ A $1$-violation is a violation of the standard generalized axiom of revealed preference (GARP). Afriat's theorem says that a dataset is rationalizable if and only if it satisfies the GARP \citep{Afriat:1967:IER, varian1982nonparametric}. The theorem extends to contracted budgets. Say that a utility function $u$ \emph{$e$-rationalizes} a dataset if, for all $k$ and all $y \in \mathbb{R}^2_{+}$, $u(x^{k}) \geq u(y)$ whenever $p^{k} \cdot y \leq e$. A dataset is $e$-rationalized by some continuous, concave, and strictly increasing function if and only if it satisfies $e$-GARP \citep{afriat1972efficiency, halevyetal:2018:JPE}.
+ 
+-We measure how close a dataset is to satisfying GARP by the critical cost efficiency index (CCEI) of \citet{afriat1972efficiency}, defined as $\text{CCEI} = \sup\bigl\{ e \in (0,1] : \text{the dataset satisfies } e\text{-GARP} \bigr\}$. The CCEI is well-defined because the set of levels at which $e$-GARP holds is nonempty and downward closed.\footnote{We note that ``efficiency'' in the name of the CCEI refers to Afriat's cost efficiency. In \autoref{subsec:collective_rationalizability}, efficiency refers to Pareto efficiency.} We interpret $1-e^*$ as the cost of inconsistency: the infimum of the fractions by which all budgets must be contracted to remove every violation. GARP violations also expose the decision maker to a money pump \citep{echenique2011money}. Throughout this paper, we write $\mathrm{CCEI}_m$ for the CCEI of member $m$'s individual dataset $\mathcal D^m$ and call it member $m$'s individual rationality. The index is well-defined for any dataset, and \autoref{subsec:quality} applies it to the group's collective dataset. We use the individual CCEI as our baseline measure of rationality because the same budget-contraction logic defines the other two objects of this section. \autoref{subsec:robustness} repeats the analysis with the Houtman-Maks index \citep{houtman1985determining} and the money-pump index \citep{echenique2011money}.
++We measure how close a dataset is to satisfying GARP by the critical cost efficiency index (CCEI) of \citet{afriat1972efficiency}, defined as $\text{CCEI} = \sup\bigl\{ e \in (0,1] : \text{the dataset satisfies } e\text{-GARP} \bigr\}$. The CCEI is well-defined because the set of levels at which $e$-GARP holds is nonempty and downward closed.\footnote{We note that ``efficiency'' in the name of the CCEI refers to Afriat's cost efficiency. In \textcolor{red}{\hypersetup{linkcolor=red}\autoref{subsubsec:efficiency}}, efficiency refers to Pareto efficiency.} We interpret $1-e^*$ as the cost of inconsistency: the infimum of the fractions by which all budgets must be contracted to remove every violation. GARP violations also expose the decision maker to a money pump \citep{echenique2011money}. Throughout this paper, we write $\mathrm{CCEI}_m$ for the CCEI of member $m$'s individual dataset $\mathcal D^m$ and call it member $m$'s individual rationality. The index is well-defined for any dataset, and \autoref{subsec:quality} applies it to the group's collective dataset. We use the individual CCEI as our baseline measure of rationality because the same budget-contraction logic defines the other two objects of this section. \autoref{subsec:robustness} repeats the analysis with the Houtman-Maks index \citep{houtman1985determining} and the money-pump index \citep{echenique2011money}.
+ 
+ %Throughout this paper, we write $\mathrm{CCEI}_m$ for the CCEI of member $m$'s individual dataset $\mathcal D^m$ and $\mathrm{CCEI}_g$ for the CCEI of pair $g$'s collective dataset $\mathcal D^g$.
+ 
+@@ -624,7 +626,7 @@
+ \input{tables_2025/table_ccei_summary_IminusM}
+ \end{tabular}
+ \begin{minipage}{\textwidth}
+-{\footnotesize \emph{Notes}: Individual measures are reported at the student-wave level; group measures are reported at the pair-wave level. Risk aversion is the average demand share of the more expensive Arrow security. CCEI is the Critical Cost Efficiency Index, described in \autoref{subsec:rationality}. CEIV is the varying-weight collective rationalizability index, described in \autoref{subsec:collective_rationalizability}; its supplied values are reported to three decimal places. The placebo-adjusted distance is $I^*_{ig}=I_{ig}-M_{ig}$, where $M_{ig}$ is the mean placebo benchmark in \autoref{eq:placebo}, averaging distances to all 651 non-own pairs in the same wave and assigning undefined donor distances one half. Its number of observations is smaller because actual distance $I_{ig}$ is undefined when the denominator in \autoref{eqn:I_ig} is zero.}
++{\footnotesize \emph{Notes}: Individual measures are reported at the student-wave level; group measures are reported at the pair-wave level. Risk aversion is the average demand share of the more expensive Arrow security. CCEI is the Critical Cost Efficiency Index, described in \autoref{subsec:rationality}. CEIV is the varying-weight collective rationalizability index, described in \textcolor{red}{\hypersetup{linkcolor=red}\autoref{subsubsec:efficiency}}; its supplied values are reported to three decimal places. The placebo-adjusted distance is $I^*_{ig}=I_{ig}-M_{ig}$, where $M_{ig}$ is the mean placebo benchmark in \autoref{eq:placebo}, averaging distances to all 651 non-own pairs in the same wave and assigning undefined donor distances one half. Its number of observations is smaller because actual distance $I_{ig}$ is undefined when the denominator in \autoref{eqn:I_ig} is zero.}
+ \end{minipage}
+ \end{table}
+ 
+@@ -915,7 +917,7 @@
+ \begin{align}\label{eqn:evaluation}
+ v^{t}_{m}(x) = u_m(x) + r_m^{-1/2}\, \varepsilon^{t}_{m}(x),
+ \end{align}
+-where the disturbances $\varepsilon^{t}_{m}(x)$ are independent across alternatives, rounds, and members, with mean zero, unit variance, and a continuous distribution, and in an individual round she chooses a maximizer of $v^{t}_{m}$. The parameter $r_m > 0$ is her \emph{precision}, which we call her rationality: as $r_m \to \infty$ her choices converge to the maximizers of $u_m$ and satisfy GARP, as $r_m \to 0$ they become uniform on $A^{t}$, and between these limits the expected CCEI of her individual dataset is increasing in $r_m$ (Online Appendix \autoref{appendix:deliberation}). Tastes and rationality are distinct objects.
++where the disturbances $\varepsilon^{t}_{m}(x)$ are independent across alternatives, rounds, and members, with mean zero, unit variance, and a continuous distribution, and in an individual round she chooses a maximizer of $v^{t}_{m}$. The parameter $r_m > 0$ is her \emph{precision}, which we call her rationality: as $r_m \to \infty$ her choices converge to the maximizers of $u_m$ and satisfy GARP, as $r_m \to 0$ they become uniform on $A^{t}$, \textcolor{red}{while at intermediate precisions the CCEI depends on the realized finite dataset.} Tastes and rationality are distinct objects.
+  
+ In deliberation each member communicates her evaluations of the alternatives on the collective budget, and the pair assesses how reliable each member's evaluations are. We summarize the assessment by weights $\omega_m = r_m^{\phi}$ with $\phi \in [0,1]$ and assume that the pair chooses a maximizer of the pooled evaluation
+ \begin{align}\label{eqn:pooled}
+@@ -931,7 +933,7 @@
+ \end{enumerate}
+ \end{proposition}
+  
+-The pair behaves as in the collective model, up to implementation noise, but the weight is not a bargaining-power parameter: it is the members' relative assessed precision, it exceeds one half for the more precise member whenever $\phi > 0$, and $\phi$ is the elasticity of the weight ratio with respect to the precision ratio. At $\phi = 0$ the model is the unitary benchmark in which any alignment with the more rational member must be mechanical. Online Appendix \autoref{appendix:deliberation} proves the proposition and states two further implications: the collective precision $r_g$ rises with both members' precisions and equals $r_i + r_j$ under full transparency, which accounts for the consistency results of \autoref{sec:quality_results}, and the noiseless collective choice is Pareto efficient for every weight, so that inefficiency reflects implementation noise. The model is silent on the size of the revealed-preference distance, a nonlinear statistic of finite datasets whose relation to $\alpha$ depends on tastes and precisions; the next subsection estimates both and connects the distance with the weight.
++The pair behaves as in the collective model, up to implementation noise, but the weight is not a bargaining-power parameter: it is the members' relative assessed precision, it exceeds one half for the more precise member whenever $\phi > 0$, and $\phi$ is the elasticity of the weight ratio with respect to the precision ratio. At $\phi = 0$ the model is the unitary benchmark in which any alignment with the more rational member must be mechanical. \textcolor{red}{\hypersetup{linkcolor=red}Online Appendix \autoref{appendix:deliberation} proves the proposition. Under full transparency, collective precision equals $r_i+r_j$ and therefore rises with either member's precision. For every transparency, a noiseless collective choice is Pareto efficient within the feasible set $A^t$.} The model is silent on the size of the revealed-preference distance, a nonlinear statistic of finite datasets whose relation to $\alpha$ depends on tastes and precisions; the next subsection estimates both and connects the distance with the weight.
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ \subsection{From Revealed-Preference Distance to the Collective Weight}
+@@ -977,7 +979,7 @@
+ \label{sec:heterogeneity}
+ 
+ % TODO: Current Ihat_ig/HighCCEI_both_high GATES outputs are missing; archived estimates use different definitions.
+-Following \citet{chernozhukov2018generic}, we conduct a data-driven Classification Analysis (CLAN) to examine heterogeneity in the extent to which group choices align with the more rational member's individual choices. We train several machine-learning algorithms to rank observations by this predicted alignment. We prespecify five quintiles of the ranking and compare observable characteristics in the two extremes: the 20\% of observations in which group choices are predicted to be most closely aligned with the more rational member's individual choices and the 20\% in which they are predicted to be least closely aligned. We find significant heterogeneity: the average estimated difference in revealed-preference distance between higher- and lower-CCEI members is XXX in the most-aligned quintile and XXX in the least-aligned quintile (Appendix Figure XXX; Appendix Table XXX). \autoref{fig:clan_selected_boosting} presents selected results from the boosting specification, while Appendix \autoref{tab:clan_clb_rf} and Appendix \autoref{tab:clan_clb_rf2} report the full CLAN results.
++Following \citet{chernozhukov2018generic}, we conduct a data-driven Classification Analysis (CLAN) to examine heterogeneity in the extent to which group choices align with the more rational member's individual choices. We train several machine-learning algorithms to rank observations by this predicted alignment. We prespecify five quintiles of the ranking and compare observable characteristics in the two extremes: the 20\% of observations in which group choices are predicted to be most closely aligned with the more rational member's individual choices and the 20\% in which they are predicted to be least closely aligned. We find significant heterogeneity: the average estimated difference in revealed-preference distance between higher- and lower-CCEI members is \textcolor{red}{XXX} in the most-aligned quintile and \textcolor{red}{XXX} in the least-aligned quintile (Appendix Figure \textcolor{red}{XXX}; Appendix Table \textcolor{red}{XXX}). \autoref{fig:clan_selected_boosting} presents selected results from the boosting specification. \textcolor{red}{[Full CLAN appendix tables pending matching current output.]}
+ 
+ %\autoref{fig:mechanism_heterogeneity} presents the Higher CCEI coefficient estimated separately on subgroups defined by pair characteristics. Panel (a) splits pairs by mutual friendship and observable traits such as gender composition. In each case, the coefficient is more negative for the subgroup likely to communicate more easily (mutual friends, same sex), but these differences are not statistically significant. This null result is itself informative: it reaffirms that the rationality advantage does not operate primarily through demographic or social channels, complementing the regression evidence in \autoref{tab:pref_agg_ccei} that observable controls leave the effect intact.
+ 
+@@ -1137,7 +1139,7 @@
+ \draw (6, 0) node[anchor = south] {$B$};
+ \end{tikzpicture}
+ \begin{minipage}{\textwidth}
+-{\footnotesize \emph{Notes}: This figure illustrates the decision environment faced by the subjects. The horizontal axis represents the values of $x_r$, and the vertical axis denotes the values of $x_b$. Points $A$, $B$, and $C$ represent possible portfolio choices on a common linear budget set corresponding to a given price pair $(p_r, p_b)$ with $p_r < p_b$. Portfolio $A$ lies on the $45^\circ$ line (dashed), yielding a constant return regardless of the realized state. Portfolio $B$ corresponds to the case where all wealth is allocated to the cheaper security associated with state $r$. Portfolio $C$ represents an intermediate allocation between $A$ and $B$. The figure also illustrates the risk-aversion measure $ra^k$ introduced in \autoref{subsec:risk_aversion}. Since $p_r < p_b$, $x_b$ is the more expensive asset and $ra^k = x_b^k / (x_r^k + x_b^k)$ for any choice $x^k$ on this budget. Portfolio $A$ on the $45^\circ$ line yields $ra^A = 1/2$, the maximum value of the measure, reflecting extreme risk aversion. Portfolio $B$ at the corner where all wealth is on the cheaper asset yields $ra^B = 0$, the minimum, reflecting risk neutrality or risk seeking. Portfolio $C$ lies between the two and yields $ra^C = 1/4$. The measure thus takes values in $[0, 1/2]$, with larger values indicating greater risk aversion.
++{\footnotesize \emph{Notes}: This figure illustrates the decision environment faced by the subjects. The horizontal axis represents the values of $x_r$, and the vertical axis denotes the values of $x_b$. Points $A$, $B$, and $C$ represent possible portfolio choices on a common linear budget set corresponding to a given price pair $(p_r, p_b)$ with $p_r < p_b$. Portfolio $A$ lies on the $45^\circ$ line (dashed), yielding a constant return regardless of the realized state. Portfolio $B$ corresponds to the case where all wealth is allocated to the cheaper security associated with state $r$. Portfolio $C$ represents an intermediate allocation between $A$ and $B$. \textcolor{red}{The figure also illustrates the risk-aversion measure $ra^k$, defined as the demand share of the more expensive asset.} Since $p_r < p_b$, $x_b$ is the more expensive asset and $ra^k = x_b^k / (x_r^k + x_b^k)$ for any choice $x^k$ on this budget. Portfolio $A$ on the $45^\circ$ line yields $ra^A = 1/2$, the maximum value of the measure, reflecting extreme risk aversion. Portfolio $B$ at the corner where all wealth is on the cheaper asset yields $ra^B = 0$, the minimum, reflecting risk neutrality or risk seeking. Portfolio $C$ lies between the two and yields $ra^C = 1/4$. The measure thus takes values in $[0, 1/2]$, with larger values indicating greater risk aversion.
+ 
+ Because the two states are equally likely, a choice with $ra^k > 1/2$ is first-order stochastically dominated by any choice on the same budget with $ra^k < 1/2$. In our data, 22.89\% of individual decisions (6,477 out of 28,294) and 21.12\% of group decisions (2,988 out of 14,148) fall in this dominated region; relaxing the cutoff to $0.6$ to allow for trembling around the $45^\circ$ line reduces these counts to 2,276 and 812, respectively.}
+ \end{minipage}
+@@ -1278,11 +1280,14 @@
+ \end{subfigure}
+ \begin{minipage}{\textwidth}
+ {\footnotesize
+-\emph{Notes}: Panels (a), (b), (c), and (d) report 500 placebo coefficients on the higher-CCEI indicator from Columns (2), (3), (4) and (5) of \autoref{tab:pref_agg_ccei}, respectively. In each placebo sample, a pair is randomly matched with another pair from the same wave excluding itself. We re-calculate the revealed preference distance measure by combining individual choices with choices of the placebo pair. Individual CCEIs, covariates, and the full-donor benchmark $M_{ig}$ remain fixed from \autoref{tab:pref_agg_ccei}. Columns (5) and (6) appear in Appendix \autoref{fig:placebo_reassignment_cceidiff}. Red lines mark the actual-choice coefficients under the identical specification and sample.
++\emph{Notes}: \textcolor{red}{\hypersetup{linkcolor=red}Panels (a) and (b) report 500 placebo coefficients on the higher-CCEI indicator from Columns (2) and (3) of \autoref{tab:pref_agg_ccei}; Panels (c) and (d) report the coefficients on the signed within-pair CCEI difference from Columns (5) and (6), respectively.} In each placebo sample, a pair is randomly matched with another pair from the same wave excluding itself. We re-calculate the revealed preference distance measure by combining individual choices with choices of the placebo pair. Individual CCEIs, covariates, and the full-donor benchmark $M_{ig}$ remain fixed from \autoref{tab:pref_agg_ccei}. \textcolor{red}{Red lines mark the actual-choice coefficients under the identical specification and sample in each panel.}
+ }
+ \end{minipage}
+ \end{figure}
+ 
++
++% Flush the preceding placebo float so this figure is not clipped.
++\clearpage
+ 
+ \begin{figure}[H]
+ \centering
+@@ -1932,7 +1937,7 @@
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ \subsection{Pareto Efficiency}\label{appendix:collv2}
+ 
+-This subsection proves the results of \autoref{subsec:collective_rationalizability} and states and proves the additional results mentioned there. Throughout, $g$ is a fixed pair with members $N = \{i,j\}$, all datasets are finite and nonempty, every price vector is strictly positive, and every observation has income normalized to one, so that no observed payoff vector is zero. The observations of $\mathcal{D}^{m}$ are indexed by $s$ and those of $\mathcal{D}^{g}$ by $t$. The sets $\mathcal{U}_{m}(\bar e_{m})$ and the budgets $B^{t}(\eta)$ are as in the main text, and each budget $B^{t}(\eta)$ is nonempty, compact, and convex. In the proof of \autoref{prop:collv2_afriat}, for a fixed member $m$, $k$ ranges over $\mathcal{D}^{m} \cup \mathcal{D}^{g}$. We write $\mathbf{1} = (1,1)$ and, for a weight $a_{t} \in [0,1]$, $W_{t} = a_{t} u_{i} + (1 - a_{t}) u_{j}$.
++This subsection proves the results of \textcolor{red}{\hypersetup{linkcolor=red}\autoref{subsubsec:efficiency}} and states and proves the additional results mentioned there. Throughout, $g$ is a fixed pair with members $N = \{i,j\}$, all datasets are finite and nonempty, every price vector is strictly positive, and every observation has income normalized to one, so that no observed payoff vector is zero. The observations of $\mathcal{D}^{m}$ are indexed by $s$ and those of $\mathcal{D}^{g}$ by $t$. The sets $\mathcal{U}_{m}(\bar e_{m})$ and the budgets $B^{t}(\eta)$ are as in the main text, and each budget $B^{t}(\eta)$ is nonempty, compact, and convex. In the proof of \autoref{prop:collv2_afriat}, for a fixed member $m$, $k$ ranges over $\mathcal{D}^{m} \cup \mathcal{D}^{g}$. We write $\mathbf{1} = (1,1)$ and, for a weight $a_{t} \in [0,1]$, $W_{t} = a_{t} u_{i} + (1 - a_{t}) u_{j}$.
+ 
+ %%%%%%%%%
+ \subsubsection{Preliminaries}\label{subsec:app_collv2_prelim}
+@@ -2038,7 +2043,7 @@
+ \begin{proof}
+ \textbf{(i) implies (ii).} Let $u_{i}$, $u_{j}$, and $a_{t} \in (0,1)$ be as in (i), and set $v_{m}^{k} = u_{m}(x^{k})$ for $k \in \mathcal{D}^{m} \cup \mathcal{D}^{g}$. For $s \in \mathcal{D}^{m}$, apply Appendix \autoref{lem:app_support} to $U = u_{m}$, $p = p^{s}$, and $\bar w = \bar e_{m}$, and let $\lambda_{m}^{s} > 0$ be the resulting multiplier. Since $u_{m} \in \mathcal{U}_{m}(\bar e_{m})$, the maximum of $u_{m}$ on $\{ z \in \mathbb{R}^{2}_{+} : p^{s} \cdot z \leq \bar e_{m} \}$ is at most $u_{m}(x^{s}) = v_{m}^{s}$, so Appendix \autoref{eqn:app_support} at $y = x^{k}$ gives \eqref{eqn:collv2_I}.
+ 
+-For $t \in \mathcal{D}^{g}$, the function $W_{t}$ is continuous, concave, and strictly increasing, and $B^{t}(\eta)$ is compact; let $\bar y^{t}$ maximize $W_{t}$ on $B^{t}(\eta)$, and apply Appendix \autoref{lem:app_support} to $U = W_{t}$, $p = p^{t}$, and $\bar w = \eta$, with multiplier $\kappa_{t} > 0$. Strict monotonicity gives $p^{t} \cdot \bar y^{t} = \eta$, so Appendix \autoref{eqn:app_support} reads $W_{t}(y) \leq W_{t}(\bar y^{t}) + \kappa_{t}\, p^{t} \cdot (y - \bar y^{t})$ for all $y \in \mathbb{R}^{2}_{+}$. We decompose this supporting plane into planes for $u_{i}$ and $u_{j}$. For each $m$, let $F_{m}(y) = -u_{m}(y)$ for $y \in \mathbb{R}^{2}_{+}$ and $F_{m}(y) = +\infty$ otherwise. These are proper convex functions whose effective domains have the common relative interior $\mathbb{R}^{2}_{++}$, and the inequality above states that $-\kappa_{t} p^{t}$ is a subgradient of $a_{t} F_{i} + (1-a_{t}) F_{j}$ at $\bar y^{t}$. By the subdifferential sum rule \citep[Theorem~23.8]{rockafellar1970convex}, applied to the proper convex functions $a_{t} F_{i}$ and $(1-a_{t}) F_{j}$, together with $\partial(\alpha F) = \alpha\, \partial F$ for $\alpha > 0$,
++For $t \in \mathcal{D}^{g}$, the function $W_{t}$ is continuous, concave, and strictly increasing, and $B^{t}(\eta)$ is compact; let $\bar y^{t}$ maximize $W_{t}$ on $B^{t}(\eta)$, and apply Appendix \autoref{lem:app_support} to $U = W_{t}$, $p = p^{t}$, and $\bar w = \eta$, with multiplier $\kappa_{t} > 0$. Strict monotonicity gives $p^{t} \cdot \bar y^{t} = \eta$, so Appendix \autoref{eqn:app_support} reads $W_{t}(y) \leq W_{t}(\bar y^{t}) + \kappa_{t}\, p^{t} \cdot (y - \bar y^{t})$ for all $y \in \mathbb{R}^{2}_{+}$. We decompose this supporting plane into planes for $u_{i}$ and $u_{j}$. For each $m$, let $F_{m}(y) = -u_{m}(y)$ for $y \in \mathbb{R}^{2}_{+}$ and $F_{m}(y) = +\infty$ otherwise. These are proper convex functions whose effective domains have the common relative interior $\mathbb{R}^{2}_{++}$, and the inequality above states that $-\kappa_{t} p^{t}$ is a subgradient of $a_{t} F_{i} + (1-a_{t}) F_{j}$ at $\bar y^{t}$. By the subdifferential sum rule \textcolor{red}{\hypersetup{citecolor=red}\citep[Theorem~23.8]{rockafellar1970convex}}, applied to the proper convex functions $a_{t} F_{i}$ and $(1-a_{t}) F_{j}$, together with $\partial(\alpha F) = \alpha\, \partial F$ for $\alpha > 0$,
+ \begin{align*}
+ \partial \bigl( a_{t} F_{i} + (1-a_{t}) F_{j} \bigr)(\bar y^{t}) = a_{t}\, \partial F_{i}(\bar y^{t}) + (1-a_{t})\, \partial F_{j}(\bar y^{t}),
+ \end{align*}
+@@ -2145,47 +2150,24 @@
+ \section{Theory Appendix: Rationality-Weighted Deliberation}\label{appendix:deliberation}
+ \label{app:framework}
+ 
+-This section proves Propositions~\ref{prop:deliberation} and~\ref{prop:collective_precision}. Let $H$ and $L$ denote the higher- and lower-precision members, with $r_H>r_L$. Suppress the pair subscript and write $z=\tau^2(q_g)$.
+-
+-\paragraph{Proof of Proposition~\ref{prop:deliberation}.}
+-From equation~\eqref{eq:effective_precision},
+-\begin{equation}
+-    \frac{\partial \pi_k}{\partial r_k}=\frac{1}{(1+r_k z)^2}>0.
+-    \label{eq:pi_derivative}
+-\end{equation}
+-Because equation~\eqref{eq:deliberative_weight} is strictly increasing in member $k$'s own effective precision, holding the other member's credibility fixed, a higher $r_k$ raises $b_{kg}$. If $d_{Hg}=d_{Lg}$, then $\pi_H(q_g)>\pi_L(q_g)$ and hence $b_{Hg}>b_{Lg}$. This proves part 1.
+-
+-Equation~\eqref{eq:deliberative_weight} is also strictly increasing in $a(d_{kg})$. Since $a'(d)>0$, greater deliberative effectiveness raises a member's deliberative weight, proving part 2.
+-
+-For part 3, the rationality-based log-weight premium is
+-\begin{equation}
+-    \Delta_r(z)\equiv\log\frac{\pi_H(q_g)}{\pi_L(q_g)}=
+-    \log r_H-\log r_L+\log(1+r_Lz)-\log(1+r_Hz).
+-    \label{eq:rationality_premium}
+-\end{equation}
+-Therefore,
+-\begin{equation}
+-    \frac{d\Delta_r(z)}{dz}=
+-    \frac{r_L}{1+r_Lz}-\frac{r_H}{1+r_Hz}<0.
+-    \label{eq:rationality_premium_derivative}
+-\end{equation}
+-Because $z=\tau^2(q_g)$ decreases in $q_g$, the rationality-based log-weight premium increases with the quality of the deliberative environment. \hfill$\square$
+-
+-%Equation~\eqref{eq:log_weight} provides the empirical interpretation. Individual attributes can matter through $d_{kg}$ even holding rationality fixed, while common environmental factors operate through $q_g$ by changing how informative members' recommendations are relative to communication noise. The model does not assign a unique behavioral channel to any observed moderator; rather, it provides a disciplined classification of the individual and environmental correlates uncovered by the heterogeneity analysis.
+-
+-
+-\paragraph{Proof of Proposition~\ref{prop:collective_precision}.}
+-Write $z=\tau^2(q_g)>0$ and $\pi(r)=r/(1+rz)$. Then
+-\begin{equation}
+-    \pi'(r)=\frac{1}{(1+rz)^2}>0, \qquad
+-    \pi''(r)=-\frac{2z}{(1+rz)^3}<0.
+-    \label{eq:pi_concavity}
+-\end{equation}
+-Since $\Pi_g=\pi(r_i)+\pi(r_j)$, $\partial\Pi_g/\partial r_k=\pi'(r_k)>0$ for each $k\in\{i,j\}$. Equation~\eqref{eq:collective_ccei_mapping} transfers this positive effect to expected collective CCEI.
+-
+-If $r_H>r_L$, strict concavity implies $\pi'(r_L)>\pi'(r_H)$. Hence an equal increase in decision precision has a larger marginal effect on collective precision when it accrues to the less precise member, and equation~\eqref{eq:collective_ccei_mapping} transfers this ordering to expected collective CCEI. \hfill$\square$
+-
+-%The proposition does not imply that groups place equal deliberative weight on the two members. Rather, it distinguishes alignment with an individual's preferences from the precision of the joint decision process. The former can be tilted toward the more precise member, while the latter benefits from improvements in either member's effective contribution.
++\paragraph{\hyperref[prop:deliberation]{\textcolor{red}{Proof of Proposition~\ref*{prop:deliberation}.}}}
++\textcolor{red}{Let $S=r_i^{\phi}+r_j^{\phi}$ and $D=r_i^{2\phi-1}+r_j^{2\phi-1}$. Define}
++\begin{equation*}
++\textcolor{red}{\varepsilon_g^t(x)=\frac{r_i^{\phi-1/2}\varepsilon_i^t(x)+r_j^{\phi-1/2}\varepsilon_j^t(x)}{\sqrt D}.}
++\end{equation*}
++\textcolor{red}{\hypersetup{linkcolor=red}Independence of the members' disturbances gives $\mathbb E[\varepsilon_g^t(x)]=0$ and $\operatorname{Var}(\varepsilon_g^t(x))=1$. The pooled disturbances are independent across alternatives and rounds. Dividing \eqref{eqn:pooled} by the positive number $S$ leaves its maximizer unchanged and gives}
++\begin{equation*}
++\textcolor{red}{\frac{V^t(x)}S=\frac{r_i^\phi}S u_i(x)+\frac{r_j^\phi}S u_j(x)+\frac{\sqrt D}S\varepsilon_g^t(x).}
++\end{equation*}
++\textcolor{red}{This proves part (i), with $\alpha=r_i^\phi/S$ and $r_g=S^2/D$. For $\phi>0$,}
++\begin{equation*}
++\textcolor{red}{\frac{\partial\alpha}{\partial r_i}=\frac{\phi r_i^{\phi-1}r_j^\phi}{S^2}>0,\qquad
++\frac{\partial\alpha}{\partial r_j}=-\frac{\phi r_i^\phi r_j^{\phi-1}}{S^2}<0,}
++\end{equation*}
++\textcolor{red}{and $\alpha/(1-\alpha)=(r_i/r_j)^\phi$. Taking logarithms gives the stated log-odds formula. If $\phi=0$, both pooling weights equal one and $\alpha=1/2$, proving part (ii). \hfill$\square$}
++
++\paragraph{\textcolor{red}{Collective precision and Pareto efficiency.}}
++\textcolor{red}{At $\phi=1$, the expression in part (i) simplifies to $r_g=r_i+r_j$. In the absence of implementation noise, the collective choice maximizes $\alpha u_i+(1-\alpha)u_j$ on $A^t$. Since $0<\alpha<1$, no alternative in $A^t$ can weakly raise both members' utilities and strictly raise at least one: such an alternative would strictly raise their weighted sum. Thus the noiseless collective choice is Pareto efficient within $A^t$.}
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+@@ -2193,6 +2175,8 @@
+ 
+ \section{Experimental Instructions}
+ \label{app:experimental-instructions}
++
++\textcolor{red}{[Insert the slides and experimenter scripts for the 18-round tasks. The available English slides refer to 20 rounds and are not reproduced here.]}
+ 
+ %\includepdf[
+ %    pages=-,
+--- before/bib.bib
++++ Overleaf/bib.bib
+@@ -1089,3 +1089,16 @@
+ }
+ 
+ @Comment{jabref-meta: databaseType:bibtex;}
++
++% Added to resolve the missing citation; publisher metadata verified 2026-11-22.
++% https://press.princeton.edu/books/ebook/9781400873173/convex-analysis-pdf
++@book{rockafellar1970convex,
++  author    = {Rockafellar, R. Tyrrell},
++  title     = {Convex Analysis},
++  year      = {1970},
++  publisher = {Princeton University Press},
++  address   = {Princeton, NJ},
++  series    = {Princeton Mathematical Series},
++  volume    = {28},
++  doi       = {10.1515/9781400873173}
++}

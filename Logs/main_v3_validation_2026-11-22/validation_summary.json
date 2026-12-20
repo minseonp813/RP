@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-22",
+  "verdict": "Partly reproducible; not a clean exact reproduction of main_v3 as supplied",
+  "draft": "Overleaf/main_v3.tex",
+  "draft_sha256": "c6d1cbcfae615bcb689b5b85faafc62dc7a15e11bb3ab883955f99ce2e67a47c",
+  "stage": "/private/tmp/rp-draft-validation-20261122-j6vh27io",
+  "scope": "Fresh manuscript-output generation from retained canonical panels and donor benchmarks; no full raw-data/benchmark rebuild",
+  "as_is_blockers": [
+    {
+      "script": "Code/01_calculate_indices.R",
+      "error": "R readxl package missing; tidyverse also unavailable in audited environment"
+    },
+    {
+      "script": "Code/06_Tables_Main.do",
+      "error": "r(601): requested TalkFile_ceiv_fresh_3dp.csv, supplied file is TalkFile_ceiv_fresh_3dp.csv.csv"
+    }
+  ],
+  "diagnostic_change": "Byte-identical CEIV filename alias added only to temporary project root; analysis source unchanged",
+  "fresh_full_runs": [
+    "06_Tables_Main.do",
+    "07_Figures_Main.R",
+    "08_Tables_Appendix.do",
+    "09_Figures_Appendix.R",
+    "10_Section7.py check",
+    "10_Section7.py estimate-mm-reconstructed --workers 2",
+    "10_Section7.py table4 --estimator mm",
+    "10_Section7.py validate"
+  ],
+  "fresh_limited_runs": [
+    "Section7 Study C smoke: 36 pair rows across three transparency values",
+    "ML preprocessing only; no 250-split training",
+    "ML plotter attempted; missing Table5.txt",
+    "A9 notebook loader attempted; missing old notebook filename"
+  ],
+  "tables": {
+    "main_1": "byte-identical",
+    "main_2": "canonical-data correction differs from draft",
+    "main_3": "byte-identical",
+    "main_4": "fresh reconstructed MM differs",
+    "appendix_A1_A7": "all seven numerically and whitespace-normalized identical"
+  },
+  "figures": {
+    "generated_by_07_09": 32,
+    "pixel_identical": 23,
+    "rendering_or_tiny_endpoint_differences": 7,
+    "material_placebo_panel_differences": 2,
+    "section7_Figure8": "Frozen-summary recreation is distinct from fresh estimation/simulation; prior verified fresh-simulation summary has phi0.294259 versus draft0.31",
+    "CLAN_Figure9": "not reproduced; missing model/table outputs and different plotting definitions",
+    "appendix_A9": "not reproduced; missing original executable/arrays/seed and broken notebook filename"
+  },
+  "originals_unchanged": {
+    "production_data_and_results_files_unchanged": 2840,
+    "frozen_draft_files_metadata_match": 332,
+    "draft_tex_and_core_inputs_byte_match": true,
+    "pipelines_ran_in": "/private/tmp/rp-draft-validation-20261122-j6vh27io/project",
+    "temporary_change": "byte-identical CEIV input alias .csv.csv\u2192.csv only"
+  },
+  "source_inventory_count": 82,
+  "report": "validation_report.txt",
+  "asset_comparison": "asset_comparison.csv"
+}

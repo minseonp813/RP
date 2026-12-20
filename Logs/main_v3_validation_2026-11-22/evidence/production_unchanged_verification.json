@@ -1,0 +1,7 @@
+{
+  "production_data_and_results_files_unchanged": 2840,
+  "frozen_draft_files_metadata_match": 332,
+  "draft_tex_and_core_inputs_byte_match": true,
+  "pipelines_ran_in": "/private/tmp/rp-draft-validation-20261122-j6vh27io/project",
+  "temporary_change": "byte-identical CEIV input alias .csv.csv\u2192.csv only"
+}

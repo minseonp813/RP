@@ -1,0 +1,48 @@
+{
+  "inputs_and_code_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/fit_metadata.json": "44399722648b5b7d91f245645cf94c12ab21868b6984c645769be00e53c8e321",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_alpha_alignment.py": "a3a5f59d20b028341f0d2046ecd855564eed702ee8b773336844bda052c97517",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/plot_diagnostics.py": "a5190775276391d62edd9f690fdd4c2dd822ee5a700b9569c17f5d9b44b99f89"
+  },
+  "n_member_waves": 2608,
+  "n_defined_alignment": 2560,
+  "n_missing_alignment": 48,
+  "n_exact_half_excluded_with_defined_alignment": 774,
+  "n_plot_members": 1786,
+  "n_flat_phi_pairs_with_equal_precision": 60,
+  "weight": "alpha_i=expit(phi*log(r_i/r_j)), alpha_j=1-alpha_i; equal r gives alpha=.5 even if phi unreported",
+  "measures": {
+    "raw_alignment": "1-I_ccei",
+    "adjusted_alignment": ".5-Istar_ccei=.5-(I_ccei-M_ccei)"
+  },
+  "binning": "20 quantile bins of alpha after excluding exact alpha=.5; duplicate cutpoints removed; ties never split; mean x and y plotted",
+  "regression": "Unweighted descriptive OLS alignment on alpha after excluding exact alpha=.5; no inference or parameter-estimation uncertainty computed",
+  "plot_y_limits": [
+    0,
+    1
+  ],
+  "plot_grid": true,
+  "reference_lines": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "fit_line_color": "black",
+  "alignment_markers": {
+    "sample": "All 2,560 defined-alignment member-waves, including exact alpha=.5",
+    "classification": "Higher CCEI if ccei_i>=ccei_j; ties both higher",
+    "higher_marker": "hollow red diamond",
+    "lower_marker": "filled red diamond",
+    "coordinates": "y=group mean alignment; x=(y-pooled OLS intercept)/pooled OLS slope",
+    "interpretation": "Alignment-matched weights, not group mean estimated weights"
+  },
+  "outputs_sha256": {
+    "member_weights.csv": "e0e0250c979752f84f69af585e8f7dbf0cbbd0dc1bbb81b79d310ead95138e2a",
+    "binned_mapping.csv": "f40e669adbef4803fad9fca1ea9757095c41ca1409bc4517b9b2ae2518803f02",
+    "mapping_summary.csv": "48fcad5a8bf55c1190e09abfbf98afacd8c5ee9e2fcdffe730490a594af07efb",
+    "alignment_markers.csv": "e0dc41fdc8beafce1d10544edab68da9f74934529422ed5dacb8977e9f0d2c67",
+    "alpha_alignment.pdf": "72318ca65ee22e6afb7171a9f31b4022c948924d8e88eb3d57e313d437d2dcee"
+  }
+}

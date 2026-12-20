@@ -1,0 +1,31 @@
+{
+  "seed": 20261122,
+  "repetitions": 50,
+  "alpha": 1,
+  "primary_orientation": "higher_ccei",
+  "orientations": ["higher_ccei", "higher_precision"],
+  "candidates": ["mathscore_i", "mathscore_diff", "outgoing_i", "outgoing_diff", "opened_i", "opened_diff", "agreeable_i", "agreeable_diff", "conscientious_i", "conscientious_diff", "stable_i", "stable_diff", "height_i", "height_diff", "inclass_n_friends_i", "inclass_n_diff", "inclass_popularity_i", "inclass_popularity_diff", "malepair_01", "malepair_10", "malepair_11", "friendship_oneway", "friendship_mutual", "post", "pblclass_horizontal_i", "pblclass_horizontal_diff", "teacher_induce_i", "teacher_induce_diff", "peer_sociable_i", "peer_sociable_diff", "peer_fair_i", "peer_fair_diff", "peer_helpful_i", "peer_helpful_diff", "peer_selfish_i", "peer_selfish_diff", "peer_reciprocal_i", "peer_reciprocal_diff", "class_sociable_i", "class_sociable_diff", "class_belonged_i", "class_belonged_diff", "class_outcast_i", "class_outcast_diff", "class_harass_i", "class_harass_diff"],
+  "fixed_effects": "none",
+  "standardize": true,
+  "outcome": "joint phi_hat; retain endpoints, exclude only missing estimates",
+  "imputation": "training-fold medians; missingness indicators unpenalized; duplicate indicator patterns share a flag",
+  "full_cv": "10 class-grouped folds",
+  "nested_cv": "10 outer class folds, 5 inner class folds",
+  "lambda_1se": "largest lambda with CV MSE no larger than minimum MSE plus its one-standard-error estimate",
+  "cv_se": "sqrt(weighted mean squared deviation of fold MSEs / (K - 1))",
+  "coefficient_scale": "raw phi units; standardized coefficient is raw coefficient times full-data imputed predictor SD",
+  "selection_frequency": "share of 50 repeated CV assignments selecting a predictor; descriptive, not an inclusion probability",
+  "sign_consistency": "share of nonzero repetitions with the more common sign",
+  "technical_missing_indicators": {
+    "higher_ccei": ["mathscore_i", "mathscore_diff", "outgoing_i", "outgoing_diff", "pblclass_horizontal_i", "pblclass_horizontal_diff"],
+    "higher_precision": ["mathscore_i", "mathscore_diff", "outgoing_i", "outgoing_diff", "pblclass_horizontal_i", "pblclass_horizontal_diff"]
+  },
+  "input_md5": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/phi_lasso/data/analysis_data.rds": "50ee5464bdd2281702d7f6c9aa3980c9",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/phi_lasso/data/variable_dictionary.csv": "e29064ff850ecf5f0ad3367a896df1c6"
+  },
+  "source_md5": "073292e0e6a9b3c3c9c6f5683ebc5ca8",
+  "started_utc": "2026-11-22 17:22:51 UTC",
+  "completed_utc": "2026-11-22 17:22:57 UTC",
+  "elapsed_seconds": 6.47922801971436
+}

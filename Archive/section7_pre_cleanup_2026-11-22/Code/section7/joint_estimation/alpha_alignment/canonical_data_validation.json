@@ -1,0 +1,84 @@
+{
+  "audit": "Independent canonical-panel validation of current mean-marker update; existing observed data only, no parameter estimation or canonical panel regeneration.",
+  "all_checks_passed": true,
+  "n_checks": 21,
+  "failed_checks": [],
+  "summary": {
+    "n_member_waves_retained_in_csv": 2608,
+    "n_defined_alignment": 2560,
+    "n_missing_alignment": 48,
+    "n_exact_half_all": 810,
+    "n_exact_half_excluded_with_defined_alignment": 774,
+    "n_plot_members": 1786,
+    "n_plot_pair_waves": 893,
+    "n_higher_ccei_defined": 1459,
+    "n_lower_ccei_defined": 1101,
+    "n_defined_ccei_ties_assigned_higher": 358
+  },
+  "file_sha256": {
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/member_weights.csv": "e0e0250c979752f84f69af585e8f7dbf0cbbd0dc1bbb81b79d310ead95138e2a",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/data/panel_individual.dta": "ac18a1843d888772a7bf86249924dfa3ab6415acdb1a7fecaa794f7c1d4b88d8",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/pair_estimates.csv": "6f9cd2830b31391bb3e1fd4d39af05a060509b80aea23063ca5dfe062f061544",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/results/member_estimates.csv": "e36a2bd01b80cd16d685304cc8b2f788a9edc355e9dd8cabc891a7f480380784",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/metadata.json": "e19c5e61eba7c8e2d071d7a655250a34b9e04c9d761028a0ec0812ab24f48d3b",
+    "/Users/minseonp/Library/CloudStorage/Dropbox/RP/Code/section7/joint_estimation/alpha_alignment/alignment_markers.csv": "e0dc41fdc8beafce1d10544edab68da9f74934529422ed5dacb8977e9f0d2c67"
+  },
+  "checks": {
+    "canonical_member_keys_match": true,
+    "group_id_matches": true,
+    "partner_id_matches": true,
+    "I_ccei_matches": true,
+    "M_ccei_matches": true,
+    "Istar_ccei_matches": true,
+    "ccei_i_matches": true,
+    "ccei_j_matches": true,
+    "higher_ccei_matches_canonical_flag": true,
+    "higher_ccei_comparison_and_ties": true,
+    "raw_alignment_formula": true,
+    "adjusted_alignment_formula": true,
+    "alignment_defined_flag": true,
+    "half_flag": true,
+    "plot_sample_excludes_exact_half": true,
+    "two_members_per_pair_wave": true,
+    "complementary_weights": true,
+    "paired_plot_membership": true,
+    "missing_phi_handling": true,
+    "alpha_i_formula": true,
+    "alpha_j_formula": true
+  },
+  "marker_validation": {
+    "sample": "All 2,560 defined-alignment member-waves, including 774 exact-half weights.",
+    "classification": "Canonical HighCCEI_both_high: ccei_i >= ccei_j; ties both higher.",
+    "interpretation": "Unconditional group mean alignments inverted through pooled OLS; alignment-matched weights, not actual group mean estimated weights. These are not Section 5 class-adjusted means.",
+    "coordinates": [
+      {
+        "measure": "raw_alignment",
+        "group": "Higher CCEI",
+        "n_members": 1459,
+        "alignment_mean": 0.6078014725538213,
+        "alignment_matched_weight": 0.7785434921422117
+      },
+      {
+        "measure": "raw_alignment",
+        "group": "Lower CCEI",
+        "n_members": 1101,
+        "alignment_mean": 0.357145914208878,
+        "alignment_matched_weight": 0.1308855994228087
+      },
+      {
+        "measure": "adjusted_alignment",
+        "group": "Higher CCEI",
+        "n_members": 1459,
+        "alignment_mean": 0.5337224230493922,
+        "alignment_matched_weight": 0.6316914678972528
+      },
+      {
+        "measure": "adjusted_alignment",
+        "group": "Lower CCEI",
+        "n_members": 1101,
+        "alignment_mean": 0.45531242940139566,
+        "alignment_matched_weight": 0.3254878731497785
+      }
+    ]
+  }
+}

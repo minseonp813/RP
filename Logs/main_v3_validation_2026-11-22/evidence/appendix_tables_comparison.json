@@ -1,0 +1,51 @@
+[
+  {
+    "file": "table_bargainingCCEI_buffers_M.tex",
+    "generated": true,
+    "byte_equal": false,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "table_correlation_IminusM.tex",
+    "generated": true,
+    "byte_equal": false,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "table_bargainingCCEI_mover_M.tex",
+    "generated": true,
+    "byte_equal": true,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "table_individual_ccei_change.tex",
+    "generated": true,
+    "byte_equal": false,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "table_bargaining_alternatives_M.tex",
+    "generated": true,
+    "byte_equal": true,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "table_bargainingCCEI_bothlow_M.tex",
+    "generated": true,
+    "byte_equal": true,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  },
+  {
+    "file": "collective_ccei_ceiv_categories.tex",
+    "generated": true,
+    "byte_equal": true,
+    "whitespace_equal": true,
+    "numeric_tokens_equal": true
+  }
+]

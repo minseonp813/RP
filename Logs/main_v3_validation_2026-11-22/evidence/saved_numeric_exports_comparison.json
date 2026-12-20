@@ -1,0 +1,74 @@
+[
+  {
+    "path": "results/tables/table_bargaining_alternatives_M.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/tables/individual_ccei_change_coefficients.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/figure_A7_review/table3_shapley.csv",
+    "byte_equal": false,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 2.842170943040401e-14,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/joint_outcome_linear_ame.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/extensions/alternative_linear_ame.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/extensions/joint_outcome_shapley_coalitions.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/extensions/joint_outcome_shapley_r2.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/extensions/joint_outcome_shapley_models.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  },
+  {
+    "path": "results/collective_quality/extensions/alternative_sd_units.csv",
+    "byte_equal": true,
+    "shape_equal": true,
+    "columns_equal": true,
+    "max_numeric_difference": 0.0,
+    "strings_equal": true
+  }
+]
